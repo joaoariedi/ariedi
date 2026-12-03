@@ -846,8 +846,8 @@ msgstr "Empresa proprietária de pesquisa e execução quantitativa: estratégia
 msgid "Presentations"
 msgstr "Apresentações"
 
-msgid "Four decks: Harness Software Engineering, Organizational Intelligence, AI Agentic Work Transition and Modern Engineering. Software engineering, data and organizations in the age of AI agents."
-msgstr "Quatro apresentações: Harness Software Engineering, Inteligência Organizacional, AI Agentic Work Transition e Engenharia Moderna. Engenharia de software, dados e organizações na era dos agentes de IA."
+msgid "Four decks: Harness Software Engineering, How to prepare your company for agentic AI, AI Agentic Work Transition and Modern Engineering. Software engineering, data and organizations in the age of AI agents."
+msgstr "Quatro apresentações: Harness Software Engineering, Como preparar sua empresa para a IA agêntica, AI Agentic Work Transition e Engenharia Moderna. Engenharia de software, dados e organizações na era dos agentes de IA."
 
 msgid "View presentations"
 msgstr "Ver apresentações"
@@ -861,8 +861,8 @@ msgstr "Um cenário proposto para a engenharia de software na era da IA, e como 
 msgid "Open the presentation"
 msgstr "Abrir a apresentação"
 
-msgid "Organizational Intelligence"
-msgstr "Inteligência Organizacional"
+msgid "How to prepare your company for agentic AI"
+msgstr "Como preparar sua empresa para a IA agêntica"
 
 msgid "From noise to signal, from signal to decision. An organization has to know what it measures, why it measures it and who decides with that measure before it can automate processes and unlock AI: an eight-step loop, in a short and an extended version."
 msgstr "Do ruído ao sinal, do sinal à decisão. A organização precisa saber o que mede, por que mede e quem decide com essa medida antes de automatizar processos e destravar o potencial da IA: um ciclo de oito passos, em versão curta e estendida."

@@ -58,7 +58,7 @@ class PublicPagesSmokeTest(TestCase):
 
     DECKS = {
         "harness-software-engineering": "Harness Software Engineering",
-        "organizational-intelligence": "Inteligência Organizacional",
+        "organizational-intelligence": "Como preparar sua empresa para a IA agêntica",
         "agentic-work-transition": "AI Agentic Work Transition",
     }
 
