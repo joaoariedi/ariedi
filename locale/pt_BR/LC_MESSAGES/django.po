@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ariedi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-24 22:58+0000\n"
+"POT-Creation-Date: 2026-12-05 12:08+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20-0300\n"
 "Last-Translator: João Ariedi <joaoariedi@gmail.com>\n"
 "Language-Team: pt_BR\n"
@@ -836,6 +836,9 @@ msgstr "Repositório"
 
 msgid "Harness Software Engineering, the presentation"
 msgstr "Harness Software Engineering, a apresentação"
+
+msgid "Verifiable decision records for companies. Each important decision is written in a Decision Paper, linked to the people, departments and processes it touched, and sealed by anchoring its hash on-chain, so boards, investors and auditors can check how the company decided, not just what it decided. A product in development, open to pilots."
+msgstr "Registros de decisão verificáveis para empresas. Cada decisão importante é escrita em um Documento de Decisão, conectada às pessoas, áreas e processos que afetou e selada com a ancoragem do seu hash em blockchain, para que conselhos, investidores e auditores verifiquem como a empresa decidiu, não apenas o que foi decidido. Produto em desenvolvimento, aberto a pilotos."
 
 msgid "Digital-security service for families, bringing the discipline of enterprise cyber defense to the household: devices, accounts and the people who use them. Advisor and builder."
 msgstr "Serviço de segurança digital para famílias, levando a disciplina da defesa cibernética corporativa para dentro de casa: dispositivos, contas e as pessoas que os usam. Conselheiro e construtor."

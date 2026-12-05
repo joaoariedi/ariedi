@@ -52,6 +52,14 @@ class PublicPagesSmokeTest(TestCase):
         self.assertIn('id="pucsp-2026"', body)
         self.assertIn("Organizational Maturity Framework", body)
 
+    def test_whyproof_card_links_to_the_project_in_the_site_language(self):
+        english = self.client.get("/").content.decode()
+        portuguese = self.client.get("/pt-br/").content.decode()
+        self.assertIn('href="https://joaoariedi.github.io/whyproof/" target="_blank"', english)
+        self.assertIn("Verifiable decision records for companies.", english)
+        self.assertIn('href="https://joaoariedi.github.io/whyproof/pt-br/" target="_blank"', portuguese)
+        self.assertIn("Registros de decisão verificáveis para empresas.", portuguese)
+
     def test_presentations_page_renders(self):
         response = self.client.get("/presentations")
         self.assertEqual(response.status_code, 200)

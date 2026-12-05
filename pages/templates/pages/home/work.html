@@ -25,6 +25,19 @@
                     </div>
 
                     <div class="service-col">
+                        <div class="service-item content-box">
+                            <div class="name">WhyProof</div>
+                            <div class="text">
+                                {% blocktrans trimmed %}Verifiable decision records for companies. Each important decision is written in a Decision Paper, linked to the people, departments and processes it touched, and sealed by anchoring its hash on-chain, so boards, investors and auditors can check how the company decided, not just what it decided. A product in development, open to pilots.{% endblocktrans %}
+                            </div>
+                            <div class="links">
+                                {% get_current_language as site_language %}
+                                <a href="https://joaoariedi.github.io/whyproof/{% if site_language == 'pt-br' %}pt-br/{% endif %}" target="_blank" rel="noopener">joaoariedi.github.io/whyproof</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-col">
                         <div class="service-item content-box{% if featured == 'safesphere' %} featured{% endif %}">
                             <div class="name">Safesphere</div>
                             <div class="text">
