@@ -25,7 +25,7 @@
                     </div>
 
                     <div class="service-col">
-                        <div class="service-item content-box">
+                        <div class="service-item content-box{% if featured == 'whyproof' %} featured{% endif %}">
                             <div class="name">WhyProof</div>
                             <div class="text">
                                 {% blocktrans trimmed %}Verifiable decision records for companies. Each important decision is written in a Decision Paper, linked to the people, departments and processes it touched, and sealed by anchoring its hash on-chain, so boards, investors and auditors can check how the company decided, not just what it decided. A product in development, open to pilots.{% endblocktrans %}
@@ -50,7 +50,7 @@
                     </div>
 
                     <div class="service-col">
-                        <div class="service-item content-box{% if featured == 'xcube' %} featured{% endif %}">
+                        <div class="service-item content-box">
                             <div class="name">xCube</div>
                             <div class="text">
                                 {% blocktrans trimmed %}Proprietary quantitative research and execution firm: algorithmic trading strategies selected by real broker execution rather than backtests. Board member and technology advisor since 2023.{% endblocktrans %}
