@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ariedi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 12:08+0000\n"
+"POT-Creation-Date: 2026-12-09 00:02+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20-0300\n"
 "Last-Translator: João Ariedi <joaoariedi@gmail.com>\n"
 "Language-Team: pt_BR\n"
@@ -489,6 +489,28 @@ msgstr "Entro na equipe, encontro o problema real e entrego o sistema em produç
 msgid "Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents."
 msgstr "Hoje lidero a engenharia de uma empresa americana de cibersegurança e trabalho dentro de empresas brasileiras na adoção de IA, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de programação com IA."
 
+msgid "Presentation controls"
+msgstr "Controles da apresentação"
+
+#, python-brace-format
+msgid "Slide {n} of {total}"
+msgstr "Slide {n} de {total}"
+
+msgid "Previous slide"
+msgstr "Slide anterior"
+
+msgid "Next slide"
+msgstr "Próximo slide"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Full screen"
+msgstr "Tela cheia"
+
+msgid "Exit presentation"
+msgstr "Sair da apresentação"
+
 msgid "What do you need?"
 msgstr "Do que você precisa?"
 
@@ -864,6 +886,10 @@ msgstr "Um cenário proposto para a engenharia de software na era da IA, e como 
 msgid "Open the presentation"
 msgstr "Abrir a apresentação"
 
+msgctxt "action"
+msgid "Present"
+msgstr "Apresentar"
+
 msgid "How to prepare your company for agentic AI"
 msgstr "Como preparar sua empresa para a IA agêntica"
 
@@ -1028,9 +1054,6 @@ msgstr "Páginas"
 
 msgid "Elsewhere"
 msgstr "Na rede"
-
-msgid "Language"
-msgstr "Idioma"
 
 msgid "Back to top"
 msgstr "Voltar ao topo"

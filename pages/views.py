@@ -5,11 +5,12 @@ from functools import lru_cache
 from django.conf import settings
 from django.core.mail import send_mail
 from django.http import FileResponse, Http404, HttpResponse, JsonResponse
+from django.template.loader import render_to_string
 from django.templatetags.static import static
 from django.urls import reverse
 from django.utils import translation
 from django.utils.html import escape
-from django.utils.translation import gettext
+from django.utils.translation import gettext, pgettext
 from django.views.decorators.gzip import gzip_page
 from django.utils.decorators import method_decorator
 from django.views.generic.base import TemplateView, View
@@ -116,13 +117,28 @@ RETURN_PILL_STYLE = (
 
 
 def deck_return_links():
-    """The fixed pill back to the Presentations list and the home page, in the current language."""
+    """The fixed pill back to the Presentations list and the home page, in the current language.
+
+    It opens with the way into presentation mode, hidden until deck-present.js is there to run it."""
+    present = escape(pgettext('action', 'Present'))   # the verb; plain 'Present' is the résumé's "to date"
     return ('<style>%s</style><nav id="site-return" aria-label="%s">'
+            '<span id="deck-present-entry" hidden><button type="button" title="%s (P)">'
+            '<span aria-hidden="true">&#9654; </span><span class="present-word">%s</span></button>'
+            '<span aria-hidden="true">&middot;</span></span>'
             '<a href="%s"><span aria-hidden="true">&larr; </span>%s</a><span aria-hidden="true">&middot;</span>'
             '<a href="%s">%s</a></nav>'
-            % (RETURN_PILL_STYLE, 'ariedi.com',
+            % (RETURN_PILL_STYLE, 'ariedi.com', present, present,
                reverse('presentations'), escape(gettext('Presentations')),
                reverse('home'), escape(gettext('Home'))))
+
+
+def deck_presentation(deck_html):
+    """What lets a deck be presented: the stylesheet for its <head>, then the control bar and its
+    script for the end of <body>. A deck whose cover carries the site's field (tools/gen_field.py
+    --deck) also gets brand-motion.js, which animates it."""
+    stylesheet = '<link rel="stylesheet" href="%s">' % static('css/deck-present.css')
+    has_field = '<svg class="field ' in deck_html
+    return stylesheet, render_to_string('pages/_deck_present.html', {'has_field': has_field})
 
 
 def insert_before(html, closing_tag, snippet):
@@ -137,9 +153,11 @@ def serve_deck(request, slug):
     if filename is None:
         raise Http404
     deck_language = DECK_LANGUAGE.get(request.LANGUAGE_CODE, 'en')
+    deck = read_deck(filename)
+    stylesheet, controls = deck_presentation(deck)
     # request.path is one of the allow-listed deck URLs, so it is safe to echo into the canonical
-    html = insert_before(read_deck(filename), '</head>', deck_links(slug, request.path) + deck_icons())
-    html = insert_before(html, '</body>', deck_return_links())
+    html = insert_before(deck, '</head>', deck_links(slug, request.path) + deck_icons() + stylesheet)
+    html = insert_before(html, '</body>', deck_return_links() + controls)
     return HttpResponse(open_deck_in(html, deck_language))
 
 

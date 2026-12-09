@@ -130,6 +130,66 @@ class PublicPagesSmokeTest(TestCase):
                 self.assertIn(f'<a href="{prefix}/">{home}</a></nav>', body, slug)
                 self.assertEqual(body.count('id="site-return"'), 1, slug)
 
+    def test_every_deck_can_be_presented(self):
+        """Each deck carries the presentation controls, in the page's language, and their assets."""
+        cases = (("", "Present", "Next slide", "Slide {n} of {total}"),
+                 ("/pt-br", "Apresentar", "Próximo slide", "Slide {n} de {total}"))
+        for slug in self.DECKS:
+            for prefix, present, following, status in cases:
+                head, body = self.client.get(f"{prefix}/presentations/{slug}").content.decode().split("</head>", 1)
+                where = f"{slug} at {prefix or '/'}"
+                self.assertIn('<link rel="stylesheet" href="/static/css/deck-present.css">', head, where)
+                self.assertEqual(body.count('<script src="/static/js/deck-present.js"></script>'), 1, where)
+                # the way in sits in the return pill, hidden until the script is there to run it
+                self.assertIn(f'<span id="deck-present-entry" hidden><button type="button" title="{present} (P)">', body, where)
+                self.assertIn(f'<span class="present-word">{present}</span>', body, where)
+                self.assertIn(f'data-act="next" aria-label="{following}"', body, where)
+                self.assertIn(f'data-status="{status}" hidden>', body, where)
+                for action in ("prev", "next", "full", "exit"):
+                    self.assertEqual(body.count(f'data-act="{action}"'), 1, where)
+
+    def test_presentations_page_offers_to_present_each_deck(self):
+        for prefix, present in (("", "Present"), ("/pt-br", "Apresentar")):
+            body = self.client.get(prefix + "/presentations").content.decode()
+            for slug in self.DECKS:
+                self.assertIn(f'<a href="{prefix}/presentations/{slug}?present">{present}</a>', body, prefix)
+
+    def test_only_the_deck_with_the_field_gets_its_motion(self):
+        """The cover that carries the site's field is animated by the site's script, planes off."""
+        motion = '<script src="/static/js/brand-motion.js" data-planes="off"></script>'
+        for slug in self.DECKS:
+            body = self.client.get(f"/presentations/{slug}").content.decode()
+            has_field = slug == "organizational-intelligence"
+            self.assertEqual(body.count(motion), int(has_field), slug)
+            self.assertEqual(body.count('class="field field-wide"'), int(has_field), slug)
+            self.assertEqual(body.count('class="field field-narrow"'), int(has_field), slug)
+        cover = self.client.get("/presentations/organizational-intelligence").content.decode()
+        self.assertNotIn("<canvas", cover)   # the old hand-drawn cover is gone
+        labels = (("data", "Dados", "Data"), ("intelligence", "Inteligência", "Intelligence"),
+                  ("information", "Informação", "Information"))
+        for name, portuguese, english in labels:
+            self.assertRegex(cover, rf'class="field-label field-label-{name}"[^>]*><span data-lang="pt">{portuguese}</span>'
+                                    rf'<span data-lang="en">{english}</span></span>', name)
+
+    def test_field_drawings_are_what_the_generator_writes(self):
+        """The site's hero and the deck's cover are generated (tools/gen_field.py), never edited."""
+        import importlib.util
+        from pathlib import Path
+        from django.conf import settings
+        base = Path(settings.BASE_DIR)
+        spec = importlib.util.spec_from_file_location("gen_field", base / "tools" / "gen_field.py")
+        gen_field = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gen_field)
+        hero = (base / "templates" / "includes" / "_hero_field.html").read_text(encoding="utf-8")
+        self.assertEqual(hero, gen_field.svg())
+        deck = (base / "pages" / "static" / "presentations" / "organizational-intelligence.html").read_text(encoding="utf-8")
+        self.assertEqual(deck, gen_field.with_deck_field(deck))
+        # the two share the canvases: one drawing, two places
+        for canvas in (gen_field.WIDE, gen_field.NARROW):
+            drawing = "\n".join(gen_field.canvas_svg(canvas))
+            self.assertIn(drawing, hero, canvas["name"])
+            self.assertIn(drawing, deck, canvas["name"])
+
     def test_menu_is_on_every_page_and_leads_back_to_home_sections(self):
         for prefix in ("", "/pt-br"):
             for path in ("/presentations", "/research"):
