@@ -50,7 +50,7 @@ PROFILES = {
             _('I lead engineering where scale, security and AI meet, turning business intent into systems that hold under load and building the teams behind them. 16 years in technology, 9+ leading engineering teams.'),
             _('Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place.'),
         ),
-        'featured': 'xcube',
+        'featured': 'whyproof',
     },
     'ai-agents': {
         'need': _('Put AI agents into production'),
