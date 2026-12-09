@@ -165,7 +165,8 @@ class PublicPagesSmokeTest(TestCase):
             self.assertEqual(body.count('class="field field-narrow"'), int(has_field), slug)
         cover = self.client.get("/presentations/organizational-intelligence").content.decode()
         self.assertNotIn("<canvas", cover)   # the old hand-drawn cover is gone
-        labels = (("noise", "Ruído", "Noise"), ("signal", "Sinal", "Signal"), ("decision", "Decisão", "Decision"))
+        labels = (("data", "Dados", "Data"), ("intelligence", "Inteligência", "Intelligence"),
+                  ("information", "Informação", "Information"))
         for name, portuguese, english in labels:
             self.assertRegex(cover, rf'class="field-label field-label-{name}"[^>]*><span data-lang="pt">{portuguese}</span>'
                                     rf'<span data-lang="en">{english}</span></span>', name)

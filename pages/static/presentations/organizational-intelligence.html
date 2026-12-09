@@ -110,9 +110,9 @@ header.hero{padding:3.2rem 0 1rem;scroll-margin-top:1rem}
 @keyframes decision-land{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
 @keyframes decision-pulse{0%{stroke-dashoffset:6;opacity:1}15%{stroke-dashoffset:-94;opacity:1}16%,100%{stroke-dashoffset:-94;opacity:0}}
 @keyframes core-flash{0%,14%{fill:var(--card)}16%{fill:#FF8A55}30%,100%{fill:var(--card)}}
-.herofig>.field-label-noise{left:0;top:0}
-.herofig>.field-label-signal{right:calc(var(--fig-h)*var(--wide));top:0}
-.herofig>.field-label-decision{right:0;top:0}
+.herofig>.field-label-data{left:0;top:0}
+.herofig>.field-label-intelligence{right:calc(var(--fig-h)*var(--wide));top:0}
+.herofig>.field-label-information{right:0;top:0}
 .herofig>span{position:absolute;white-space:nowrap;font-family:var(--mono);font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
 .thesis{margin:1.4rem 0 0;padding:.9rem 1.1rem;border:1px solid var(--violet-dim);border-left:3px solid var(--orange);background:var(--violet-soft);font-family:var(--display);font-weight:600;font-size:1.08rem;color:var(--ink);max-width:none}
 .meta{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:1rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;color:var(--mut)}
@@ -267,7 +267,7 @@ footer.end{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);f
   .herofig{height:auto;aspect-ratio:440/248}
   .herofig .field-wide{display:none}
   .herofig .field-narrow{display:block}
-  .herofig>.field-label-signal{right:var(--narrow)}
+  .herofig>.field-label-intelligence{right:var(--narrow)}
   body{font-size:16.5px}
   main{padding:0 1rem 4rem}
   header.hero{padding-top:2rem}
@@ -421,9 +421,9 @@ footer.end{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);f
 <line class="decision-pulse" x1="300" y1="-1200" x2="300" y2="140" pathLength="100"/>
 <circle class="decision-dot" cx="300" cy="140" r="4"/>
 </svg>
-<span class="field-label field-label-noise"><span data-lang="pt">Ruído</span><span data-lang="en">Noise</span></span>
-<span class="field-label field-label-signal" style="--wide:0.8675;--narrow:35.00%"><span data-lang="pt">Sinal</span><span data-lang="en">Signal</span></span>
-<span class="field-label field-label-decision"><span data-lang="pt">Decisão</span><span data-lang="en">Decision</span></span>
+<span class="field-label field-label-data"><span data-lang="pt">Dados</span><span data-lang="en">Data</span></span>
+<span class="field-label field-label-intelligence" style="--wide:0.8675;--narrow:35.00%"><span data-lang="pt">Inteligência</span><span data-lang="en">Intelligence</span></span>
+<span class="field-label field-label-information"><span data-lang="pt">Informação</span><span data-lang="en">Information</span></span>
 </div>
 <!-- field:end -->
   <p class="thesis"><span data-lang="pt">A organização precisa saber o que mede, por que mede e quem decide com essa medida, para automatizar processos e destravar o potencial do uso de IA.</span><span data-lang="en">An organization has to know what it measures, why it measures it and who decides with that measure, in order to automate processes and unlock the potential of using AI.</span></p>
