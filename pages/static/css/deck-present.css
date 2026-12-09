@@ -1,0 +1,312 @@
+/* Presentation mode for the decks.
+ *
+ * serve_deck adds this sheet, the control bar and deck-present.js to every deck. A deck is a long
+ * page: a column of blocks (cover, sections, title cards). Presenting shows one block at a time,
+ * centred, and deck-present.js scales the page's root font size so the block fills the screen.
+ * The decks size everything in rem, so scaling the root scales the slide and keeps real layout:
+ * the decks' own scripts (charts, wires, tooltips) keep measuring true pixels.
+ *
+ * Everything here is in px: the root font size changes from slide to slide, and the controls
+ * must not.
+ */
+
+/* The way in: a button in the site's return pill (bottom right). Hidden until the script runs. */
+#deck-present-entry {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+}
+
+#deck-present-entry[hidden] {
+	display: none;
+}
+
+#deck-present-entry button {
+	margin: 0;
+	padding: 16px 0;
+	border: 0;
+	background: none;
+	color: #F1E9FB;
+	font: inherit;
+	letter-spacing: inherit;
+	text-transform: inherit;
+	cursor: pointer;
+}
+
+/* the pill colours its spans; inside the button they take the button's colour, and the play
+   mark takes the accent: it is the one action in a row of links */
+#deck-present-entry button span {
+	color: inherit;
+}
+
+#deck-present-entry button span[aria-hidden] {
+	color: #FF8A55;
+}
+
+#deck-present-entry button:hover,
+#deck-present-entry button:focus-visible {
+	color: #B56BE8;
+	text-decoration: underline;
+}
+
+/* ============ Presenting ============ */
+
+/* The decks pin body text to 16 px; while presenting it follows the root like everything else. */
+html.presenting body {
+	font-size: 1rem !important;
+}
+
+/* The deck's own chrome steps aside: the index rail, the scroll progress line, the footer, the
+   site's return pill. Blocks other than the current slide carry data-present-off. */
+html.presenting nav.side,
+html.presenting body > .progress,
+html.presenting #site-return,
+html.presenting [data-present-off] {
+	display: none !important;
+}
+
+/* The stage: the slide's column is centred both ways. Auto margins, not justify-content, so a
+   slide taller than the screen starts at the top and scrolls instead of being cut at both ends. */
+html.presenting main {
+	display: flex !important;
+	flex-direction: column;
+	min-height: 100vh;
+	min-height: 100dvh;
+	margin: 0 !important;
+	padding: 24px 4vw 68px !important;
+	box-sizing: border-box;
+}
+
+html.presenting main > * {
+	flex: 0 0 auto;
+	width: 100%;
+	margin: auto !important;
+}
+
+/* A slide drops the separators that divide it from its neighbours on the long page. A <details>
+   block is a card with its own border and padding, so it keeps them. */
+html.presenting .present-slide {
+	margin: 0 !important;
+}
+
+html.presenting header.present-slide,
+html.presenting section.present-slide,
+html.presenting div.present-slide {
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+	border-top-color: transparent !important;
+	border-bottom-color: transparent !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html.presenting .present-slide.present-in {
+		animation: present-in 280ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+	}
+
+	html.presenting .present-slide.present-in.present-back {
+		animation-name: present-in-back;
+	}
+}
+
+@keyframes present-in {
+	from { opacity: 0; transform: translateX(18px); }
+	to { opacity: 1; transform: none; }
+}
+
+@keyframes present-in-back {
+	from { opacity: 0; transform: translateX(-18px); }
+	to { opacity: 1; transform: none; }
+}
+
+/* ============ The control bar ============ */
+
+#deck-present-bar {
+	position: fixed;
+	left: 50%;
+	bottom: 12px;
+	z-index: 2147483001;
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	padding: 0 6px;
+	transform: translateX(-50%);
+	background: rgba(21, 8, 38, 0.94);
+	border: 1px solid #4A2A6B;
+	border-radius: 2px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+	color: #F1E9FB;
+	font: 500 12px/1 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	white-space: nowrap;
+	transition: opacity 0.3s ease;
+}
+
+#deck-present-bar[hidden] {
+	display: none;
+}
+
+#deck-present-bar button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 44px;
+	height: 44px;
+	margin: 0;
+	padding: 0 8px;
+	border: 0;
+	border-radius: 2px;
+	background: none;
+	color: #CDB4F0;
+	font: inherit;
+	letter-spacing: inherit;
+	text-transform: inherit;
+	cursor: pointer;
+}
+
+#deck-present-bar button:hover,
+#deck-present-bar button:focus-visible {
+	color: #F1E9FB;
+	background: rgba(169, 112, 240, 0.16);
+}
+
+#deck-present-bar button:focus-visible {
+	outline: 2px solid #A970F0;
+	outline-offset: -2px;
+}
+
+#deck-present-bar button[hidden] {
+	display: none;
+}
+
+/* at the first or the last slide: still focusable, so the keyboard does not lose its place */
+#deck-present-bar button[aria-disabled="true"] {
+	color: #5E4A7C;
+	background: none;
+	cursor: default;
+}
+
+#deck-present-bar button[aria-pressed="true"] {
+	color: #FF8A55;
+}
+
+#deck-present-bar svg {
+	width: 16px;
+	height: 16px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.6;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+#deck-present-count {
+	min-width: 62px;
+	text-align: center;
+	font-variant-numeric: tabular-nums;
+}
+
+#deck-present-langs {
+	display: inline-flex;
+	margin: 0 4px;
+	padding: 0 4px;
+	border-left: 1px solid #33204D;
+	border-right: 1px solid #33204D;
+}
+
+#deck-present-langs:empty {
+	display: none;
+}
+
+/* read by screen readers only: "Slide 3 of 13" */
+#deck-present-status {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+/* How far through the deck: a line along the bottom edge that fills left to right. */
+#deck-present-progress {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 2147483000;
+	height: 2px;
+	background: #A970F0;
+	transform: scaleX(0);
+	transform-origin: 0 50%;
+	transition: transform 0.25s ease;
+	pointer-events: none;
+}
+
+html:not(.presenting) #deck-present-progress {
+	display: none;
+}
+
+/* A still pointer hides, with the bar, so nothing sits over the slide while you talk. Touch
+   screens have no pointer to wake the bar with, so there it stays. */
+@media (hover: hover) and (pointer: fine) {
+	html.present-idle,
+	html.present-idle * {
+		cursor: none !important;
+	}
+
+	html.present-idle #deck-present-bar:not(:hover):not(:focus-within) {
+		opacity: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	#deck-present-bar,
+	#deck-present-progress {
+		transition: none;
+	}
+}
+
+/* Phones: the pill keeps to one line by showing the play mark without the word. */
+@media (max-width: 480px) {
+	#deck-present-entry .present-word {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+
+	#deck-present-entry button {
+		min-width: 28px;
+	}
+
+	#deck-present-bar button {
+		min-width: 40px;
+		padding: 0 4px;
+	}
+
+	#deck-present-count {
+		min-width: 52px;
+	}
+}
+
+/* The narrowest phones: the bar must stay whole, so the languages go (the deck's own switch sets
+   the language before presenting) and nothing can push the ends off the screen. */
+@media (max-width: 400px) {
+	#deck-present-langs {
+		display: none;
+	}
+
+	#deck-present-bar {
+		max-width: calc(100vw - 16px);
+		box-sizing: border-box;
+	}
+}
+
+@media print {
+	#deck-present-bar,
+	#deck-present-progress {
+		display: none !important;
+	}
+}
