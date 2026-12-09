@@ -73,8 +73,8 @@ html.presenting main {
 	min-height: 100vh;
 	min-height: 100dvh;
 	margin: 0 !important;
-	/* top: room to breathe above a slide that fills the height (deck-present.js reads these) */
-	padding: clamp(28px, 6vh, 64px) 4vw 68px !important;
+	/* top: room to breathe above a slide taller than the screen, which starts at the top */
+	padding: clamp(44px, 9vh, 96px) 4vw 76px !important;
 	box-sizing: border-box;
 }
 
@@ -88,6 +88,10 @@ html.presenting main > * {
    block is a card with its own border and padding, so it keeps them. */
 html.presenting .present-slide {
 	margin: 0 !important;
+	/* The address carries the slide's id, and a browser scrolls to that id once the page has
+	   loaded, stopping the deck's own small scroll margin short of it: the slide slid up under
+	   the top edge. A margin taller than the screen keeps that scroll at the very top. */
+	scroll-margin-top: 100vh !important;
 }
 
 html.presenting header.present-slide,
