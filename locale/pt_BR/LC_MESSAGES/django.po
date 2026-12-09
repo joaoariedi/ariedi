@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ariedi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 00:02+0000\n"
+"POT-Creation-Date: 2026-12-09 11:05+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20-0300\n"
 "Last-Translator: João Ariedi <joaoariedi@gmail.com>\n"
 "Language-Team: pt_BR\n"
@@ -504,6 +504,9 @@ msgstr "Próximo slide"
 
 msgid "Language"
 msgstr "Idioma"
+
+msgid "Light theme"
+msgstr "Tema claro"
 
 msgid "Full screen"
 msgstr "Tela cheia"

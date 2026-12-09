@@ -13,6 +13,7 @@
  *   and go on at its end (Shift+Space, Page Up, Up the other way); Home and End; F is full
  *   screen; Escape leaves. P starts presenting. A swipe left or right turns the slide.
  * - A link to another part of the deck opens the slide that holds it.
+ * - The bar repeats the deck's own languages, and its light and dark themes when it has them.
  * - ?present in the address opens the deck presenting (no full screen: that needs a gesture).
  */
 (function () {
@@ -51,7 +52,7 @@
 	var presenting = false, slides = [], current = 0;
 	var baseFont = 16, fontBefore = '';
 	var selfResize = false, refitQueued = false, staysAfterFullscreen = false;
-	var idleTimer = 0, touch = null, languagePairs = [], focusBefore = null;
+	var idleTimer = 0, touch = null, languagePairs = [], focusBefore = null, themeButtons = [];
 
 	// The slides: every block of the deck's column that is on the page. A block inside a closed
 	// <details> is not, and the footer is the page's, not a slide.
@@ -190,6 +191,7 @@
 		current = -1;
 		go(start);
 		syncLanguages();
+		syncTheme();
 		wake();
 		if (byKeyboard) buttons.next.focus({ preventScroll: true });
 		// said again a frame after the bar appears, or screen readers miss the first "Slide 1 of N"
@@ -237,7 +239,24 @@
 		if (left && left.catch) left.catch(function () {});
 	}
 
+	// A deck with two themes has its own switch (two buttons that call setTheme) in the index,
+	// which is out of sight while presenting. The bar's button presses whichever one is not on.
+	function switchTheme() {
+		var other = themeButtons.filter(function (button) { return button.getAttribute('aria-pressed') !== 'true'; })[0];
+		if (!other) return;
+		other.click();
+		syncTheme();
+		if (presenting) fit();
+	}
+
+	// The bar's button reads "Light theme", pressed or not: pressed while the deck's light one is.
+	function syncTheme() {
+		var light = themeButtons.filter(function (button) { return /light/.test(button.getAttribute('onclick')); })[0];
+		if (light) buttons.theme.setAttribute('aria-pressed', light.getAttribute('aria-pressed') || 'false');
+	}
+
 	var ACTIONS = {
+		theme: switchTheme,
 		next: function () { go(current + 1); },
 		prev: function () { go(current - 1); },
 		first: function () { go(0); },
@@ -379,6 +398,8 @@
 
 	function init() {
 		buildLanguages();
+		themeButtons = Array.prototype.slice.call(document.querySelectorAll('nav.side button[onclick*="setTheme"]'));
+		buttons.theme.hidden = themeButtons.length !== 2;
 		if (!document.fullscreenEnabled) buttons.full.hidden = true;
 		bar.addEventListener('click', onBarClick);
 		document.addEventListener('keydown', onKey, true);

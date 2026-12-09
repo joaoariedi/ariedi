@@ -145,7 +145,7 @@ class PublicPagesSmokeTest(TestCase):
                 self.assertIn(f'<span class="present-word">{present}</span>', body, where)
                 self.assertIn(f'data-act="next" aria-label="{following}"', body, where)
                 self.assertIn(f'data-status="{status}" hidden>', body, where)
-                for action in ("prev", "next", "full", "exit"):
+                for action in ("prev", "next", "theme", "full", "exit"):
                     self.assertEqual(body.count(f'data-act="{action}"'), 1, where)
 
     def test_presentations_page_offers_to_present_each_deck(self):
@@ -189,6 +189,56 @@ class PublicPagesSmokeTest(TestCase):
             drawing = "\n".join(gen_field.canvas_svg(canvas))
             self.assertIn(drawing, hero, canvas["name"])
             self.assertIn(drawing, deck, canvas["name"])
+
+    @staticmethod
+    def _tokens(block):
+        """{name: value} for the custom properties declared in one CSS block."""
+        return dict(re.findall(r"--([\w-]+):\s*([^;]+);", block))
+
+    @staticmethod
+    def _contrast(one, other):
+        """WCAG contrast ratio of two #RRGGBB colours."""
+        def luminance(colour):
+            channels = [int(colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            red, green, blue = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in channels]
+            return 0.2126 * red + 0.7152 * green + 0.0722 * blue
+        lighter, darker = sorted((luminance(one), luminance(other)), reverse=True)
+        return (lighter + 0.05) / (darker + 0.05)
+
+    def test_agentic_ai_deck_has_a_light_theme(self):
+        """Dark is the deck's default; a switch sets data-theme="light", which redefines the colours."""
+        body = self.client.get("/presentations/organizational-intelligence").content.decode()
+        head = body.split("</head>")[0]
+        # a saved light theme is applied before the styles, so the page never flashes dark
+        self.assertLess(head.index("localStorage.getItem('d2d-theme')==='light'"), head.index("<style>"))
+        self.assertIn('onclick="setTheme(\'dark\')"', body)
+        self.assertIn('onclick="setTheme(\'light\')"', body)
+        self.assertRegex(body, r'<html lang="[^"]+">')   # no theme attribute as served: dark
+        dark = self._tokens(re.search(r":root\{(.*?)\n\}", body, re.S).group(1))
+        light = self._tokens(re.search(r'html\[data-theme="light"\]\{(.*?)\n\}', body, re.S).group(1))
+        fonts = {"display", "body", "mono"}
+        self.assertEqual(set(light), set(dark) - fonts)   # every colour has its light twin
+        self.assertEqual(dark["bg"].upper(), "#150A22")   # the night sheet is untouched
+        # outside the two token blocks nothing names a colour: styles, script and drawings use tokens
+        rest = re.sub(r'(:root|html\[data-theme="light"\])\{.*?\n\}', "", body, flags=re.S)
+        rest = re.sub(r'<nav id="site-return".*', "", rest, flags=re.S)   # the site's pill and bar have their own
+        rest = re.sub(r"<style>#site-return.*?</style>", "", rest, flags=re.S)
+        self.assertEqual(re.findall(r"#[0-9a-fA-F]{6}\b|rgba?\(", rest), [])
+        text_on = {   # each text colour with the surfaces it is drawn on
+            "ink": ("bg", "bg-soft", "card", "deep", "violet-soft", "orange-soft"),
+            "sub": ("bg", "bg-soft", "card", "deep", "violet-soft", "orange-soft"),
+            "mut": ("bg", "bg-soft", "card"),
+            "violet": ("bg", "bg-soft", "card", "violet-soft"),
+            "orange": ("bg", "bg-soft", "card", "orange-soft"),
+            "teal": ("bg", "bg-soft", "card"),
+            "ochre": ("bg", "bg-soft", "card"),
+            "on-violet": ("violet", "orange", "teal", "ochre", "chart-orange"),   # labels on filled marks
+        }
+        for theme in (dark, light):
+            for text, surfaces in text_on.items():
+                for surface in surfaces:
+                    ratio = self._contrast(theme[text], theme[surface])
+                    self.assertGreaterEqual(ratio, 4.5, f"{text} on {surface}: {ratio:.2f}")
 
     def test_menu_is_on_every_page_and_leads_back_to_home_sections(self):
         for prefix in ("", "/pt-br"):

@@ -1,12 +1,14 @@
 {% load static i18n %}{% comment %}
 The presentation controls serve_deck adds to a deck (deck-present.js runs them, deck-present.css
-styles them). The bar is hidden until the deck is presenting. A deck whose cover carries the
+styles them). The bar is hidden until the deck is presenting; its theme button shows only on a
+deck that has a light and a dark theme. A deck whose cover carries the
 site's field also gets the field's motion, without the site's drafting planes.
 {% endcomment %}<div id="deck-present-bar" role="group" aria-label="{% trans 'Presentation controls' %}" data-status="{% trans 'Slide {n} of {total}' %}" hidden>
 <button type="button" data-act="prev" aria-label="{% trans 'Previous slide' %}" title="{% trans 'Previous slide' %}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
 <span id="deck-present-count" aria-hidden="true"></span>
 <button type="button" data-act="next" aria-label="{% trans 'Next slide' %}" title="{% trans 'Next slide' %}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
 <span id="deck-present-langs" role="group" aria-label="{% trans 'Language' %}"></span>
+<button type="button" data-act="theme" aria-label="{% trans 'Light theme' %}" title="{% trans 'Light theme' %}" aria-pressed="false" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor" stroke="none"/></svg></button>
 <button type="button" data-act="full" aria-label="{% trans 'Full screen' %}" title="{% trans 'Full screen' %} (F)" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></button>
 <button type="button" data-act="exit" aria-label="{% trans 'Exit presentation' %}" title="{% trans 'Exit presentation' %} (Esc)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 3 10 10M13 3 3 13"/></svg></button>
 <span id="deck-present-status" role="status"></span>

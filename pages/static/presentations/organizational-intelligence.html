@@ -3,6 +3,7 @@
 <title>Como preparar sua empresa para a IA agêntica</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<script>try{if(localStorage.getItem('d2d-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
 <style>
 :root{
   /* layout idea: fixed index rail on the left, one fold per step of the loop, drill-downs collapsed under each fold */
@@ -15,16 +16,44 @@
   --display:"Chakra Petch","Segoe UI",Arial,sans-serif;
   --body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --mono:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;
+  /* what used to be literals, so the light theme can change them: text on a violet fill, the page
+     grid, the charts' second colour and heat scale, and the cover's field */
+  --on-violet:#150A22; --grid:rgba(169,112,240,.055);
+  --chart-orange:#E85D24; --heat-lo:#2A1747; --heat-hi:#D9BFFF;
+  --field-accent:#FF6B35; --field-dim:#7E51BC; --field-lit:#D4BBF2;
+  --nebula-core:#C89AF5; --nebula-mid:#8A4FD0; --nebula-edge:#150826; --nebula-strength:1;
+  --halo:rgba(200,154,245,.48); --halo-soft:rgba(200,154,245,.36); --pulse:#FFD9C7;
+  --field-glow:rgba(255,106,42,.55); --field-glow-strong:rgba(255,106,42,.76); --core-flash:#FF8A55;
+  --hover:#221338; --tip-hover:brightness(1.25);
   color-scheme:dark;
+}
+/* Light theme (the switch in the index sets data-theme on <html>; dark is the default). A light
+   lilac sheet, never pure white as the ground. Violet and orange are darker here than on the night
+   sheet: every text colour keeps at least 4.5:1 on every surface it sits on. */
+html[data-theme="light"]{
+  --bg:#F6F1FC; --bg-soft:#FBF9FE; --card:#FFFFFF; --deep:#ECE4F7;
+  --ink:#1C0E30; --sub:#4A3A63; --mut:#6A5A84;
+  --violet:#6D35C9; --violet-dim:#8A69CB; --violet-soft:#E9DDFA;
+  --orange:#B03A0B; --orange-soft:#FBE7DD;
+  --teal:#0B6B66; --ochre:#7E600A;
+  --line:#DDD0EE; --line-strong:#BBA4DE;
+  --on-violet:#FFFFFF; --grid:rgba(109,53,201,.07);
+  --chart-orange:#B03A0B; --heat-lo:#EDE3FA; --heat-hi:#4C1D95;
+  --field-accent:#E8541C; --field-dim:#AE93DE; --field-lit:#5B21B6;
+  --nebula-core:#A970F0; --nebula-mid:#A970F0; --nebula-edge:#F6F1FC; --nebula-strength:.8;
+  --halo:rgba(109,53,201,.22); --halo-soft:rgba(109,53,201,.16); --pulse:#7A2606;
+  --field-glow:rgba(232,84,28,.4); --field-glow-strong:rgba(232,84,28,.6); --core-flash:#F26A30;
+  --hover:#E9DDFA; --tip-hover:brightness(.88);
+  color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;
-  background-image:linear-gradient(rgba(169,112,240,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(169,112,240,.055) 1px,transparent 1px);background-size:24px 24px}
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
 a{color:inherit}
 body.lang-pt [data-lang]:not([data-lang="pt"]){display:none!important}
 body.lang-en [data-lang]:not([data-lang="en"]){display:none!important}
-::selection{background:var(--violet);color:#150A22}
+::selection{background:var(--violet);color:var(--on-violet)}
 :focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 
 .progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:30}
@@ -36,7 +65,9 @@ nav.side{width:264px;flex:0 0 264px;position:sticky;top:0;align-self:flex-start;
 .sw{display:flex;gap:.35rem;margin:0 0 .6rem;flex-wrap:wrap}
 .sw button{font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .65rem;border-radius:3px;cursor:pointer;border:1px solid var(--line-strong);background:transparent;color:var(--sub)}
 .sw button:hover{color:var(--ink);border-color:var(--violet)}
-.sw button[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#150A22}
+.sw button[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:var(--on-violet)}
+.sw .swi{width:.8rem;height:.8rem;margin-right:.35rem;vertical-align:top;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.k-violet{stroke:var(--violet)}.k-dim{stroke:var(--violet-dim)}.k-orange{stroke:var(--orange)}.k-teal{stroke:var(--teal)}.k-ochre{stroke:var(--ochre)}.k-sub{stroke:var(--sub)}
 .swl{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:.9rem 0 .3rem}
 .brand{font-family:var(--display);font-weight:700;font-size:1.02rem;line-height:1.2;text-transform:uppercase;letter-spacing:.02em;margin:1.1rem 0 .2rem}
 .brand small{display:block;font-family:var(--mono);font-weight:400;font-size:.6rem;letter-spacing:.1em;color:var(--mut);margin-top:.3rem;text-transform:uppercase}
@@ -45,7 +76,7 @@ nav.side{width:264px;flex:0 0 264px;position:sticky;top:0;align-self:flex-start;
 .mini a:hover circle.st{stroke:var(--ink)}
 .mini a.on circle.st{fill:var(--orange);stroke:var(--orange)}
 .mini text{font-family:var(--mono);font-size:9px;fill:var(--sub);text-anchor:middle;pointer-events:none}
-.mini a.on text{fill:#150A22;font-weight:600}
+.mini a.on text{fill:var(--on-violet);font-weight:600}
 .mini .mc{font-family:var(--display);font-size:11px;fill:var(--ink);font-weight:600;text-transform:uppercase}
 .navgroup{margin:0 0 .9rem}
 .navgroup>b{display:block;font-family:var(--mono);font-weight:600;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:0 0 .3rem}
@@ -87,18 +118,18 @@ header.hero{padding:3.2rem 0 1rem;scroll-margin-top:1rem}
 .field-narrow .field-in path{stroke:url(#field-signal-narrow)}
 .field .field-depth[data-depth="0"] path{opacity:.32}
 .field .field-depth[data-depth="2"] path{stroke-width:1.25px;opacity:.75}
-.field .field-out path{stroke-width:1.25px;filter:drop-shadow(0 0 2px rgba(200,154,245,.36))}
-.field .field-rings circle{filter:drop-shadow(0 0 3px rgba(200,154,245,.48))}
+.field .field-out path{stroke-width:1.25px;filter:drop-shadow(0 0 2px var(--halo-soft))}
+.field .field-rings circle{filter:drop-shadow(0 0 3px var(--halo))}
 .field .field-rings .core{fill:var(--card)}
 .field .field-nebula{stroke:none;pointer-events:none}
-.field .nebula-core{stop-color:#C89AF5;stop-opacity:.24}
-.field .nebula-mid{stop-color:#8A4FD0;stop-opacity:.096}
-.field .nebula-edge{stop-color:#150826;stop-opacity:0}
-.field .signal-dim{stop-color:#7E51BC}
-.field .signal-lit{stop-color:#D4BBF2}
-.field .decision{stroke:var(--orange);stroke-width:2px;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 3px rgba(255,106,42,.55))}
-.field .decision-dot{fill:var(--orange);stroke:none;filter:drop-shadow(0 0 3px rgba(255,106,42,.55))}
-.field .decision-pulse{stroke:#FFD9C7;stroke-width:3px;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:6 100;stroke-dashoffset:6;opacity:0;filter:drop-shadow(0 0 6px rgba(255,106,42,.76))}
+.field .nebula-core{stop-color:var(--nebula-core);stop-opacity:calc(.24*var(--nebula-strength))}
+.field .nebula-mid{stop-color:var(--nebula-mid);stop-opacity:calc(.096*var(--nebula-strength))}
+.field .nebula-edge{stop-color:var(--nebula-edge);stop-opacity:0}
+.field .signal-dim{stop-color:var(--field-dim)}
+.field .signal-lit{stop-color:var(--field-lit)}
+.field .decision{stroke:var(--field-accent);stroke-width:2px;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 3px var(--field-glow))}
+.field .decision-dot{fill:var(--field-accent);stroke:none;filter:drop-shadow(0 0 3px var(--field-glow))}
+.field .decision-pulse{stroke:var(--pulse);stroke-width:3px;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:6 100;stroke-dashoffset:6;opacity:0;filter:drop-shadow(0 0 6px var(--field-glow-strong))}
 @media (prefers-reduced-motion:no-preference){
   .field .decision{transform-box:fill-box;transform-origin:50% 0;animation:decision-draw .9s cubic-bezier(.2,.7,.2,1) .3s both}
   .field .decision-dot{transform-box:fill-box;transform-origin:50% 50%;animation:decision-land .3s ease-out 1.15s both}
@@ -109,7 +140,7 @@ header.hero{padding:3.2rem 0 1rem;scroll-margin-top:1rem}
 @keyframes decision-draw{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes decision-land{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
 @keyframes decision-pulse{0%{stroke-dashoffset:6;opacity:1}15%{stroke-dashoffset:-94;opacity:1}16%,100%{stroke-dashoffset:-94;opacity:0}}
-@keyframes core-flash{0%,14%{fill:var(--card)}16%{fill:#FF8A55}30%,100%{fill:var(--card)}}
+@keyframes core-flash{0%,14%{fill:var(--card)}16%{fill:var(--core-flash)}30%,100%{fill:var(--card)}}
 .herofig>.field-label-data{left:0;top:0}
 .herofig>.field-label-intelligence{right:calc(var(--fig-h)*var(--wide));top:0}
 .herofig>.field-label-information{right:0;top:0}
@@ -206,14 +237,14 @@ td.n,th.n{text-align:right}
 .ch .ax{font-family:var(--mono);font-size:11.5px;fill:var(--mut)}
 .ch .vl{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--ink)}
 .ch .dl{font-family:var(--mono);font-size:11px;fill:var(--sub)}
-.ch .inv{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:#150A22}
+.ch .inv{font-family:var(--mono);font-size:11.5px;font-weight:600;fill:var(--on-violet)}
 .ch .gr{stroke:var(--line);stroke-width:1}
 .ch .zero{stroke:var(--line-strong);stroke-width:1.5}
 .ch .ln{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ch .mk{stroke:var(--orange);stroke-width:1.5;stroke-dasharray:5 4}
 .ch .pn{fill:none;stroke:var(--line)}
 .ch [data-tip]{cursor:default}
-.ch [data-tip]:hover{filter:brightness(1.25)}
+.ch [data-tip]:hover{filter:var(--tip-hover)}
 .lg{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin-top:.6rem;font-family:var(--mono);font-size:.66rem;color:var(--sub)}
 .lg i{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.35rem;vertical-align:-.05rem}
 #tip{position:fixed;z-index:40;pointer-events:none;background:var(--deep);border:1px solid var(--line-strong);color:var(--ink);font-family:var(--mono);font-size:.7rem;padding:.3rem .5rem;border-radius:3px;display:none;max-width:16rem}
@@ -227,11 +258,11 @@ td.n,th.n{text-align:right}
 details.deep{margin:1.6rem 0 0;border:1px solid var(--line-strong);border-radius:4px;background:var(--bg-soft)}
 details.deep>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;flex-wrap:wrap}
 details.deep>summary::-webkit-details-marker{display:none}
-details.deep>summary:hover{background:var(--card)}
+details.deep>summary:hover{background:var(--hover)}
 .stitle{flex:1 1 14rem}
 .stitle b{display:block;font-family:var(--display);font-size:1.1rem;text-transform:uppercase;letter-spacing:.02em}
 .stitle span{font-size:.86rem;color:var(--sub)}
-.stoggle{font-family:var(--mono);font-size:.64rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#150A22;background:var(--violet);padding:.35rem .8rem;border-radius:3px;white-space:nowrap}
+.stoggle{font-family:var(--mono);font-size:.64rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--on-violet);background:var(--violet);padding:.35rem .8rem;border-radius:3px;white-space:nowrap}
 details.deep[open] .stoggle{background:transparent;color:var(--violet);box-shadow:inset 0 0 0 1px var(--violet-dim)}
 details.deep .c{display:none}details.deep[open] .o{display:none}details.deep[open] .c{display:inline}
 .deepbody{padding:.2rem 1.2rem 1.5rem;border-top:1px dashed var(--line-strong)}
@@ -251,6 +282,11 @@ footer.end{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);f
   .wrap{display:block}
   nav.side{position:sticky;top:0;z-index:20;width:auto;height:auto;border-right:none;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;overflow:visible;padding:.5rem .8rem 0}
   .brand,.mini,.swl,.navgroup>b{display:none}
+  /* the bar is tight: the theme switch is one button, the mark of the theme you would switch to
+     (a sun on the dark sheet, a moon on the light one); its word is still read aloud */
+  .sw-theme button[aria-pressed="true"]{display:none}
+  .sw-theme .swt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .sw-theme .swi{margin-right:0}
   .sw{flex:0 0 auto;margin:0;flex-wrap:nowrap}
   .sw button{padding:.42rem .7rem}
   .navscroll{flex:1 0 100%;display:flex;overflow-x:auto;scrollbar-width:none;margin:0 -.8rem;padding:0 .8rem}
@@ -262,6 +298,10 @@ footer.end{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);f
   .g2,.g3,.g4,.g5,.qq{grid-template-columns:minmax(0,1fr)}
   .refs{grid-template-columns:repeat(2,1fr)}
   .herofig{--fig-h:15rem}
+}
+/* the narrowest phones: tighter switches, so the theme button stays on the same row */
+@media (max-width:340px){
+  .sw button{padding:.42rem .45rem}
 }
 @media (max-width:640px){
   .herofig{height:auto;aspect-ratio:440/248}
@@ -313,6 +353,8 @@ footer.end{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);f
   <div class="sw" role="group" aria-label="Idioma / Language"><button id="btn-pt" aria-pressed="true" onclick="setLang('pt')">PT-BR</button><button id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button></div>
   <p class="swl"><span data-lang="pt">Versão</span><span data-lang="en">Version</span></p>
   <div class="sw" role="group" aria-label="Versão"><button id="btn-short" aria-pressed="true" onclick="setMode(false)"><span data-lang="pt">Curta</span><span data-lang="en">Short</span></button><button id="btn-long" aria-pressed="false" onclick="setMode(true)"><span data-lang="pt">Estendida</span><span data-lang="en">Extended</span></button></div>
+  <p class="swl"><span data-lang="pt">Tema</span><span data-lang="en">Theme</span></p>
+  <div class="sw sw-theme" role="group" aria-label="Tema / Theme"><button id="btn-dark" aria-pressed="true" onclick="setTheme('dark')"><svg class="swi" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5A5.5 5.5 0 0 1 6.5 3 5.5 5.5 0 1 0 13 9.5z"/></svg><span class="swt"><span data-lang="pt">Escuro</span><span data-lang="en">Dark</span></span></button><button id="btn-light" aria-pressed="false" onclick="setTheme('light')"><svg class="swi" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M3 13l1.4-1.4M11.6 4.4 13 3"/></svg><span class="swt"><span data-lang="pt">Claro</span><span data-lang="en">Light</span></span></button></div>
   <p class="brand"><span data-lang="pt">Como preparar sua empresa para a IA agêntica</span><span data-lang="en">How to prepare your company for agentic AI</span><small><span data-lang="pt">Do ruído ao sinal, do sinal à decisão</span><span data-lang="en">From noise to signal, from signal to decision</span></small></p>
   <svg class="mini" viewBox="0 0 150 150" id="mini" aria-label="O ciclo"></svg>
   <div class="navscroll"><div class="navgroup"><b><span data-lang="pt">Abertura</span><span data-lang="en">Opening</span></b><a href="#capa"><span data-lang="pt">Capa</span><span data-lang="en">Cover</span></a><a href="#lacunas"><span data-lang="pt">Cinco lacunas</span><span data-lang="en">Five gaps</span></a><a href="#ciclo"><span data-lang="pt">O ciclo</span><span data-lang="en">The loop</span></a><a href="#fundamentos"><span data-lang="pt">Fundamentos</span><span data-lang="en">Foundations</span></a></div>
@@ -458,8 +500,8 @@ footer.end{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);f
     <p><span data-lang="pt">Um dado é sempre um sinal de outra coisa. Entre a palavra e o mundo existe uma convenção.</span><span data-lang="en">A piece of data is always a sign of something else. Between the word and the world there is a convention.</span></p>
     <figure class="diagram"><div class="flow">
       <div class="pnode"><i><span data-lang="pt">Significante</span><span data-lang="en">Signifier</span></i><b style="font-size:1.8rem;font-style:italic;text-transform:none">casa</b><span><span data-lang="pt">a forma: a palavra escrita</span><span data-lang="en">the form: the written word</span></span></div><div class="arr">→</div>
-      <div class="pnode"><i><span data-lang="pt">Significado</span><span data-lang="en">Signified</span></i><svg viewBox="0 0 60 44" width="78" aria-hidden="true"><path d="M8 22 30 6l22 16v18H8z M24 40V28h12v12" fill="none" stroke="#A970F0" stroke-width="2" stroke-linejoin="round"/></svg><span><span data-lang="pt">o conceito: uma casa</span><span data-lang="en">the concept: a house</span></span></div><div class="arr">→</div>
-      <div class="pnode"><i><span data-lang="pt">Símbolo</span><span data-lang="en">Symbol</span></i><svg viewBox="0 0 130 44" width="170" aria-hidden="true" fill="none" stroke-width="1.6" stroke-linejoin="round"><path d="M3 20 12 12l9 8v9H3z" stroke="#A970F0"/><path d="M27 22 36 8l9 14v7H27z" stroke="#FF6B35"/><path d="M51 18h18v11H51z M51 18l9-5 9 5" stroke="#1AA39D"/><path d="M75 29V16l6-6 6 6v13z" stroke="#B08A1A"/><path d="M93 22 104 14l11 8v7H93z" stroke="#C3B3DA"/><path d="M3 42v-6l5-4 5 4v6z M20 42v-8h10v8z M20 34l5-3 5 3 M38 42V32l7-5 7 5v10z M60 42v-5l4-3 4 3v5z M76 42v-9h9v9z M76 33l4.5-4 4.5 4 M94 42V31l8-4 8 4v11z" stroke="#6C44A6"/></svg><span><span data-lang="pt">as muitas representações que a cultura aceita</span><span data-lang="en">the many representations a culture accepts</span></span></div>
+      <div class="pnode"><i><span data-lang="pt">Significado</span><span data-lang="en">Signified</span></i><svg viewBox="0 0 60 44" width="78" aria-hidden="true"><path d="M8 22 30 6l22 16v18H8z M24 40V28h12v12" fill="none" class="k-violet" stroke-width="2" stroke-linejoin="round"/></svg><span><span data-lang="pt">o conceito: uma casa</span><span data-lang="en">the concept: a house</span></span></div><div class="arr">→</div>
+      <div class="pnode"><i><span data-lang="pt">Símbolo</span><span data-lang="en">Symbol</span></i><svg viewBox="0 0 130 44" width="170" aria-hidden="true" fill="none" stroke-width="1.6" stroke-linejoin="round"><path d="M3 20 12 12l9 8v9H3z" class="k-violet"/><path d="M27 22 36 8l9 14v7H27z" class="k-orange"/><path d="M51 18h18v11H51z M51 18l9-5 9 5" class="k-teal"/><path d="M75 29V16l6-6 6 6v13z" class="k-ochre"/><path d="M93 22 104 14l11 8v7H93z" class="k-sub"/><path d="M3 42v-6l5-4 5 4v6z M20 42v-8h10v8z M20 34l5-3 5 3 M38 42V32l7-5 7 5v10z M60 42v-5l4-3 4 3v5z M76 42v-9h9v9z M76 33l4.5-4 4.5 4 M94 42V31l8-4 8 4v11z" class="k-dim"/></svg><span><span data-lang="pt">as muitas representações que a cultura aceita</span><span data-lang="en">the many representations a culture accepts</span></span></div>
     </div></figure>
     <h3><span data-lang="pt">Dado</span><span data-lang="en">Data</span></h3>
     <p><span data-lang="pt">Conjuntos de valores armazenados simbolicamente como pontos num espaço multidimensional não euclidiano.</span><span data-lang="en">Sets of values stored symbolically as points in a non-Euclidean multidimensional space.</span></p>
@@ -744,7 +786,7 @@ footer.end{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);f
 
 <section id="duvidas">
   <h2><span data-lang="pt">Dúvidas, anseios, desejos</span><span data-lang="en">Questions, worries, wishes</span></h2>
-  <svg viewBox="0 0 360 150" width="360" style="max-width:100%;margin-top:1.2rem" aria-hidden="true" fill="none" stroke="#A970F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M40 96h280v22H40z"/><path d="M40 96c0-30 10-52 40-52h34c14 0 20 10 20 24v28"/><path d="M56 118v18M304 118v18"/><path d="M134 82h170c10 0 16 6 16 14" stroke="#6C44A6"/><path d="M20 140h320" stroke="#FF6B35" stroke-dasharray="10 6"/></svg>
+  <svg viewBox="0 0 360 150" width="360" style="max-width:100%;margin-top:1.2rem" aria-hidden="true" fill="none" class="k-violet" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M40 96h280v22H40z"/><path d="M40 96c0-30 10-52 40-52h34c14 0 20 10 20 24v28"/><path d="M56 118v18M304 118v18"/><path d="M134 82h170c10 0 16 6 16 14" class="k-dim"/><path d="M20 140h320" class="k-orange" stroke-dasharray="10 6"/></svg>
   <footer class="end"><span><span data-lang="pt">Como preparar sua empresa para a IA agêntica</span><span data-lang="en">How to prepare your company for agentic AI</span> · João Ariedi</span><span><span data-lang="pt">versão 0.3.1</span><span data-lang="en">version 0.3.1</span></span></footer>
 </section>
 
@@ -761,13 +803,34 @@ function setLang(l){
   try{localStorage.setItem('d2d-lang',l);}catch(e){}
   if(window.renderAll)renderAll();
 }
+// Dark is the deck's own look; light is the alternative (see the tokens). The choice is kept, and
+// a line in <head> applies a saved light theme before the first paint.
+function setTheme(t){
+  if(t!=='light')t='dark';
+  if(t==='light')document.documentElement.setAttribute('data-theme','light');else document.documentElement.removeAttribute('data-theme');
+  var had=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('.sw-theme');
+  markTheme();
+  // on narrow screens the switch is one button and the pressed one hides: keep focus on the other
+  if(had&&!document.activeElement.getClientRects().length)document.getElementById(t==='light'?'btn-dark':'btn-light').focus();
+  try{localStorage.setItem('d2d-theme',t);}catch(e){}
+  if(window.renderAll)renderAll();
+}
+function markTheme(){var light=document.documentElement.getAttribute('data-theme')==='light';
+  document.getElementById('btn-dark').setAttribute('aria-pressed',String(!light));
+  document.getElementById('btn-light').setAttribute('aria-pressed',String(light));}
 function setMode(open){
   document.querySelectorAll('details.deep').forEach(function(d){d.open=open;});
   document.getElementById('btn-short').setAttribute('aria-pressed',String(!open));
   document.getElementById('btn-long').setAttribute('aria-pressed',String(open));
 }
 (function(){
-var C=['#A970F0','#E85D24','#1AA39D','#B08A1A'],INK='#F1E9FB',SURF='#1B0F2B',MQ=window.matchMedia('(max-width:640px)'),MOB=MQ.matches;
+// The charts' colours are the page's tokens, read again on every render, so they follow the theme.
+var C,INK,SURF,P={};
+function readPalette(){var cs=getComputedStyle(document.documentElement);
+  ['bg-soft','card','ink','sub','violet','violet-dim','orange','orange-soft','teal','ochre','line','chart-orange','heat-lo','heat-hi'].forEach(function(n){P[n]=cs.getPropertyValue('--'+n).trim();});
+  C=[P.violet,P['chart-orange'],P.teal,P.ochre];INK=P.ink;SURF=P['bg-soft'];}
+readPalette();
+var MQ=window.matchMedia('(max-width:640px)'),MOB=MQ.matches;
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
 function S(W,H,inner,label){return '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(label||'')+'">'+inner+'</svg>';}
 function tx(x,y,s,cls,anchor){return '<text class="'+(cls||'ax')+'" x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'"'+(anchor?' text-anchor="'+anchor+'"':'')+'>'+esc(s)+'</text>';}
@@ -782,12 +845,12 @@ function MO(){return T(['jan','fev','mar','abr','mai','jun','jul'],['Jan','Feb',
 function rnd(seed){var s=seed;return function(){s=(s*16807)%2147483647;return s/2147483647;};}
 function mix(a,b,t){function h(c,i){return parseInt(c.substr(1+i*2,2),16);}var o='#';for(var i=0;i<3;i++){var v=Math.round(h(a,i)+(h(b,i)-h(a,i))*t).toString(16);o+=(v.length<2?'0':'')+v;}return o;}
 
-function ring(items,W,H,R,center,nr){var cx=W/2,cy=H/2,n=items.length,o='<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="none" stroke="#6C44A6" stroke-width="1.5" stroke-dasharray="4 5"/>';
+function ring(items,W,H,R,center,nr){var cx=W/2,cy=H/2,n=items.length,o='<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="none" stroke="'+P['violet-dim']+'" stroke-width="1.5" stroke-dasharray="4 5"/>';
   for(var i=0;i<n;i++){var am=(i+.5)*2*Math.PI/n-Math.PI/2,ax=cx+R*Math.cos(am),ay=cy+R*Math.sin(am),deg=am*180/Math.PI+90;
-    o+='<path d="M-5,4 L5,0 L-5,-4z" fill="#A970F0" transform="translate('+ax.toFixed(1)+','+ay.toFixed(1)+') rotate('+deg.toFixed(1)+')"/>';}
+    o+='<path d="M-5,4 L5,0 L-5,-4z" fill="'+P.violet+'" transform="translate('+ax.toFixed(1)+','+ay.toFixed(1)+') rotate('+deg.toFixed(1)+')"/>';}
   items.forEach(function(it,i){var a=i*2*Math.PI/n-Math.PI/2,x=cx+R*Math.cos(a),y=cy+R*Math.sin(a),c=Math.cos(a),s=Math.sin(a),
     lx=x+(nr+10)*c,ly=y+(nr+16)*s+4,an=c>.3?'start':c<-.3?'end':'middle';
-    var g='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+nr+'" fill="'+(it.hot?'#2E160F':'#221338')+'" stroke="'+(it.hot?'#FF6B35':'#A970F0')+'" stroke-width="1.5"/>'+tx(x,y+4,it.n,'vl','middle')+tx(lx,ly,it.t,'vl',an);
+    var g='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+nr+'" fill="'+(it.hot?P['orange-soft']:P.card)+'" stroke="'+(it.hot?P.orange:P.violet)+'" stroke-width="1.5"/>'+tx(x,y+4,it.n,'vl','middle')+tx(lx,ly,it.t,'vl',an);
     o+=it.href?'<a href="'+it.href+'">'+g+'</a>':g;});
   center.forEach(function(l,i){o+=tx(cx,cy+(i-(center.length-1)/2)*16+4,l,i===0?'vl':'ax','middle');});
   return S(W,H,o,'ciclo');}
@@ -852,9 +915,9 @@ CH.clus=function(){var W=520,H=240,r=rnd(11),cs=[[3,7.2],[7.3,7.6],[2.6,2.6],[7,
   return S(W,H,o,'clustering')+LG([[C[0],T('Grupo A (círculo)','Group A (circle)')],[C[1],T('Grupo B (quadrado)','Group B (square)')],[C[2],T('Grupo C (triângulo)','Group C (triangle)')],[C[3],T('Grupo D (losango)','Group D (diamond)')]]);};
 CH.heat=function(){var W=520,H=220,days=T(['seg','ter','qua','qui','sex','sáb','dom'],['Mon','Tue','Wed','Thu','Fri','Sat','Sun']),cw=(W-46)/13,chh=(H-26)/7,o='';
   for(var d=0;d<7;d++){o+=tx(38,d*chh+chh/2+4,days[d],'ax','end');for(var h=0;h<13;h++){var hr=h+8,v=Math.exp(-Math.pow(hr-12.5,2)/5)*.6+Math.exp(-Math.pow(hr-19,2)/3)*(d>4?1:.75)+(d>4?.12:0)+((d*7+h*3)%5)*.03;v=Math.min(1,v);
-    o+='<rect x="'+(46+h*cw+1)+'" y="'+(d*chh+1)+'" width="'+(cw-2)+'" height="'+(chh-2)+'" rx="2" fill="'+mix('#2A1747','#D9BFFF',v)+'" data-tip="'+esc(days[d]+' '+hr+'h: '+Math.round(v*100))+'"/>';}}
+    o+='<rect x="'+(46+h*cw+1)+'" y="'+(d*chh+1)+'" width="'+(cw-2)+'" height="'+(chh-2)+'" rx="2" fill="'+mix(P['heat-lo'],P['heat-hi'],v)+'" data-tip="'+esc(days[d]+' '+hr+'h: '+Math.round(v*100))+'"/>';}}
   for(var h2=0;h2<13;h2+=2)o+=tx(46+h2*cw+cw/2,H-8,(h2+8)+'h','ax','middle');
-  return S(W,H,o,'heatmap')+'<div class="lg"><span>'+T('menos vendas','fewer sales')+'</span><span><i style="width:5rem;background:linear-gradient(90deg,#2A1747,#D9BFFF)"></i>'+T('mais vendas','more sales')+'</span></div>';};
+  return S(W,H,o,'heatmap')+'<div class="lg"><span>'+T('menos vendas','fewer sales')+'</span><span><i style="width:5rem;background:linear-gradient(90deg,var(--heat-lo),var(--heat-hi))"></i>'+T('mais vendas','more sales')+'</span></div>';};
 CH.scat=function(){var W=520,H=230,m={l:40,r:10,t:10,b:36},r=rnd(5),x=sc(0,500,m.l,W-m.r),y=sc(0,12,H-m.b,m.t),o=grid(W,m,y,[0,4,8,12]);
   for(var i=0;i<46;i++){var a=40+r()*440,b=Math.max(.6,Math.min(11.6,10.5-a*.017+(r()-.5)*4));o+=dot(x(a),y(b),C[0],'R$ '+Math.round(a)+' · '+b.toFixed(1).replace('.',T(',','.'))+T(' compras/ano',' purchases/yr'));}
   o+='<line class="ln" x1="'+x(40)+'" y1="'+y(9.8)+'" x2="'+x(480)+'" y2="'+y(2.3)+'" stroke="'+INK+'"/>';
@@ -869,7 +932,7 @@ CH.line=function(){var W=520,H=220,m={l:38,r:44,t:12,b:26},r=rnd(21),v=[],c=100,
   o+=tx(x(0),H-8,'2025','ax')+tx(x(52),H-8,'2026','ax','middle')+'<rect x="'+m.l+'" y="'+m.t+'" width="'+(W-m.l-m.r)+'" height="'+(H-m.t-m.b)+'" fill="transparent" id="lhit"/>';
   return S(W,H,o,'linha');};
 CH.slope=function(){var W=520,H=250,d=[[T('Atendimento','Service'),86,92],[T('Produto','Product'),78,80],[T('Entrega','Delivery'),70,73],[T('Preço','Price'),62,50],[T('Suporte','Support'),54,36]],xa=190,xb=370,y=sc(30,95,H-14,34),o=tx(xa,16,'2025','ax','middle')+tx(xb,16,'2026','ax','middle');
-  d.forEach(function(r){var dn=r[2]<r[1],c=dn?C[1]:'#6C44A6';
+  d.forEach(function(r){var dn=r[2]<r[1],c=dn?C[1]:P['violet-dim'];
     o+='<line class="ln" x1="'+xa+'" y1="'+y(r[1])+'" x2="'+xb+'" y2="'+y(r[2])+'" stroke="'+c+'" stroke-width="'+(dn?3:2)+'" data-tip="'+esc(r[0]+': '+r[1]+' → '+r[2])+'"/>'+dot(xa,y(r[1]),c)+dot(xb,y(r[2]),c)+tx(xa-12,y(r[1])+4,r[0]+'  '+r[1],dn?'vl':'ax','end')+tx(xb+12,y(r[2])+4,r[2],dn?'vl':'ax');});
   return S(W,H,o,'slopegraph');};
 CH.stack=function(){var W=520,H=230,m={l:34,r:8,t:12,b:26},g=T(['Sul','Sudeste','Nordeste',MOB?'C.-Oeste':'Centro-Oeste'],['South','Southeast','Northeast','Midwest']),d=[[12,8,5],[20,14,9],[9,6,3],[6,5,2]],nm=T(['Linha A','Linha B','Linha C'],['Line A','Line B','Line C']),y=sc(0,45,H-m.b,m.t),bw=(W-m.l-m.r)/4,o=grid(W,m,y,[0,15,30,45]);
@@ -881,21 +944,21 @@ CH.pct=function(){var W=520,H=150,rows=[[T('Clientes','Customers'),[62,25,10,3]]
 CH.wf=function(){var W=620,H=MOB?262:240,m={l:MOB?44:34,r:8,t:MOB?24:18,b:MOB?48:26},st=[[T('Vendas','Sales'),0,60,2],[T('Consultoria','Consulting'),60,140,2],[T('Rec. líquida','Net revenue'),0,140,0],[T('Compras','Purchases'),140,100,1],[T('Outras desp.','Other exp.'),100,80,1],[T('Lucro','Profit'),0,80,0]],y=sc(0,160,H-m.b,m.t),bw=(W-m.l-m.r)/6,o=grid(W,m,y,[0,40,80,120,160]);
   st.forEach(function(s,i){var x=m.l+i*bw+bw*.18,w=bw*.64,d=s[2]-s[1],lab=s[3]===0?s[2]:(d>0?'+':'−')+Math.abs(d);
     o+=(s[3]===0?bar(x,w,y(0),y(s[2]),C[0],s[0]+': '+s[2]):seg(x,w,y(s[1]),y(s[2]),C[s[3]],s[0]+': '+lab))+tx(x+w/2,y(Math.max(s[1],s[2]))-6,lab,'vl','middle')+tx(x+w/2,H-8-(MOB&&i%2===0?20:0),s[0],'ax','middle');
-    if(i<5)o+='<line class="gr" x1="'+(x+w)+'" x2="'+(x+bw)+'" y1="'+y(s[2])+'" y2="'+y(s[2])+'" style="stroke:#8E7BAA"/>';});
+    if(i<5)o+='<line class="gr" x1="'+(x+w)+'" x2="'+(x+bw)+'" y1="'+y(s[2])+'" y2="'+y(s[2])+'" style="stroke:var(--mut)"/>';});
   return S(W,H,o,'waterfall')+LG([[C[2],T('Aumento','Increase')],[C[1],T('Redução','Decrease')],[C[0],'Total']]);};
 CH.tree=function(){var W=520,H=220,o='',b=[[0,0,234,134,C[0],T('Assinatura mensal','Monthly subscription'),28],[0,134,234,86,C[0],T('Assinatura anual','Annual subscription'),17],[234,0,156,132,C[2],T('Implantação','Onboarding'),18],[234,132,156,88,C[2],T('Treinamento','Training'),12],[390,0,130,132,C[3],T('Licenças','Licences'),15],[390,132,130,88,C[1],T('Outros','Other'),10]];
   b.forEach(function(r){o+='<rect x="'+(r[0]+1)+'" y="'+(r[1]+1)+'" width="'+(r[2]-2)+'" height="'+(r[3]-2)+'" rx="2" fill="'+r[4]+'" data-tip="'+esc(r[5]+': '+r[6]+'%')+'"/>'+tx(r[0]+10,r[1]+20,r[5],'inv')+tx(r[0]+10,r[1]+36,r[6]+'%','inv');});
   return S(W,H,o,'treemap');};
 
-function cloud(){var w=T([['dados',2.4],['decisão',2.1],['medida',1.9],['indicador',1.5],['ciclo',1.4],['meta',1.2],['fonte',1.1],['dono',1.3],['OKR',1.2],['churn',1],['qualitativo',1.1],['pipeline',.95],['média',.9],['painel',1],['cadência',.9],['fator de sucesso',1.15]],[['data',2.4],['decision',2.1],['measure',1.9],['indicator',1.5],['loop',1.4],['goal',1.2],['source',1.1],['owner',1.3],['OKR',1.2],['churn',1],['qualitative',1.1],['pipeline',.95],['mean',.9],['dashboard',1],['cadence',.9],['success factor',1.15]]),cl=['#F1E9FB','#A970F0','#C3B3DA','#FF6B35'];
+function cloud(){var w=T([['dados',2.4],['decisão',2.1],['medida',1.9],['indicador',1.5],['ciclo',1.4],['meta',1.2],['fonte',1.1],['dono',1.3],['OKR',1.2],['churn',1],['qualitativo',1.1],['pipeline',.95],['média',.9],['painel',1],['cadência',.9],['fator de sucesso',1.15]],[['data',2.4],['decision',2.1],['measure',1.9],['indicator',1.5],['loop',1.4],['goal',1.2],['source',1.1],['owner',1.3],['OKR',1.2],['churn',1],['qualitative',1.1],['pipeline',.95],['mean',.9],['dashboard',1],['cadence',.9],['success factor',1.15]]),cl=[P.ink,P.violet,P.sub,P.orange];
   document.getElementById('cloud').innerHTML=w.map(function(d,i){return '<span style="font-size:'+d[1]+'rem;font-weight:'+(d[1]>1.4?700:500)+';color:'+cl[i%4]+'">'+d[0]+'</span>';}).join('');}
 
 var steps=['medir','dados','arquitetura','trazer','limpar','expor','avaliar','recomecar'],cur='';
-function mini(){var o='<circle cx="75" cy="75" r="54" fill="none" stroke="#33204D" stroke-width="1.5"/>';
+function mini(){var o='<circle cx="75" cy="75" r="54" fill="none" stroke="'+P.line+'" stroke-width="1.5"/>';
   steps.forEach(function(id,i){var a=i*Math.PI/4-Math.PI/2,x=75+54*Math.cos(a),y=75+54*Math.sin(a);o+='<a href="#'+id+'" data-s="'+id+'"'+(id===cur?' class="on"':'')+'><circle class="st" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="11"/><text x="'+x.toFixed(1)+'" y="'+(y+3).toFixed(1)+'">'+(i+1)+'</text></a>';});
   o+='<text class="mc" x="75" y="79">'+T('ciclo','loop')+'</text>';document.getElementById('mini').innerHTML=o;}
 
-window.renderAll=function(){document.querySelectorAll('.ch').forEach(function(el){var f=CH[el.getAttribute('data-ch')];if(f)el.innerHTML=f();});cloud();mini();};
+window.renderAll=function(){readPalette();document.querySelectorAll('.ch').forEach(function(el){var f=CH[el.getAttribute('data-ch')];if(f)el.innerHTML=f();});cloud();mini();};
 
 // tooltip
 var tip=document.getElementById('tip');
@@ -926,6 +989,7 @@ document.addEventListener('keydown',function(e){if(e.target.closest&&e.target.cl
   secs[Math.max(0,Math.min(secs.length-1,idx+dir))].scrollIntoView();e.preventDefault();});
 
 var saved=null;try{saved=localStorage.getItem('d2d-lang');}catch(e){}
+markTheme();
 if(saved&&saved!=='pt'&&LANGS[saved])setLang(saved);else renderAll();
 onScroll();if(location.hash)openFor(location.hash.slice(1));
 })();
