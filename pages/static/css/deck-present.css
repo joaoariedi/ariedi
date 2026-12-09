@@ -73,7 +73,8 @@ html.presenting main {
 	min-height: 100vh;
 	min-height: 100dvh;
 	margin: 0 !important;
-	padding: 24px 4vw 68px !important;
+	/* top: room to breathe above a slide taller than the screen, which starts at the top */
+	padding: clamp(44px, 9vh, 96px) 4vw 76px !important;
 	box-sizing: border-box;
 }
 
@@ -83,10 +84,21 @@ html.presenting main > * {
 	margin: auto !important;
 }
 
+/* The cover fits one screen: its column opens to the screen's width, so making the type smaller
+   does not make the cover narrower (deck-present.js, fitCover). A deck may cap that width with
+   --present-cover-width, for a cover drawing that only works up to some width. */
+html.presenting.present-cover main > * {
+	max-width: var(--present-cover-width, none) !important;
+}
+
 /* A slide drops the separators that divide it from its neighbours on the long page. A <details>
    block is a card with its own border and padding, so it keeps them. */
 html.presenting .present-slide {
 	margin: 0 !important;
+	/* The address carries the slide's id, and a browser scrolls to that id once the page has
+	   loaded, stopping the deck's own small scroll margin short of it: the slide slid up under
+	   the top edge. A margin taller than the screen keeps that scroll at the very top. */
+	scroll-margin-top: 100vh !important;
 }
 
 html.presenting header.present-slide,

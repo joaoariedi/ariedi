@@ -6,10 +6,10 @@
  *
  * - Scale: the decks size everything in rem, so a slide is scaled by changing the root font size.
  *   The layout stays real (no transform, no zoom), so the decks' own scripts keep measuring true
- *   pixels; they are told to redraw with a resize event. A slide grows until it fills the screen
- *   and shrinks a little to avoid a short scroll; one too long to fit keeps the deck's own size
- *   and scrolls. The scale is that of the slide with its drill-downs closed: opening one keeps
- *   the width and the type size, and the slide scrolls.
+ *   pixels; they are told to redraw with a resize event. Every slide takes the screen's full
+ *   width (the owner's choice: width before fit). One shorter than the screen is centred in it;
+ *   one taller scrolls, and so does a slide whose drill-down is opened. The cover is the one
+ *   exception: it always fits one screen (see fitCover).
  * - Keys: Right, J, N go on; Left, K go back; Space, Page Down and Down scroll a long slide first
  *   and go on at its end (Shift+Space, Page Up, Up the other way); Home and End; F is full
  *   screen; Escape leaves. P starts presenting. A swipe left or right turns the slide.
@@ -20,11 +20,9 @@
 (function () {
 	'use strict';
 
-	var MAX_SCALE = 2.4;                    // a short slide grows at most this much
-	var MIN_SCALE = 0.75;                   // and a long one shrinks at most this much to fit
-	var NEARLY = 0.8;                       // a slide this close to fitting at the smallest scale stays there
-	var NARROW = 720;                       // px: below this a slide never shrinks, phone text is small already
-	var CLEAR_TOP = 24, CLEAR_BOTTOM = 68;  // px kept clear above and below (main's padding in the CSS)
+	var MAX_SCALE = 3;                      // the scale stops here on very wide screens
+	var COVER_FLOOR = 0.75;                 // a cover shrinks at most to this scale to fit one screen
+	var NARROW = 720;                       // px: below this nothing shrinks, phone text is small already
 	var SIDE = 0.04;                        // share of the width kept clear on each side (the 4vw there)
 	var IDLE_MS = 2500;                     // a still pointer hides, with the bar, after this long
 	var SWIPE = 50;                         // px a touch must travel sideways to turn the slide
@@ -99,32 +97,50 @@
 		selfResize = false;
 	}
 
-	function fit() {
-		// The column, not the slide: only the current slide is in it, and the margins of the slide's
-		// first and last children fall outside the slide's own box but still take up page height.
-		var slide = slides[current], box = slide.parentNode, fits = false;
-		// Measured with its drill-downs closed, so a slide has one scale whether they are open or
-		// not: open, it keeps the screen's width and scrolls, instead of shrinking to a narrow column.
-		var opened = Array.prototype.slice.call(slide.querySelectorAll('details[open]'));
-		if (slide.matches('details[open]')) opened.push(slide);
-		opened.forEach(function (details) { details.open = false; });
-		var roomW = window.innerWidth * (1 - 2 * SIDE);
-		var roomH = window.innerHeight - CLEAR_TOP - CLEAR_BOTTOM;
-		var floor = window.innerWidth < NARROW ? 1 : MIN_SCALE;
-		setScale(1);                                            // measure at the deck's own size
-		var widest = Math.min(MAX_SCALE, roomW / slide.offsetWidth);
-		var scale = Math.min(widest, roomH / box.offsetHeight);
-		// The few parts sized in px do not scale, so a slide can come out taller than computed:
-		// try the scale, and correct it once or twice.
-		for (var i = 0; i < 3 && scale >= floor && !fits; i++) {
+	// The largest scale from `from` down to `floor` at which the column is no taller than roomH,
+	// left applied; 0 when none is. Each try shrinks by what the height asks for; the bisection
+	// then takes back what a reflowing column made it overshoot.
+	function shrinkToFit(box, roomH, from, floor) {
+		var tooBig = from, scale = from;
+		for (var i = 0; i < 6 && box.offsetHeight > roomH; i++) {
+			tooBig = scale;
+			scale *= Math.max(0.7, roomH / box.offsetHeight) * 0.99;
+			if (scale < floor) return 0;
 			setScale(scale);
-			fits = box.offsetHeight <= roomH;
-			if (!fits) scale *= roomH / box.offsetHeight * 0.99;
 		}
-		// It does not fit and scrolls: nearly fitting, at the smallest scale (a short scroll); far
-		// too long, at the deck's own size (shrinking it would only make a long read smaller).
-		if (!fits) setScale(scale > floor * NEARLY ? floor : Math.min(1, widest));
-		opened.forEach(function (details) { details.open = true; });
+		if (box.offsetHeight > roomH) return 0;
+		for (var j = 0; j < 4 && tooBig > scale; j++) {
+			var middle = (scale + tooBig) / 2;
+			setScale(middle);
+			if (box.offsetHeight <= roomH) scale = middle; else tooBig = middle;
+		}
+		setScale(scale);
+		return scale;
+	}
+
+	// A cover is one screen, never a scroll. First with its column opened to the screen's width
+	// (present-cover), so it stays as wide as the other slides and only its type gets smaller. A
+	// cover whose picture grows with the width cannot fit that way: it is scaled down whole. If
+	// neither fits (a phone held sideways), it stays at full width and scrolls like any slide.
+	function fitCover(box, widest) {
+		var stage = window.getComputedStyle(main);              // the room above and below is main's padding
+		var roomH = window.innerHeight - parseFloat(stage.paddingTop) - parseFloat(stage.paddingBottom);
+		var floor = window.innerWidth < NARROW ? widest : COVER_FLOOR;
+		if (box.offsetHeight <= roomH) return;
+		root.classList.add('present-cover');
+		if (shrinkToFit(box, roomH, widest, floor)) return;
+		root.classList.remove('present-cover');
+		setScale(widest);
+		if (!shrinkToFit(box, roomH, widest, floor)) setScale(widest);
+	}
+
+	function fit() {
+		var slide = slides[current];
+		root.classList.remove('present-cover');
+		setScale(1);                                            // measure the column at the deck's own size
+		var widest = Math.min(MAX_SCALE, window.innerWidth * (1 - 2 * SIDE) / slide.offsetWidth);
+		setScale(widest);
+		if (slide.tagName === 'HEADER') fitCover(slide.parentNode, widest);
 		announceResize();
 	}
 
@@ -221,7 +237,7 @@
 		var slide = slides[current];
 		presenting = false;
 		wake();
-		root.classList.remove('presenting');
+		root.classList.remove('presenting', 'present-cover');
 		root.style.fontSize = fontBefore;
 		bar.hidden = true;
 		Array.prototype.forEach.call(document.querySelectorAll('[data-present-off]'), function (el) {
