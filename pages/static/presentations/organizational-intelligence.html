@@ -67,6 +67,17 @@ nav.side{width:264px;flex:0 0 264px;position:sticky;top:0;align-self:flex-start;
 .sw button:hover{color:var(--ink);border-color:var(--violet)}
 .sw button[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:var(--on-violet)}
 .sw .swi{width:.8rem;height:.8rem;margin-right:.35rem;vertical-align:top;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+/* While presenting (the site's presentation mode sets html.presenting; see deck-present.js). The
+   cover's column may open to the screen's width, but the field is drawn for a box at most 3.96
+   times as wide as it is tall (18rem), so 70rem is the cap. The loop sits in the middle of its
+   frame, and the closing slide is centred. */
+html{--present-cover-width:70rem}
+html.presenting .ch[data-ch="loop"] svg{margin-inline:auto}
+html.presenting #ciclo .diagram figcaption{text-align:center}
+#duvidas>svg{width:22.5rem}   /* 360px on the page; rem, so it grows with the slide */
+html.presenting #duvidas{text-align:center}
+html.presenting #duvidas>svg{display:block;margin-inline:auto}
+html.presenting #duvidas footer.end{justify-content:center}
 .k-violet{stroke:var(--violet)}.k-dim{stroke:var(--violet-dim)}.k-orange{stroke:var(--orange)}.k-teal{stroke:var(--teal)}.k-ochre{stroke:var(--ochre)}.k-sub{stroke:var(--sub)}
 .swl{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:.9rem 0 .3rem}
 .brand{font-family:var(--display);font-weight:700;font-size:1.02rem;line-height:1.2;text-transform:uppercase;letter-spacing:.02em;margin:1.1rem 0 .2rem}

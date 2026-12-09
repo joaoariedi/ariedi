@@ -84,6 +84,13 @@ html.presenting main > * {
 	margin: auto !important;
 }
 
+/* The cover fits one screen: its column opens to the screen's width, so making the type smaller
+   does not make the cover narrower (deck-present.js, fitCover). A deck may cap that width with
+   --present-cover-width, for a cover drawing that only works up to some width. */
+html.presenting.present-cover main > * {
+	max-width: var(--present-cover-width, none) !important;
+}
+
 /* A slide drops the separators that divide it from its neighbours on the long page. A <details>
    block is a card with its own border and padding, so it keeps them. */
 html.presenting .present-slide {
