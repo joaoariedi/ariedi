@@ -8,7 +8,8 @@
  *   The layout stays real (no transform, no zoom), so the decks' own scripts keep measuring true
  *   pixels; they are told to redraw with a resize event. A slide grows until it fills the screen
  *   and shrinks a little to avoid a short scroll; one too long to fit keeps the deck's own size
- *   and scrolls.
+ *   and scrolls. The scale is that of the slide with its drill-downs closed: opening one keeps
+ *   the width and the type size, and the slide scrolls.
  * - Keys: Right, J, N go on; Left, K go back; Space, Page Down and Down scroll a long slide first
  *   and go on at its end (Shift+Space, Page Up, Up the other way); Home and End; F is full
  *   screen; Escape leaves. P starts presenting. A swipe left or right turns the slide.
@@ -102,6 +103,11 @@
 		// The column, not the slide: only the current slide is in it, and the margins of the slide's
 		// first and last children fall outside the slide's own box but still take up page height.
 		var slide = slides[current], box = slide.parentNode, fits = false;
+		// Measured with its drill-downs closed, so a slide has one scale whether they are open or
+		// not: open, it keeps the screen's width and scrolls, instead of shrinking to a narrow column.
+		var opened = Array.prototype.slice.call(slide.querySelectorAll('details[open]'));
+		if (slide.matches('details[open]')) opened.push(slide);
+		opened.forEach(function (details) { details.open = false; });
 		var roomW = window.innerWidth * (1 - 2 * SIDE);
 		var roomH = window.innerHeight - CLEAR_TOP - CLEAR_BOTTOM;
 		var floor = window.innerWidth < NARROW ? 1 : MIN_SCALE;
@@ -118,6 +124,7 @@
 		// It does not fit and scrolls: nearly fitting, at the smallest scale (a short scroll); far
 		// too long, at the deck's own size (shrinking it would only make a long read smaller).
 		if (!fits) setScale(scale > floor * NEARLY ? floor : Math.min(1, widest));
+		opened.forEach(function (details) { details.open = true; });
 		announceResize();
 	}
 
@@ -404,9 +411,6 @@
 		bar.addEventListener('click', onBarClick);
 		document.addEventListener('keydown', onKey, true);
 		document.addEventListener('click', onClick);
-		document.addEventListener('toggle', function (e) {       // a drill-down opened or closed: fit again
-			if (presenting && slides[current].contains(e.target)) fit();
-		}, true);
 		document.addEventListener('fullscreenchange', onFullscreenChange);
 		document.addEventListener('pointermove', wake, { passive: true });
 		document.addEventListener('touchstart', onTouchStart, { passive: true });
