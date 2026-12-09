@@ -6,10 +6,10 @@
  *
  * - Scale: the decks size everything in rem, so a slide is scaled by changing the root font size.
  *   The layout stays real (no transform, no zoom), so the decks' own scripts keep measuring true
- *   pixels; they are told to redraw with a resize event. A slide grows until it fills the screen
- *   and shrinks a little to avoid a short scroll; one too long to fit keeps the deck's own size
- *   and scrolls. The scale is that of the slide with its drill-downs closed: opening one keeps
- *   the width and the type size, and the slide scrolls.
+ *   pixels; they are told to redraw with a resize event. A slide grows until it fills the screen,
+ *   in width or in height. One that would have to give up too much width to fit in height keeps
+ *   the full width and scrolls, so every slide is about as wide as the others. The scale is that
+ *   of the slide with its drill-downs closed: opening one keeps the width, and the slide scrolls.
  * - Keys: Right, J, N go on; Left, K go back; Space, Page Down and Down scroll a long slide first
  *   and go on at its end (Shift+Space, Page Up, Up the other way); Home and End; F is full
  *   screen; Escape leaves. P starts presenting. A swipe left or right turns the slide.
@@ -21,10 +21,8 @@
 	'use strict';
 
 	var MAX_SCALE = 2.4;                    // a short slide grows at most this much
-	var MIN_SCALE = 0.75;                   // and a long one shrinks at most this much to fit
-	var NEARLY = 0.8;                       // a slide this close to fitting at the smallest scale stays there
+	var NARROWEST = 0.6;                    // a slide is fitted in height only while it keeps this share of the full width
 	var NARROW = 720;                       // px: below this a slide never shrinks, phone text is small already
-	var CLEAR_TOP = 24, CLEAR_BOTTOM = 68;  // px kept clear above and below (main's padding in the CSS)
 	var SIDE = 0.04;                        // share of the width kept clear on each side (the 4vw there)
 	var IDLE_MS = 2500;                     // a still pointer hides, with the bar, after this long
 	var SWIPE = 50;                         // px a touch must travel sideways to turn the slide
@@ -109,21 +107,21 @@
 		if (slide.matches('details[open]')) opened.push(slide);
 		opened.forEach(function (details) { details.open = false; });
 		var roomW = window.innerWidth * (1 - 2 * SIDE);
-		var roomH = window.innerHeight - CLEAR_TOP - CLEAR_BOTTOM;
-		var floor = window.innerWidth < NARROW ? 1 : MIN_SCALE;
+		var stage = window.getComputedStyle(main);              // the room above and below is main's padding
+		var roomH = window.innerHeight - parseFloat(stage.paddingTop) - parseFloat(stage.paddingBottom);
 		setScale(1);                                            // measure at the deck's own size
 		var widest = Math.min(MAX_SCALE, roomW / slide.offsetWidth);
+		var least = widest * (window.innerWidth < NARROW ? 1 : NARROWEST);
 		var scale = Math.min(widest, roomH / box.offsetHeight);
 		// The few parts sized in px do not scale, so a slide can come out taller than computed:
 		// try the scale, and correct it once or twice.
-		for (var i = 0; i < 3 && scale >= floor && !fits; i++) {
+		for (var i = 0; i < 3 && scale >= least && !fits; i++) {
 			setScale(scale);
 			fits = box.offsetHeight <= roomH;
 			if (!fits) scale *= roomH / box.offsetHeight * 0.99;
 		}
-		// It does not fit and scrolls: nearly fitting, at the smallest scale (a short scroll); far
-		// too long, at the deck's own size (shrinking it would only make a long read smaller).
-		if (!fits) setScale(scale > floor * NEARLY ? floor : Math.min(1, widest));
+		// Fitting it would leave it much narrower than the other slides: full width, and it scrolls.
+		if (!fits) setScale(widest);
 		opened.forEach(function (details) { details.open = true; });
 		announceResize();
 	}
