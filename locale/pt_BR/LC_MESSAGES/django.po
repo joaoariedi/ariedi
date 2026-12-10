@@ -70,7 +70,7 @@ msgid "Member of the research team of a FAPESP-funded (PIPE) innovation project:
 msgstr "Integrante da equipe de um projeto de inovação financiado pela FAPESP (PIPE): uma rede distribuída de sondas de coleta de dados ambientais."
 
 msgid "MBA professor (Data Analysis and AI for Strategic Decisions); designated faculty for a new Technology degree in Artificial Intelligence, in its authorization process: Computer Architecture and Operating Systems; MLOps, Edge and Model Deployment."
-msgstr "Professor de MBA (Análise de Dados e IA para Decisões Estratégicas); docente designado para o novo Curso Superior de Tecnologia em Inteligência Artificial, em processo de autorização: Arquitetura de Computadores e Sistemas Operacionais; MLOps, Edge e Deploy de Modelos."
+msgstr "Professor de MBA (Análise de Dados e IA para Decisões Estratégicas); docente designado para o novo Curso Superior de Tecnologia em Inteligência Artificial, em processo de autorização: Arquiteturas Computacionais e Sistemas Operacionais; MLOps, Edge e Deploy de Modelos."
 
 msgid "San Francisco, cybersecurity (Remote)"
 msgstr "San Francisco, cibersegurança (remoto)"
