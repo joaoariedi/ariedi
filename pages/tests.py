@@ -60,6 +60,14 @@ class PublicPagesSmokeTest(TestCase):
         self.assertIn('href="https://joaoariedi.github.io/whyproof/pt-br/" target="_blank"', portuguese)
         self.assertIn("Registros de decisão verificáveis para empresas.", portuguese)
 
+    def test_forge_card_links_to_the_project_in_the_site_language(self):
+        english = self.client.get("/").content.decode()
+        portuguese = self.client.get("/pt-br/").content.decode()
+        self.assertIn('href="https://joaoariedi.github.io/forge-website/" target="_blank"', english)
+        self.assertIn("AI-native organizational intelligence. A senior group", english)
+        self.assertIn('href="https://joaoariedi.github.io/forge-website/pt/" target="_blank"', portuguese)
+        self.assertIn("Inteligência organizacional nativa em IA. Um grupo sênior", portuguese)
+
     def test_presentations_page_renders(self):
         response = self.client.get("/presentations")
         self.assertEqual(response.status_code, 200)
