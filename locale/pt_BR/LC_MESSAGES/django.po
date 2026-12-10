@@ -40,16 +40,16 @@ msgid "Diagnosed and resolved critical production incidents: Go async code analy
 msgstr "Diagnostiquei e resolvi incidentes críticos em produção: análise de código assíncrono em Go, gargalos de rede, otimização de CPU e memória, depuração no nível do sistema operacional."
 
 msgid "Deployed Vectra security appliances across enterprise datacenters, strengthening detection capabilities for key accounts."
-msgstr "Implantei appliances de segurança Vectra em datacenters corporativos, reforçando a capacidade de detecção de contas-chave."
+msgstr "Implantei appliances de segurança Vectra em datacenters corporativos, reforçando a capacidade de detecção em contas-chave."
 
 msgid "Led the complete rebuild of Cloudways, a hosting company acquired by DigitalOcean, supporting 2M+ WordPress and WooCommerce deployments, delivered on schedule with a zero-downtime migration."
-msgstr "Liderei a reconstrução completa do Cloudways, empresa de hospedagem adquirida pela DigitalOcean, com 2M+ instalações de WordPress e WooCommerce, entregue no prazo e com migração sem indisponibilidade."
+msgstr "Liderei a reconstrução completa da Cloudways, empresa de hospedagem adquirida pela DigitalOcean, com 2M+ instalações de WordPress e WooCommerce, entregue no prazo e com migração sem indisponibilidade."
 
 msgid "Architected its service-oriented Python backend on Django, PostgreSQL, FastAPI and Google Cloud (Cloud Run, Cloud Functions, Pub/Sub)."
 msgstr "Arquitetei seu backend Python orientado a serviços em Django, PostgreSQL, FastAPI e Google Cloud (Cloud Run, Cloud Functions, Pub/Sub)."
 
 msgid "90%+ team retention; mentored 3+ engineers into leadership roles."
-msgstr "Retenção da equipe acima de 90%; mentoria de 3+ engenheiros até posições de liderança."
+msgstr "Retenção da equipe acima de 90%; mentoria de mais de 3 engenheiros que chegaram a posições de liderança."
 
 msgid "External security advisor to a client during a data-extortion incident."
 msgstr "Consultor externo de segurança de um cliente durante um incidente de extorsão de dados."
@@ -61,7 +61,7 @@ msgid "Founded the data intelligence team and scaled it from zero to full operat
 msgstr "Fundei a equipe de inteligência de dados e a levei do zero à operação plena; dois analistas promovidos a sênior."
 
 msgid "Built an adaptive learning platform serving 5,000+ students."
-msgstr "Construí uma plataforma de aprendizagem adaptativa que atendeu 5.000+ alunos."
+msgstr "Construí uma plataforma de aprendizagem adaptativa que atendeu mais de 5.000 alunos."
 
 msgid "Delivered a learning-object migration project for Pearson on time and under budget."
 msgstr "Entreguei um projeto de migração de objetos de aprendizagem para a Pearson no prazo e abaixo do orçamento."
@@ -70,7 +70,7 @@ msgid "Member of the research team of a FAPESP-funded (PIPE) innovation project:
 msgstr "Integrante da equipe de um projeto de inovação financiado pela FAPESP (PIPE): uma rede distribuída de sondas de coleta de dados ambientais."
 
 msgid "MBA professor (Data Analysis and AI for Strategic Decisions); designated faculty for a new Technology degree in Artificial Intelligence, in its authorization process: Computer Architecture and Operating Systems; MLOps, Edge and Model Deployment."
-msgstr "Professor de MBA (Análise de Dados e IA para Decisões Estratégicas); docente designado de um novo curso superior de Tecnologia em Inteligência Artificial, em processo de autorização: Arquitetura de Computadores e Sistemas Operacionais; MLOps, Edge e Deploy de Modelos."
+msgstr "Professor de MBA (Análise de Dados e IA para Decisões Estratégicas); docente designado para o novo Curso Superior de Tecnologia em Inteligência Artificial, em processo de autorização: Arquitetura de Computadores e Sistemas Operacionais; MLOps, Edge e Deploy de Modelos."
 
 msgid "San Francisco, cybersecurity (Remote)"
 msgstr "San Francisco, cibersegurança (remoto)"
@@ -121,13 +121,13 @@ msgid "Established Python best practices and code review processes adopted acros
 msgstr "Estabeleci boas práticas de Python e processos de code review adotados por toda a equipe de engenharia."
 
 msgid "Mentored 3+ engineers into leadership roles; engineers I recruited advanced to senior roles."
-msgstr "Mentoria de 3+ engenheiros até posições de liderança; engenheiros que recrutei avançaram para posições sênior."
+msgstr "Mentoria de mais de 3 engenheiros que chegaram a posições de liderança; engenheiros que recrutei avançaram para posições seniores."
 
 msgid "Advisory, data and founding"
 msgstr "Assessoria, dados e empreendedorismo"
 
 msgid "Advisory and consulting"
-msgstr "Conselho e consultoria"
+msgstr "Assessoria e consultoria"
 
 msgid "Software Engineering Advisor to Lecom, Ikatec and IEV (acting as fractional CTO at IEV); consultant to AltynLabs, an AI-first lab."
 msgstr "Consultor de Engenharia de Software da Lecom, da Ikatec e da IEV (atuando como CTO fracionado na IEV); consultor da AltynLabs, um laboratório AI first."
@@ -145,7 +145,7 @@ msgid "Data science and software engineering mentor"
 msgstr "Mentor de ciência de dados e engenharia de software"
 
 msgid "Trained the team in data mining, regression and NLP; guided data warehouse design; 4+ mentees launched production data products."
-msgstr "Treinei a equipe em mineração de dados, regressão e NLP; orientei o desenho do data warehouse; 4+ mentorados lançaram produtos de dados em produção."
+msgstr "Treinei a equipe em mineração de dados, regressão e NLP; orientei o desenho do data warehouse; mais de 4 mentorados lançaram produtos de dados em produção."
 
 msgid "Security engineering"
 msgstr "Engenharia de segurança"
@@ -166,7 +166,7 @@ msgid "Advisory and earlier"
 msgstr "Assessoria e experiências anteriores"
 
 msgid "Advise on security posture and the controls needed before outside users are onboarded: auditable scoring, data protection, observability and access controls."
-msgstr "Assessoro a postura de segurança e os controles necessários antes da entrada de usuários externos: scoring auditável, proteção de dados, observabilidade e controles de acesso."
+msgstr "Presto assessoria sobre a postura de segurança e os controles necessários antes da entrada de usuários externos: scoring auditável, proteção de dados, observabilidade e controles de acesso."
 
 msgid "Architecture governance and validation, AI harnesses for legacy modernization, engineering metrics."
 msgstr "Governança e validação de arquitetura, harnesses de IA para modernização de legado, métricas de engenharia."
@@ -190,7 +190,7 @@ msgid "Implement metric frameworks to measure developer velocity and baseline or
 msgstr "Implanto frameworks de métricas para medir a velocidade de desenvolvimento e estabelecer a linha de base de entrega da organização."
 
 msgid "Advise on technical governance, project management and infrastructure cost efficiency."
-msgstr "Assessoro governança técnica, gestão de projetos e eficiência de custos de infraestrutura."
+msgstr "Presto assessoria em governança técnica, gestão de projetos e eficiência de custos de infraestrutura."
 
 msgid "Audit and validate system designs for scalability while optimizing cloud and operational costs."
 msgstr "Audito e valido desenhos de sistemas quanto à escalabilidade, otimizando custos de nuvem e de operação."
@@ -202,7 +202,7 @@ msgid "Consultant to an AI-first lab"
 msgstr "Consultor de um laboratório AI first"
 
 msgid "Advise on AI maturity and company-wide AI adoption."
-msgstr "Assessoro a maturidade em IA e a adoção de IA em toda a empresa."
+msgstr "Presto assessoria sobre maturidade em IA e adoção de IA em toda a empresa."
 
 msgid "Guide teams in automating their processes and in the secure use of AI."
 msgstr "Oriento as equipes na automação de seus processos e no uso seguro de IA."
@@ -214,7 +214,7 @@ msgid "Hire managers, engineers and interns for the company's teams."
 msgstr "Contrato gestores, engenheiros e estagiários para as equipes da empresa."
 
 msgid "Advise on the technology roadmap for moving from a proprietary desk to a go-to-market company: order of investments, phase gates, readiness for institutional due diligence."
-msgstr "Assessoro o roadmap de tecnologia da passagem de uma mesa proprietária para uma empresa go-to-market: ordem dos investimentos, marcos entre fases, prontidão para due diligence institucional."
+msgstr "Assessoro a empresa no roadmap de tecnologia para a passagem de mesa proprietária a empresa go-to-market: ordem dos investimentos, critérios de passagem entre fases, prontidão para due diligence institucional."
 
 msgid "Prioritize the capabilities that build investor trust: reproducible, auditable scoring, data protection, observability and access controls."
 msgstr "Priorizo as capacidades que constroem a confiança do investidor: scoring reprodutível e auditável, proteção de dados, observabilidade e controles de acesso."
@@ -232,7 +232,7 @@ msgid "Review, validate and approve core system architectures for long-term scal
 msgstr "Reviso, valido e aprovo as arquiteturas centrais dos sistemas quanto à escalabilidade de longo prazo e ao alinhamento com os objetivos do negócio."
 
 msgid "Advise on engineering org design, interview frameworks and vetting of leadership talent."
-msgstr "Assessoro o desenho da organização de engenharia, os roteiros de entrevista e a avaliação de lideranças."
+msgstr "Assessoro a empresa no desenho da organização de engenharia, nos roteiros de entrevista e na avaliação de lideranças."
 
 msgid "Define AI engineering harnesses that automate development workflows."
 msgstr "Defino harnesses de engenharia com IA que automatizam os fluxos de desenvolvimento."
@@ -250,7 +250,7 @@ msgid "Automated competitive intelligence, delivering weekly market positioning 
 msgstr "Automatizei a inteligência competitiva, entregando relatórios semanais de posicionamento de mercado à liderança executiva."
 
 msgid "Co-founded an edtech serving 5,000+ students with an adaptive learning platform for college entrance exam preparation."
-msgstr "Cofundei uma edtech que atendeu 5.000+ alunos com uma plataforma de aprendizagem adaptativa de preparação para o vestibular."
+msgstr "Cofundei uma edtech que atendeu mais de 5.000 alunos com uma plataforma de aprendizagem adaptativa de preparação para o vestibular."
 
 msgid "Led strategic planning, product roadmap and administrative operations from inception to growth stage."
 msgstr "Liderei o planejamento estratégico, o roadmap de produto e as operações administrativas, da concepção à fase de crescimento."
@@ -268,7 +268,7 @@ msgid "Customer deployments"
 msgstr "Implantações em clientes"
 
 msgid "Embedded engineering advisor · Brazil"
-msgstr "Consultor de engenharia dentro do cliente · Brasil"
+msgstr "Consultor de engenharia alocado no cliente · Brasil"
 
 msgid "Lecom: define and tune AI harnesses that refactor a legacy codebase and reduce technical debt; set the metrics that measure developer velocity."
 msgstr "Lecom: defino e ajusto harnesses de IA que refatoram uma base de código legada e reduzem dívida técnica; estabeleço as métricas que medem a velocidade de desenvolvimento."
@@ -298,7 +298,7 @@ msgid "Diagnosed and resolved critical production incidents down to OS, network 
 msgstr "Diagnostiquei e resolvi incidentes críticos em produção até o nível de sistema operacional, rede e runtime."
 
 msgid "Shape the technology roadmap for moving from a proprietary desk to a go-to-market company, including readiness for institutional due diligence."
-msgstr "Moldo o roadmap de tecnologia da passagem de uma mesa proprietária para uma empresa go-to-market, incluindo a prontidão para due diligence institucional."
+msgstr "Moldo o roadmap de tecnologia para a passagem de mesa proprietária a empresa go-to-market, incluindo a prontidão para due diligence institucional."
 
 msgid "Safesphere clients"
 msgstr "Clientes da Safesphere"
@@ -340,7 +340,7 @@ msgid "Engineering practice"
 msgstr "Prática de engenharia"
 
 msgid "Extreme Programming · Test-first delivery · Spec-driven development · AI agent harnesses"
-msgstr "Extreme Programming · Entrega test-first · Desenvolvimento orientado a especificação · Harnesses de agentes de IA"
+msgstr "Extreme Programming · Entrega test-first · Desenvolvimento orientado a especificação · Harnesses para agentes de IA"
 
 msgid "Focus areas"
 msgstr "Áreas de foco"
@@ -367,7 +367,7 @@ msgid "Compliance"
 msgstr "Compliance"
 
 msgid "Day-to-day compliance work, including cloud compliance checks; auditability, data protection and access-control readiness for due diligence."
-msgstr "Trabalho diário de compliance, incluindo verificações de conformidade em nuvem; auditabilidade, proteção de dados e controles de acesso prontos para due diligence."
+msgstr "Trabalho diário de compliance, incluindo verificações de conformidade em nuvem; prontidão de auditabilidade, proteção de dados e controles de acesso para due diligence."
 
 msgid "Certificate-based device authentication (mTLS), PKI, short-lived tokens, post-quantum cryptography readiness."
 msgstr "Autenticação de dispositivos por certificado (mTLS), PKI, tokens de curta duração, prontidão para criptografia pós-quântica."
@@ -388,7 +388,7 @@ msgid "Strategy and roadmaps"
 msgstr "Estratégia e roadmaps"
 
 msgid "Order of investments, phase gates, readiness for institutional due diligence."
-msgstr "Ordem dos investimentos, marcos entre fases, prontidão para due diligence institucional."
+msgstr "Ordem dos investimentos, critérios de passagem entre fases, prontidão para due diligence institucional."
 
 msgid "Architecture governance"
 msgstr "Governança de arquitetura"
@@ -427,7 +427,7 @@ msgid "AI in production"
 msgstr "IA em produção"
 
 msgid "Agent harnesses · Multi-agent orchestration · Spec-driven development · Agent evaluation · Quality gates"
-msgstr "Harnesses de agentes · Orquestração multiagente · Desenvolvimento orientado a especificação · Avaliação de agentes · Quality gates"
+msgstr "Harnesses para agentes · Orquestração multiagente · Desenvolvimento orientado a especificação · Avaliação de agentes · Quality gates"
 
 msgid "Software"
 msgstr "Software"
@@ -457,19 +457,19 @@ msgid "Scale an engineering team"
 msgstr "Escalar uma equipe de engenharia"
 
 msgid "Engineering leader with 16 years in technology and 9+ leading teams. I lead engineering for a US cybersecurity company, where my team builds an endpoint management platform designed for 1M+ devices per enterprise customer."
-msgstr "Líder de engenharia com 16 anos em tecnologia e mais de 9 liderando equipes. Lidero a engenharia de uma empresa americana de cibersegurança, onde minha equipe constrói uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
+msgstr "Líder de engenharia com 16 anos em tecnologia e mais de 9 liderando equipes. Lidero a engenharia de uma empresa norte-americana de cibersegurança, onde minha equipe constrói uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
 
 msgid "I led its redesign from a monolith to event-driven microservices in Go on AWS, architected the EDR backend, and earlier led the zero-downtime rebuild of Cloudways (2M+ WordPress installations). I run test-first teams with 90%+ retention and build the harnesses that make AI-assisted development reliable."
-msgstr "Liderei o redesenho dela, de um monólito para microsserviços orientados a eventos em Go na AWS, arquitetei o backend de EDR e, antes, liderei a reconstrução do Cloudways sem indisponibilidade (2M+ instalações de WordPress). Conduzo equipes test-first com retenção acima de 90% e construo os harnesses que tornam confiável o desenvolvimento assistido por IA."
+msgstr "Liderei o redesenho da plataforma, de um monólito para microsserviços orientados a eventos em Go na AWS, arquitetei o backend de EDR e, antes, liderei a reconstrução da Cloudways sem indisponibilidade (2M+ instalações de WordPress). Conduzo equipes test-first com retenção acima de 90% e construo os harnesses que tornam confiável o desenvolvimento assistido por IA."
 
 msgid "Secure a product"
 msgstr "Proteger um produto"
 
 msgid "Security engineering on the defensive side: compliance, incident response, blue team engineering operations, and SOC automation and implementation. At a US cybersecurity company I led the architecture of its EDR solution and now lead the team behind an endpoint management platform designed for 1M+ devices per enterprise customer."
-msgstr "Engenharia de segurança do lado defensivo: compliance, resposta a incidentes, operações de engenharia de blue team e automação e implantação de SOC. Em uma empresa americana de cibersegurança, liderei a arquitetura da solução de EDR e hoje lidero a equipe por trás de uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
+msgstr "Engenharia de segurança do lado defensivo: compliance, resposta a incidentes, operações de engenharia de blue team e automação e implantação de SOC. Em uma empresa norte-americana de cibersegurança, liderei a arquitetura da solução de EDR e hoje lidero a equipe por trás de uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
 
 msgid "16 years in technology, 9+ leading engineering teams, with a degree in Cyber Defense. I bring an engineer's toolset to security operations: automation, tested pipelines and security designed into the architecture."
-msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, com graduação em Defesa Cibernética. Levo o ferramental de engenheiro para as operações de segurança: automação, pipelines testados e segurança desenhada na arquitetura."
+msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, com graduação em Defesa Cibernética. Levo o ferramental de engenheiro para as operações de segurança: automação, pipelines testados e segurança incorporada à arquitetura desde o projeto."
 
 msgid "Advise my company"
 msgstr "Assessorar minha empresa"
@@ -478,7 +478,7 @@ msgid "I lead engineering where scale, security and AI meet, turning business in
 msgstr "Lidero engenharia onde escala, segurança e IA se encontram, transformando intenção de negócio em sistemas que aguentam carga e construindo as equipes por trás deles. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
 
 msgid "Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place."
-msgstr "Hoje lidero a engenharia de uma empresa americana de cibersegurança, assessoro empresas brasileiras de tecnologia como sócio e CTO fracionado, integro o conselho de uma empresa de trading quantitativo e leciono em programas de MBA. A IA desloca o gargalo da execução para o julgamento: construo o harness e a organização que mantêm esse julgamento no lugar certo."
+msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas brasileiras de tecnologia como sócio e CTO fracionado, integro o conselho de uma empresa de trading quantitativo e leciono em programas de MBA. A IA desloca o gargalo da execução para o julgamento: construo o harness e a organização que mantêm esse julgamento no lugar certo."
 
 msgid "Put AI agents into production"
 msgstr "Colocar agentes de IA em produção"
@@ -487,7 +487,7 @@ msgid "I embed with a team, find the real problem and ship the production system
 msgstr "Entro na equipe, encontro o problema real e entrego o sistema em produção que o resolve. 16 anos entre engenharia de software, segurança, dados, business intelligence e gestão me permitem conversar com o CFO, com o líder de segurança e com os engenheiros nos termos de cada um."
 
 msgid "Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents."
-msgstr "Hoje lidero a engenharia de uma empresa americana de cibersegurança e trabalho dentro de empresas brasileiras na adoção de IA, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de programação com IA."
+msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança e trabalho dentro de empresas brasileiras na adoção de IA, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de IA que programam."
 
 msgid "Presentation controls"
 msgstr "Controles da apresentação"
@@ -575,7 +575,7 @@ msgid "English"
 msgstr "Inglês"
 
 msgid "Bilingual at work"
-msgstr "Bilíngue no trabalho"
+msgstr "Bilíngue em contexto profissional"
 
 msgid "Spanish"
 msgstr "Espanhol"
@@ -584,11 +584,11 @@ msgid "Reading"
 msgstr "Leitura"
 
 msgid "Leadership, advisory and teaching"
-msgstr "Liderança, conselho e ensino"
+msgstr "Liderança, assessoria e ensino"
 
 #, python-format
 msgid "Leads the team behind Batuta's next-generation endpoint management platform, a distributed system that securely manages 1M+ devices per enterprise customer. Led the ground-up redesign of the endpoint agent platform, replacing a monolithic legacy system with an event-driven microservices architecture in Go on AWS; security-first design with certificate-based device authentication (mTLS), short-lived tokens and post-quantum readiness. Owns engineering operations end to end on an Extreme Programming, test-first discipline; 90%%+ team retention by growing engineers into leaders."
-msgstr "Lidera a equipe por trás da plataforma de gestão de endpoints de nova geração da Batuta, um sistema distribuído que gerencia com segurança 1M+ dispositivos por cliente corporativo. Liderou o redesenho completo da plataforma de agentes de endpoint, substituindo um sistema legado monolítico por uma arquitetura de microsserviços orientada a eventos em Go na AWS; desenho security-first com autenticação de dispositivos por certificado (mTLS), tokens de curta duração e prontidão pós-quântica. Responsável pelas operações de engenharia de ponta a ponta, com disciplina de Extreme Programming e test-first; retenção da equipe acima de 90%%, formando engenheiros em líderes."
+msgstr "Lidera a equipe por trás da plataforma de gestão de endpoints de nova geração da Batuta, um sistema distribuído que gerencia com segurança 1M+ dispositivos por cliente corporativo. Liderou o redesenho completo da plataforma de agentes de endpoint, substituindo um sistema legado monolítico por uma arquitetura de microsserviços orientada a eventos em Go na AWS; desenho security-first com autenticação de dispositivos por certificado (mTLS), tokens de curta duração e prontidão pós-quântica. Responsável pelas operações de engenharia de ponta a ponta, com disciplina de Extreme Programming e test-first; retenção da equipe acima de 90%%, transformando engenheiros em líderes."
 
 msgid "Technical architecture of the EDR solution (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS); high-throughput asynchronous backends; CI/CD with Terraform, GitHub Actions, Kubernetes, ArgoCD and Helm; diagnosis of critical production incidents; architecture standards; Vectra security appliances deployed across enterprise datacenters."
 msgstr "Arquitetura técnica da solução de EDR (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes na AWS); backends assíncronos de alto throughput; CI/CD com Terraform, GitHub Actions, Kubernetes, ArgoCD e Helm; diagnóstico de incidentes críticos em produção; padrões de arquitetura; appliances de segurança Vectra implantados em datacenters corporativos."
@@ -597,20 +597,20 @@ msgid "Brazil"
 msgstr "Brasil"
 
 msgid "Software Engineering Advisor at Lecom and Ikatec (since Feb 2026): engineering modernization, AI harnesses to refactor legacy codebases, an Agile adaptation to the AI moment, engineering productivity metrics, architectural validation and cloud cost efficiency. Fractional CTO at IEV (since Jun 2026): AI engineering harnesses, architecture governance, engineering org design and hiring. Consultant to AltynLabs, an AI-first lab; partner and advisor to Brazilian technology companies."
-msgstr "Consultor de Engenharia de Software na Lecom e na Ikatec (desde fev. 2026): modernização de engenharia, harnesses de IA para refatorar bases de código legadas, uma adaptação do Agile ao momento da IA, métricas de produtividade de engenharia, validação arquitetural e eficiência de custos de nuvem. CTO fracionado na IEV (desde jun. 2026): harnesses de engenharia de IA, governança de arquitetura, desenho da organização de engenharia e contratação. Consultor da AltynLabs, um laboratório AI-first; sócio e conselheiro de empresas brasileiras de tecnologia."
+msgstr "Consultor de Engenharia de Software na Lecom e na Ikatec (desde fev. 2026): modernização de engenharia, harnesses de IA para refatorar bases de código legadas, uma adaptação do Agile ao momento da IA, métricas de produtividade de engenharia, validação arquitetural e eficiência de custos de nuvem. CTO fracionado na IEV (desde jun. 2026): harnesses de engenharia com IA, governança de arquitetura, desenho da organização de engenharia e contratação. Consultor da AltynLabs, um laboratório AI first; sócio e conselheiro de empresas brasileiras de tecnologia."
 
 msgid "xCube is a proprietary quantitative research and execution firm that selects algorithmic trading strategies by real broker execution rather than backtests. On the board since May 2023: the technology roadmap from a proprietary desk to a go-to-market company, the capabilities that build investor trust (reproducible and auditable scoring, data protection, observability, access controls), architecture and stack review, and the first engineering hires."
-msgstr "A xCube é uma empresa proprietária de pesquisa e execução quantitativa que seleciona estratégias algorítmicas de trading pela execução real na corretora, e não por backtests. No conselho desde maio de 2023: o roadmap de tecnologia da mesa proprietária para uma empresa de go-to-market, as capacidades que constroem a confiança do investidor (scoring reproduzível e auditável, proteção de dados, observabilidade, controles de acesso), revisão de arquitetura e stack e as primeiras contratações de engenharia."
+msgstr "A xCube é uma empresa de pesquisa e execução quantitativa que opera com capital próprio e seleciona estratégias algorítmicas de trading pela execução real na corretora, e não por backtests. No conselho desde maio de 2023: o roadmap de tecnologia para a passagem de mesa proprietária a empresa go-to-market, as capacidades que constroem a confiança do investidor (scoring reprodutível e auditável, proteção de dados, observabilidade, controles de acesso), revisão de arquitetura e stack e as primeiras contratações de engenharia."
 
 msgid "MBA in Strategic Management, Operational Excellence and Agile Methods: Data Analysis and AI for Strategic Decisions, each student applying it to a case from their own job; 50+ students per class. Designated faculty for Frons's new Technology degree in Artificial Intelligence (Computer Architecture and Operating Systems; MLOps, Edge and Model Deployment), currently in its authorization process. Mentored data science and engineering teams at Kodus (2021 - 2023)."
-msgstr "MBA em Gestão Estratégica, Excelência Operacional e Métodos Ágeis: Análise de Dados e IA para Decisões Estratégicas, com cada aluno aplicando o conteúdo a um caso do próprio trabalho; turmas de 50+ alunos. Docente indicado para o novo Curso Superior de Tecnologia em Inteligência Artificial da Frons (Arquiteturas Computacionais e Sistemas Operacionais; MLOps, Edge e Deploy de Modelos), em processo de autorização. Mentor de equipes de ciência de dados e engenharia na Kodus (2021 - 2023)."
+msgstr "MBA em Gestão Estratégica, Excelência Operacional e Métodos Ágeis: Análise de Dados e IA para Decisões Estratégicas, com cada aluno aplicando o conteúdo a um caso do próprio trabalho; turmas de mais de 50 alunos. Docente designado para o novo Curso Superior de Tecnologia em Inteligência Artificial da Frons (Arquiteturas Computacionais e Sistemas Operacionais; MLOps, Edge e Deploy de Modelos), em processo de autorização. Mentor de equipes de ciência de dados e engenharia na Kodus (2021 - 2023)."
 
 msgid "Engineering, intelligence and founding"
 msgstr "Engenharia, inteligência e empreendedorismo"
 
 #, python-format
 msgid "Led the full rebuild of Cloudways (DigitalOcean), which runs 2M+ WordPress and WooCommerce installations, migrated with zero downtime; service-oriented Python backend (Django, FastAPI, PostgreSQL) on Google Cloud (Cloud Run, Cloud Functions, Pub/Sub); microservices for WordPress orchestration on Kubernetes. Hired and retained the team (90%%+ retention) and mentored 3+ engineers into leadership roles."
-msgstr "Liderou a reconstrução completa do Cloudways (DigitalOcean), que roda 2M+ instalações de WordPress e WooCommerce, migradas sem indisponibilidade; backend orientado a serviços em Python (Django, FastAPI, PostgreSQL) no Google Cloud (Cloud Run, Cloud Functions, Pub/Sub); microsserviços para orquestração de WordPress em Kubernetes. Contratou e reteve a equipe (retenção acima de 90%%) e foi mentor de 3+ engenheiros até cargos de liderança."
+msgstr "Liderou a reconstrução completa da Cloudways (DigitalOcean), que roda 2M+ instalações de WordPress e WooCommerce, migradas sem indisponibilidade; backend orientado a serviços em Python (Django, FastAPI, PostgreSQL) no Google Cloud (Cloud Run, Cloud Functions, Pub/Sub); microsserviços para orquestração de WordPress em Kubernetes. Contratou e reteve a equipe (retenção acima de 90%%) e foi mentor de mais de 3 engenheiros que chegaram a cargos de liderança."
 
 msgid "Built and led the data intelligence team from zero: end-to-end collection and integration pipelines across the transactional systems, business and market intelligence, performance management with OKRs, KPIs and KRIs, weekly competitive-intelligence reporting to leadership; later advisory in BI and data engineering. Organizational intelligence: turning information into decision."
 msgstr "Montou e liderou do zero a equipe de inteligência de dados: pipelines de coleta e integração de ponta a ponta sobre os sistemas transacionais, inteligência de negócios e de mercado, gestão de desempenho com OKRs, KPIs e KRIs, relatórios semanais de inteligência competitiva para a liderança; depois, assessoria em BI e engenharia de dados. Inteligência organizacional: transformar informação em decisão."
@@ -619,10 +619,10 @@ msgid "Co-founder"
 msgstr "Cofundador"
 
 msgid "Digital fabrication lab founded by ten people from programming, physics, design, carpentry and biology; Fab Charter member. BruHack 2017 workshop. The experience that became the research question."
-msgstr "Laboratório de fabricação digital fundado por dez pessoas vindas de programação, física, design, marcenaria e biologia; membro do Fab Charter. Oficina no BruHack 2017. A experiência que virou a pergunta de pesquisa."
+msgstr "Laboratório de fabricação digital fundado por dez pessoas vindas de programação, física, design, marcenaria e biologia; signatário da Fab Charter. Oficina no BruHack 2017. A experiência que virou a pergunta de pesquisa."
 
 msgid "Co-founded an edtech serving 5,000+ students: an adaptive learning platform on item response theory, with gamification, for college-entrance preparation; statistical models powering the adaptive engine; learning-object migration delivered to Pearson Brasil on time and under budget. Led strategy, product roadmap and operations from inception to growth stage."
-msgstr "Cofundou uma edtech que atendeu 5.000+ alunos: uma plataforma de aprendizagem adaptativa baseada na teoria de resposta ao item, com gamificação, para a preparação ao vestibular; modelos estatísticos por trás do motor adaptativo; migração de objetos de aprendizagem entregue à Pearson Brasil no prazo e abaixo do orçamento. Liderou estratégia, roadmap de produto e operações da fundação à fase de crescimento."
+msgstr "Cofundou uma edtech que atendeu mais de 5.000 alunos: uma plataforma de aprendizagem adaptativa baseada na teoria de resposta ao item, com gamificação, para a preparação para o vestibular; modelos estatísticos por trás do motor adaptativo; migração de objetos de aprendizagem entregue à Pearson Brasil no prazo e abaixo do orçamento. Liderou estratégia, roadmap de produto e operações da fundação à fase de crescimento."
 
 msgid "About"
 msgstr "Sobre"
@@ -634,16 +634,16 @@ msgid "I lead engineering where scale, security and AI meet: turning business in
 msgstr "Lidero engenharia onde escala, segurança e IA se encontram: transformo a intenção do negócio em sistemas que aguentam carga e construo as equipes por trás deles."
 
 msgid "16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense. Today I lead engineering for a US cybersecurity company, advise technology companies as a partner and fractional CTO, and teach in MBA programs."
-msgstr "16 anos em tecnologia, 9+ liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética. Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas de tecnologia como sócio e CTO fracionado e dou aulas em programas de MBA."
+msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética. Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas de tecnologia como sócio e CTO fracionado e dou aulas em programas de MBA."
 
 msgid "How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension."
-msgstr "Como vejo a mudança: a IA desloca o gargalo da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói: o harness e a orquestração que desenvolvem, melhoram e mantêm o produto 24/7. Como na morfogênese de Turing, a IA é o ativador e o engenheiro, o inibidor; o valor vive na tensão."
+msgstr "Como vejo a mudança: a IA desloca o gargalo da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói: o harness e a orquestração que desenvolvem, melhoram e mantêm o produto 24/7. Como na morfogênese de Turing, a IA é o ativador e o engenheiro, o inibidor; o valor está na tensão."
 
 msgid "Technologist in Cyber Defense (FIAP) with five professional qualifications. Security by design: mTLS, certificate-based device authentication, post-quantum readiness."
 msgstr "Tecnólogo em Defesa Cibernética (FIAP) com cinco qualificações profissionais. Segurança por design: mTLS, autenticação de dispositivos por certificado, prontidão pós-quântica."
 
 msgid "<strong>Experience:</strong> 16 years in technology, 9+ leading engineering teams"
-msgstr "<strong>Experiência:</strong> 16 anos em tecnologia, 9+ liderando equipes de engenharia"
+msgstr "<strong>Experiência:</strong> 16 anos em tecnologia, mais de 9 liderando equipes de engenharia"
 
 msgid "E-mail:"
 msgstr "E-mail:"
@@ -676,7 +676,7 @@ msgid "Music"
 msgstr "Música"
 
 msgid "Classical guitar student. Creative outlet that complements analytical work."
-msgstr "Estudante de violão clássico. Uma saída criativa que complementa o trabalho analítico."
+msgstr "Estudante de violão clássico. Uma válvula de escape criativa que complementa o trabalho analítico."
 
 msgid "Motivation"
 msgstr "Motivação"
@@ -713,7 +713,7 @@ msgid "Organizational culture in the transformation of traditional organizations
 msgstr "A cultura organizacional na transformação de organizações tradicionais em organizações AI first"
 
 msgid "second author of four · XXXIII SIMPEP, Bauru, Nov 2026"
-msgstr "segundo autor de quatro · XXXIII SIMPEP, Bauru, nov. 2026"
+msgstr "segundo de quatro autores · XXXIII SIMPEP, Bauru, nov. 2026"
 
 #, python-format
 msgid "A case study of a corporate artificial intelligence laboratory; presented at the symposium. <a href=\"%(url)s#simpep-2026\">Abstract and extended summary</a>."
@@ -723,10 +723,10 @@ msgid "research project"
 msgstr "projeto de pesquisa"
 
 msgid "Organizational culture and the institutionalization of artificial intelligence"
-msgstr "Cultura organizacional e institucionalização da Inteligência Artificial"
+msgstr "Cultura organizacional e institucionalização da inteligência artificial"
 
 msgid "fourth author of four · 7th AI Congress of PUC-SP, São Paulo, Nov 2026"
-msgstr "quarto autor de quatro · 7º Congresso de Inteligência Artificial da PUC-SP, São Paulo, nov. 2026"
+msgstr "quarto de quatro autores · 7º Congresso de Inteligência Artificial da PUC-SP, São Paulo, nov. 2026"
 
 #, python-format
 msgid "Research project, presented orally. <a href=\"%(url)s#pucsp-2026\">Summary</a>."
@@ -746,7 +746,7 @@ msgstr "Serviços"
 
 #, python-format
 msgid "Teams at scale, 90%%+ retention, engineers grown into leaders on a test-first culture. Security by design in every architectural decision."
-msgstr "Equipes em escala, retenção acima de 90%%, engenheiros formados em líderes numa cultura test-first. Segurança por design em cada decisão de arquitetura."
+msgstr "Equipes em escala, retenção acima de 90%%, engenheiros que se tornaram líderes numa cultura test-first. Segurança por design em cada decisão de arquitetura."
 
 msgid "Advisory and board work"
 msgstr "Conselho e assessoria"
@@ -785,7 +785,7 @@ msgid "AI engineering"
 msgstr "Engenharia de IA"
 
 msgid "Claude Code harness design, spec-driven development, multi-agent orchestration, hook-enforced quality gates, agent evaluation."
-msgstr "Desenho de harnesses para o Claude Code, desenvolvimento orientado por especificação, orquestração multiagente, portões de qualidade impostos por hooks, avaliação de agentes."
+msgstr "Desenho de harnesses para o Claude Code, desenvolvimento orientado a especificação, orquestração multiagente, quality gates impostos por hooks, avaliação de agentes."
 
 msgid "Intelligence"
 msgstr "Inteligência"
@@ -824,7 +824,7 @@ msgid "Panel host"
 msgstr "Mediação de painel"
 
 msgid "Hosted the panel \"High-impact engineering with AI\", with Camilla Penteado Farid (Ikatec), Fabio Baratela (FB Labs) and Caio Ariedi (Clai): how to evaluate engineers, keep accountability and quality, and develop seniors when AI writes much of the code."
-msgstr "Mediou o painel 'Engenharia de alto impacto com AI', com Camilla Penteado Farid (Ikatec), Fabio Baratela (FB Labs) e Caio Ariedi (Clai): como avaliar engenheiros, manter responsabilidade e qualidade e desenvolver seniores quando a IA escreve boa parte do código."
+msgstr "Mediou o painel \"Engenharia de alto impacto com IA\", com Camilla Penteado Farid (Ikatec), Fabio Baratela (FB Labs) e Caio Ariedi (Clai): como avaliar engenheiros, manter responsabilidade e qualidade e desenvolver seniores quando a IA escreve boa parte do código."
 
 msgid "7th AI Congress of PUC-SP"
 msgstr "7º Congresso de Inteligência Artificial da PUC-SP"
@@ -854,7 +854,7 @@ msgid "Hefesto, a development harness for Claude Code"
 msgstr "Hefesto, um harness de desenvolvimento para o Claude Code"
 
 msgid "Spec-driven workflow and quality gates enforced by hooks: the agent cannot skip tests, weaken assertions or commit secrets. /hef.ship takes an idea through RFC, plan and approval to a pull request; lanes run planner, builder and deployer sessions under an orchestrator. 27 commands, 7 agents, 16 hooks. MIT, v9.4.3."
-msgstr "Fluxo orientado por especificação e portões de qualidade impostos por hooks: o agente não consegue pular testes, enfraquecer asserções nem commitar segredos. O /hef.ship leva uma ideia por RFC, plano e aprovação até um pull request; as lanes rodam sessões de planejamento, construção e deploy sob um orquestrador. 27 comandos, 7 agentes, 16 hooks. MIT, v9.4.3."
+msgstr "Fluxo orientado a especificação e quality gates impostos por hooks: o agente não consegue pular testes, enfraquecer asserções nem commitar segredos. O /hef.ship leva uma ideia por RFC, plano e aprovação até um pull request; as lanes rodam sessões de planejamento, construção e deploy sob um orquestrador. 27 comandos, 7 agentes, 16 hooks. MIT, v9.4.3."
 
 msgid "Repository"
 msgstr "Repositório"
@@ -866,13 +866,13 @@ msgid "Verifiable decision records for companies. Each important decision is wri
 msgstr "Registros de decisão verificáveis para empresas. Cada decisão importante é escrita em um Documento de Decisão, conectada às pessoas, áreas e processos que afetou e selada com a ancoragem do seu hash em blockchain, para que conselhos, investidores e auditores verifiquem como a empresa decidiu, não apenas o que foi decidido. Produto em desenvolvimento, aberto a pilotos."
 
 msgid "AI-native organizational intelligence. A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. Each phase is contracted on its own."
-msgstr "Inteligência organizacional nativa em IA. Um grupo sênior que implementa as fundações de que a IA agêntica precisa (inteligência de negócio, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois coloca IA agêntica e otimização de processos para trabalhar sobre elas. Cada fase é contratada separadamente."
+msgstr "Inteligência organizacional nativa em IA. Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. Cada fase é contratada separadamente."
 
 msgid "Digital-security service for families, bringing the discipline of enterprise cyber defense to the household: devices, accounts and the people who use them. Advisor and builder."
-msgstr "Serviço de segurança digital para famílias, levando a disciplina da defesa cibernética corporativa para dentro de casa: dispositivos, contas e as pessoas que os usam. Conselheiro e construtor."
+msgstr "Serviço de segurança digital para famílias, levando a disciplina da defesa cibernética corporativa para dentro de casa: dispositivos, contas e as pessoas que os usam. Consultor e construtor."
 
 msgid "Proprietary quantitative research and execution firm: algorithmic trading strategies selected by real broker execution rather than backtests. Board member and technology advisor since 2023."
-msgstr "Empresa proprietária de pesquisa e execução quantitativa: estratégias algorítmicas de trading selecionadas pela execução real na corretora, e não por backtests. Membro do conselho e conselheiro de tecnologia desde 2023."
+msgstr "Empresa de pesquisa e execução quantitativa com capital próprio: estratégias algorítmicas de trading selecionadas pela execução real na corretora, e não por backtests. Membro do conselho e conselheiro de tecnologia desde 2023."
 
 msgid "Presentations"
 msgstr "Apresentações"
@@ -918,7 +918,7 @@ msgid "Research"
 msgstr "Pesquisa"
 
 msgid "How AI agents redistribute the competences of technical work. One line of research, three venues in 2026, and a master's project about to begin at PPGMIT, UNESP Bauru. Each entry below carries the English abstract and an extended summary of the argument; full texts are linked as they are published."
-msgstr "Como os agentes de IA redistribuem as competências do trabalho técnico. Uma linha de pesquisa, três eventos em 2026 e um projeto de mestrado prestes a começar no PPGMIT, UNESP Bauru. Cada entrada abaixo traz o resumo e uma síntese estendida do argumento; os textos completos são vinculados à medida que são publicados."
+msgstr "Como os agentes de IA redistribuem as competências do trabalho técnico. Uma linha de pesquisa, três eventos em 2026 e um projeto de mestrado prestes a começar no PPGMIT, UNESP Bauru. Cada entrada abaixo traz o resumo e uma síntese estendida do argumento; os textos completos ganharão link aqui à medida que forem publicados."
 
 msgid "<strong>João Ariedi</strong> (João Carlos Ariedi Filho), Frons Educação, Brazil · <strong>Dorival Campos Rossi</strong>, São Paulo State University (UNESP), Faculty of Architecture, Arts, Communication and Design, Bauru, Brazil"
 msgstr "<strong>João Ariedi</strong> (João Carlos Ariedi Filho), Frons Educação, Brasil · <strong>Dorival Campos Rossi</strong>, Universidade Estadual Paulista (UNESP), Faculdade de Arquitetura, Artes, Comunicação e Design, Bauru, Brasil"
@@ -930,13 +930,13 @@ msgid "Why the full text is not published here yet"
 msgstr "Por que o texto completo ainda não está publicado aqui"
 
 msgid "MEISTUDIES routes accepted full texts to one of its publication outlets: the congress ebook (Ria Editorial) or a partner journal (Razón y Palabra; Hypertext.net, Scopus-indexed). That editorial decision is pending, and journals require that the text not have been published elsewhere in full. Until the venue is decided, this page carries the abstract and an extended summary written for it; the full text and its DOI will be linked here the moment they appear."
-msgstr "O MEISTUDIES encaminha os textos completos aceitos a um de seus veículos de publicação: o e-book do congresso (Ria Editorial) ou uma revista parceira (Razón y Palabra; Hypertext.net, indexada na Scopus). Essa decisão editorial está pendente, e as revistas exigem que o texto não tenha sido publicado integralmente em outro lugar. Até que o veículo seja definido, esta página traz o resumo e uma síntese estendida escrita para ela; o texto completo e seu DOI serão vinculados aqui assim que saírem."
+msgstr "O MEISTUDIES encaminha os textos completos aceitos a um de seus veículos de publicação: o e-book do congresso (Ria Editorial) ou uma revista parceira (Razón y Palabra; Hypertext.net, indexada na Scopus). Essa decisão editorial está pendente, e as revistas exigem que o texto não tenha sido publicado integralmente em outro lugar. Até que o veículo seja definido, esta página traz o resumo e uma síntese estendida escrita para ela; o texto completo e seu DOI serão disponibilizados aqui assim que saírem."
 
 msgid "Abstract"
 msgstr "Resumo"
 
 msgid "The diffusion of agents built on large language models has accelerated two central activities of cognitive work, information synthesis and content production, and shifted the bottleneck toward judgment. This article discusses what that shift means for design work in Fab Labs, spaces created to democratize digital fabrication that depend on a fragile cycle of person-to-person training around equipment such as the laser cutter. A theoretical essay grounded in the literature on work and automation, situated learning, knowledge management and distributed cognition, and in the authors' Fab Lab practice, it examines a configuration in which the user describes in natural language what they want to fabricate, an agentic layer produces and verifies the vector design, and the human evaluates, adjusts and approves. Five axes organize the discussion: the new mode of operating machines, gains, possible losses, risks, and learning through the agent. We argue that the change is not a paradigm shift but a syntagm transition: whole links of the activity chain are absorbed by the agentic layer, and decision becomes the core human contribution. Every gain on the absorbed axis casts a shadow on the human axis, and the sharpest consequence is a reproduction problem: decision-oriented profiles thrive in the new regime, yet such profiles are formed by the very practice the agent absorbs. Learning through the agent is therefore the condition for democratization to survive its own success. It closes with the agenda of a forthcoming master's study that will test these claims in a university Fab Lab."
-msgstr "A difusão dos agentes construídos sobre modelos de linguagem de grande porte acelerou duas atividades centrais do trabalho cognitivo, a síntese de informação e a produção de conteúdo, e deslocou o gargalo para o julgamento. Este artigo discute o que esse deslocamento significa para o trabalho de projeto em Fab Labs, espaços criados para democratizar a fabricação digital que dependem de um ciclo frágil de capacitação pessoa a pessoa em torno de equipamentos como a cortadora a laser. Ensaio teórico fundamentado na literatura sobre trabalho e automação, aprendizagem situada, gestão do conhecimento e cognição distribuída, e na prática dos autores em Fab Labs, examina uma configuração em que o usuário descreve em linguagem natural o que deseja fabricar, uma camada agêntica produz e verifica o desenho vetorial e o humano avalia, ajusta e aprova. Cinco eixos organizam a discussão: o novo modo de operar máquinas, os ganhos, as possíveis perdas, os riscos e a aprendizagem através do agente. Sustentamos que a mudança não é uma mudança de paradigma, e sim uma transição de sintagma: elos inteiros da cadeia de atividades são absorvidos pela camada agêntica, e a decisão se torna o núcleo da contribuição humana. Cada ganho no eixo absorvido projeta uma sombra sobre o eixo humano, e a consequência mais aguda é um problema de reprodução: perfis decisórios prosperam no novo regime, mas esses perfis são formados justamente pela prática que o agente absorve. Aprender através do agente é, portanto, a condição para que a democratização sobreviva ao seu próprio sucesso. O texto encerra com a agenda de uma pesquisa de mestrado prestes a começar, que testará essas afirmações em um Fab Lab universitário."
+msgstr "A difusão dos agentes construídos sobre modelos de linguagem de grande porte acelerou duas atividades centrais do trabalho cognitivo, a síntese de informação e a produção de conteúdo, e deslocou o gargalo para o julgamento. Este artigo discute o que esse deslocamento significa para o trabalho de projeto em Fab Labs, espaços criados para democratizar a fabricação digital, mas que dependem de um ciclo frágil de capacitação pessoa a pessoa em torno de equipamentos como a cortadora a laser. Ensaio teórico fundamentado na literatura sobre trabalho e automação, aprendizagem situada, gestão do conhecimento e cognição distribuída, e na prática dos autores em Fab Labs, examina uma configuração em que o usuário descreve em linguagem natural o que deseja fabricar, uma camada agêntica produz e verifica o desenho vetorial e o humano avalia, ajusta e aprova. Cinco eixos organizam a discussão: o novo modo de operar máquinas, os ganhos, as possíveis perdas, os riscos e a aprendizagem através do agente. Sustentamos que a mudança não é uma mudança de paradigma, e sim uma transição de sintagma: elos inteiros da cadeia de atividades são absorvidos pela camada agêntica, e a decisão se torna o núcleo da contribuição humana. Cada ganho no eixo absorvido projeta uma sombra sobre o eixo humano, e a consequência mais aguda é um problema de reprodução: perfis decisórios prosperam no novo regime, mas esses perfis são formados justamente pela prática que o agente absorve. Aprender através do agente é, portanto, a condição para que a democratização sobreviva ao seu próprio sucesso. O texto encerra com a agenda de uma pesquisa de mestrado prestes a começar, que testará essas afirmações em um Fab Lab universitário."
 
 msgid "<strong>Keywords:</strong> agentic interfaces; digital fabrication; Fab Labs; situated learning; tacit knowledge"
 msgstr "<strong>Palavras-chave:</strong> interfaces agênticas; fabricação digital; Fab Labs; aprendizagem situada; conhecimento tácito"
@@ -948,28 +948,28 @@ msgid "<strong>The configuration.</strong> In a digital fabrication lab, the vec
 msgstr "<strong>A configuração.</strong> Em um laboratório de fabricação digital, o desenho vetorial que alimenta a cortadora a laser é a imagem central do projeto, e até aqui ele era <em>desenhado</em>. Na configuração que o artigo discute, ele passa a ser <em>descrito</em>: o usuário diz em linguagem natural o que deseja fabricar, uma camada agêntica produz o desenho e o verifica contra as restrições de máquina e de material, e o humano avalia, ajusta e aprova. Para um público de ecologia das mídias, o ponto é imediato: a interface agêntica não é uma ferramenta nova, e sim um novo <em>meio</em> interposto entre a intenção e a matéria. A imagem de projeto é escrita antes de ser vista. Os Fab Labs foram criados para democratizar a fabricação pessoal (Gershenfeld, 2005), mas dependem de um ciclo frágil de capacitação: o saber necessário para projetar para a cortadora a laser e operá-la é tácito, situado e transmitido pessoa a pessoa (Lave &amp; Wenger, 1991; Nonaka &amp; Takeuchi, 1995). Quando o usuário capacitado se desliga, o laboratório recomeça. Esse ciclo, e não a máquina, é o que a mediação agêntica promete atacar."
 
 msgid "<strong>Thesis.</strong> Democratization through agentic interfaces is real, but it is not access to machines: it is a <em>redistribution of competences</em>, and every gain on the axis the agent absorbs casts a shadow on the axis that stays human. Borrowing the structural distinction between the axis of substitution and the axis of combination (Saussure; Jakobson), the article argues that the change is not a 'paradigm shift' but a <em>syntagm transition</em>: whole links of the design activity chain are absorbed by the agentic layer, and decision becomes the core of the human contribution. The text is a discussion, not a report of results; it is the essay that opens the empirical research."
-msgstr "<strong>Tese.</strong> A democratização por interfaces agênticas é real, mas não consiste em acesso a máquinas: é uma <em>redistribuição de competências</em>, e cada ganho no eixo que o agente absorve projeta uma sombra sobre o eixo que permanece humano. Recuperando a distinção estrutural entre o eixo das substituições e o eixo das combinações (Saussure; Jakobson), o artigo sustenta que a mudança não é uma 'mudança de paradigma', e sim uma <em>transição de sintagma</em>: elos inteiros da cadeia de atividades do projeto são absorvidos pela camada agêntica, e a decisão se torna o núcleo da contribuição humana. O texto é uma discussão, não um relato de resultados; é o ensaio que abre a pesquisa empírica."
+msgstr "<strong>Tese.</strong> A democratização por interfaces agênticas é real, mas não consiste em acesso a máquinas: é uma <em>redistribuição de competências</em>, e cada ganho no eixo que o agente absorve projeta uma sombra sobre o eixo que permanece humano. Recuperando a distinção estrutural entre o eixo das substituições e o eixo das combinações (Saussure; Jakobson), o artigo sustenta que a mudança não é uma \"mudança de paradigma\", e sim uma <em>transição de sintagma</em>: elos inteiros da cadeia de atividades do projeto são absorvidos pela camada agêntica, e a decisão se torna o núcleo da contribuição humana. O texto é uma discussão, não um relato de resultados; é o ensaio que abre a pesquisa empírica."
 
 msgid "<strong>From direct manipulation to conversational operation.</strong> Operating a laser cutter traditionally is a chain of direct manipulations, most of them tacit: which kerf allowance to use, which speed stops MDF from charring, how to hear that something is wrong. Norman (2013) named the distance between intention and available actions the gulf of execution, and the distance between what the artifact shows and what the user understands the gulf of evaluation. Agentic mediation reshapes that geography asymmetrically: the gulf of execution collapses, since intention reaches the cut file without the user mastering the toolchain, while the gulf of evaluation widens, since the user must now judge a proposal they did not build. The regime eases exactly what used to form the operator and demands exactly what the operator only acquired by being formed. The interface becomes an <em>interlocutor with codified expertise</em>; operating becomes negotiating; responsibility migrates from executing correctly to <em>accepting responsibly</em>. Seen through distributed cognition (Hutchins, 1995), what changes is the topology of the system: what circulates between user, agent, machine and material is no longer motor skill and parameter knowledge but intentions, proposals and verifications. One caveat keeps the case honest: the agent never fires the machine. A wrong proposal costs material, machine time and possibly safety, so the Fab Lab is a microcosm where the gap between <em>looking right</em> and <em>being right</em> cannot be ignored."
-msgstr "<strong>Da manipulação direta à operação conversacional.</strong> Operar uma cortadora a laser, no fluxo tradicional, é uma cadeia de manipulações diretas, a maioria tácitas: qual folga compensa a largura do feixe, qual velocidade evita carbonizar o MDF, como ouvir que algo vai mal. Norman (2013) chamou a distância entre a intenção e as ações disponíveis de abismo da execução, e a distância entre o que o artefato mostra e o que o usuário compreende de abismo da avaliação. A mediação agêntica reorganiza essa geografia de modo assimétrico: o abismo da execução colapsa, porque a intenção chega ao arquivo de corte sem que o usuário domine a cadeia de ferramentas, enquanto o abismo da avaliação se alarga, porque o usuário agora precisa julgar uma proposta que não construiu. O regime facilita exatamente o que costumava formar o operador e exige exatamente o que o operador só adquiria ao ser formado. A interface se torna um <em>interlocutor com expertise codificada</em>; operar passa a ser negociar; a responsabilidade migra de executar corretamente para <em>aceitar responsavelmente</em>. Vista pela cognição distribuída (Hutchins, 1995), o que muda é a topologia do sistema: o que circula entre usuário, agente, máquina e material deixa de ser habilidade motora e conhecimento de parâmetros e passa a ser intenções, propostas e verificações. Uma ressalva mantém o caso honesto: o agente nunca aciona a máquina. Uma proposta errada custa material, tempo de máquina e possivelmente segurança, o que faz do Fab Lab um microcosmo em que a distância entre <em>parecer certo</em> e <em>estar certo</em> não pode ser ignorada."
+msgstr "<strong>Da manipulação direta à operação conversacional.</strong> Operar uma cortadora a laser, no fluxo tradicional, é uma cadeia de manipulações diretas, a maioria tácitas: qual folga compensa a largura do feixe, qual velocidade evita carbonizar o MDF, como ouvir que algo vai mal. Norman (2013) chamou a distância entre a intenção e as ações disponíveis de abismo da execução, e a distância entre o que o artefato mostra e o que o usuário compreende de abismo da avaliação. A mediação agêntica reorganiza essa geografia de modo assimétrico: o abismo da execução colapsa, porque a intenção chega ao arquivo de corte sem que o usuário domine a cadeia de ferramentas, enquanto o abismo da avaliação se alarga, porque o usuário agora precisa julgar uma proposta que não construiu. O regime facilita exatamente o que costumava formar o operador e exige exatamente o que o operador só adquiria ao ser formado. A interface se torna um <em>interlocutor com expertise codificada</em>; operar passa a ser negociar; a responsabilidade migra de executar corretamente para <em>aceitar responsavelmente</em>. Sob a ótica da cognição distribuída (Hutchins, 1995), o que muda é a topologia do sistema: o que circula entre usuário, agente, máquina e material deixa de ser habilidade motora e conhecimento de parâmetros e passa a ser intenções, propostas e verificações. Uma ressalva mantém o caso honesto: o agente nunca aciona a máquina. Uma proposta errada custa material, tempo de máquina e possivelmente segurança, o que faz do Fab Lab um microcosmo em que a distância entre <em>parecer certo</em> e <em>estar certo</em> não pode ser ignorada."
 
 msgid "<strong>Gains.</strong> Four, each real and each priced. <em>Acceleration</em>: the agent compresses the synthesis and production links, and the bottleneck migrates to formulating intention and evaluating proposals (Eloundou et al., 2023; Acemoglu &amp; Restrepo, 2019). <em>Access</em>: the vector-design barrier falls for anyone who can describe what they want, bringing in the artisan who knows the material but not the tool, the teacher with a lesson plan but no file, the student from another field. If the first democratization gave access to machines, the second gives access to design. <em>Organizational memory</em>: the interface is an instrument of externalization in Nonaka and Takeuchi's sense; constraints, allowances and recurring errors become rules the agent applies, and the knowledge survives the departure of the key user. <em>Error prevention as embedded pedagogy</em>: the checks encode the community's accumulated 'why nots', and if the agent explains a refusal, every interception is a learning moment. That last gain depends on a design condition the article returns to: the same check that teaches when it explains merely substitutes when it stays silent."
-msgstr "<strong>Ganhos.</strong> Quatro, todos reais e todos com preço. <em>Aceleração</em>: o agente comprime os elos de síntese e produção, e o gargalo migra para a formulação da intenção e a avaliação das propostas (Eloundou et al., 2023; Acemoglu &amp; Restrepo, 2019). <em>Acesso</em>: a barreira do desenho vetorial cai para quem consegue descrever o que quer, trazendo o artesão que conhece o material mas não a ferramenta, a professora que tem o plano de aula mas não o arquivo, o estudante de outra área. Se a primeira democratização deu acesso às máquinas, a segunda dá acesso ao projeto. <em>Memória organizacional</em>: a interface é um instrumento de externalização no sentido de Nonaka e Takeuchi; restrições, folgas e erros recorrentes viram regras que o agente aplica, e o conhecimento sobrevive à saída do usuário-chave. <em>Prevenção de erros como pedagogia embutida</em>: as verificações codificam os 'porquês não' acumulados pela comunidade e, se o agente explica a recusa, cada interceptação é uma ocasião de aprendizagem. Esse último ganho depende de uma condição de desenho a que o artigo retorna: a mesma verificação que ensina quando explica apenas substitui quando cala."
+msgstr "<strong>Ganhos.</strong> Quatro, todos reais e todos com preço. <em>Aceleração</em>: o agente comprime os elos de síntese e produção, e o gargalo migra para a formulação da intenção e a avaliação das propostas (Eloundou et al., 2023; Acemoglu &amp; Restrepo, 2019). <em>Acesso</em>: a barreira do desenho vetorial cai para quem consegue descrever o que quer, trazendo o artesão que conhece o material mas não a ferramenta, a professora que tem o plano de aula mas não o arquivo, o estudante de outra área. Se a primeira democratização deu acesso às máquinas, a segunda dá acesso ao projeto. <em>Memória organizacional</em>: a interface é um instrumento de externalização no sentido de Nonaka e Takeuchi; restrições, folgas e erros recorrentes viram regras que o agente aplica, e o conhecimento sobrevive à saída do usuário-chave. <em>Prevenção de erros como pedagogia embutida</em>: as verificações codificam os \"porquês\" acumulados pela comunidade e, se o agente explica a recusa, cada interceptação é uma ocasião de aprendizagem. Esse último ganho depende de uma condição de desenho a que o artigo retorna: a mesma verificação que ensina quando explica apenas substitui quando cala."
 
 msgid "<strong>Losses.</strong> Four shadows of those gains. <em>The ladder loses its lower rungs</em>: legitimate peripheral participation (Lave &amp; Wenger) presupposes a periphery of simple tasks, and those are precisely the most codifiable tasks the agent absorbs first; the lab may discover too late that it produced users without producing members. <em>Atrophy of embodied competence</em>: parameter intuition and feel for the material, the body's knowledge Merleau-Ponty describes, are cultivated by direct, repeated operation and silently stop being cultivated. <em>Loss of productive failure</em>: the piece that did not fit taught about allowances, the burnt edge about power; the Fab Lab literature itself had already warned against the impressive, empty 'keychain' the beginner produces on a first visit (Blikstein, 2013), and an interface that delivers valid artifacts without the struggle can multiply keychains. <em>Loss of reconstructibility</em>: the artifact arrives without its reasons unless the agent supplies them; knowledge becomes consumable rather than reconstructible, an externalization that never completes into internalization."
-msgstr "<strong>Perdas.</strong> Quatro sombras daqueles ganhos. <em>A escada perde os degraus de baixo</em>: a participação periférica legítima (Lave &amp; Wenger) pressupõe uma periferia de tarefas simples, e são exatamente essas as tarefas mais codificáveis, que o agente absorve primeiro; o laboratório pode descobrir tarde demais que produziu usuários sem produzir membros. <em>Atrofia da competência incorporada</em>: a intuição de parâmetros e o tato para o material, o saber do corpo que Merleau-Ponty descreve, se cultivam pela operação direta e repetida e, silenciosamente, deixam de se cultivar. <em>Perda do fracasso produtivo</em>: a peça que não encaixou ensinava sobre folgas, a borda queimada sobre potência; a própria literatura dos Fab Labs já advertia contra o 'chaveiro' impressionante e vazio que o iniciante produz na primeira visita (Blikstein, 2013), e uma interface que entrega artefatos válidos sem a luta pode multiplicar chaveiros. <em>Perda da reconstrutibilidade</em>: o artefato chega sem as suas razões, a menos que o agente as forneça; o conhecimento se torna consumível, e não reconstrutível, uma externalização que nunca se completa em internalização."
+msgstr "<strong>Perdas.</strong> Quatro sombras daqueles ganhos. <em>A escada perde os degraus de baixo</em>: a participação periférica legítima (Lave &amp; Wenger) pressupõe uma periferia de tarefas simples, e são exatamente essas as tarefas mais codificáveis, que o agente absorve primeiro; o laboratório pode descobrir tarde demais que produziu usuários sem produzir membros. <em>Atrofia da competência incorporada</em>: a intuição de parâmetros e o tato para o material, o saber do corpo que Merleau-Ponty descreve, se cultivam pela operação direta e repetida e, silenciosamente, deixam de se cultivar. <em>Perda do fracasso produtivo</em>: a peça que não encaixou ensinava sobre folgas, a borda queimada sobre potência; a própria literatura dos Fab Labs já advertia contra o \"chaveiro\" impressionante e vazio que o iniciante produz na primeira visita (Blikstein, 2013), e uma interface que entrega artefatos válidos sem a luta pode multiplicar chaveiros. <em>Perda da reconstrutibilidade</em>: o artefato chega sem as suas razões, a menos que o agente as forneça; o conhecimento se torna consumível, e não reconstrutível, uma externalização que nunca se completa em internalização."
 
 msgid "<strong>Risks.</strong> Where losses meet design and governance decisions. <em>The scaffold that is never removed</em>, re-enacting Bainbridge's (1983) ironies of automation: the better the agent handles the common case, the less prepared the human is for the uncommon one, which is exactly where their decision matters. <em>Miscalibrated trust</em>, the hinge of the article: the human-as-decider is the regime's safety mechanism, and that mechanism presupposes the very evaluative competence the regime erodes. A decider who approves what they cannot judge is not deciding but ratifying. <em>Homogenization</em>: shared priors flatten the paradigmatic variety of what a lab produces; access democratizes and output converges, against a maker culture born of variety and, in Brazil, of inventive improvisation. <em>Concentration</em>: whoever codifies the rules governs the practice, so the externalized knowledge demands curation and an open process of change. An empirical warning gives weight to all of this: in a long-horizon benchmark of pedagogical agents (Lee et al., 2026), agents performed reasonably within each turn but failed almost uniformly to compose sessions into a coherent formative sequence, and the agents that always answered scored worst on pedagogical criteria. In the article's terms, agents handle the paradigmatic register, selection, well and the syntagmatic register, composition toward an end, poorly."
-msgstr "<strong>Riscos.</strong> Onde as perdas encontram decisões de desenho e de governança. <em>O andaime que nunca é retirado</em>, reencenando as ironias da automação de Bainbridge (1983): quanto melhor o agente resolve o caso comum, menos preparado fica o humano para o caso incomum, justamente onde a sua decisão importa. <em>Confiança mal calibrada</em>, a dobradiça do artigo: o humano-decisor é o mecanismo de segurança do regime, e esse mecanismo pressupõe exatamente a competência de avaliação que o regime corrói. Um decisor que aprova o que não sabe julgar não está decidindo, está ratificando. <em>Homogeneização</em>: priors compartilhados achatam a variedade paradigmática do que um laboratório produz; o acesso se democratiza e a saída converge, contra uma cultura maker nascida da variedade e, no Brasil, da <em>gambiarra</em>. <em>Concentração</em>: quem codifica as regras governa a prática, de modo que o conhecimento externalizado exige curadoria e um processo aberto de alteração. Um aviso empírico dá peso a tudo isso: em um benchmark de horizonte longo para agentes pedagógicos (Lee et al., 2026), os agentes se saíram razoavelmente dentro de cada turno, mas fracassaram quase uniformemente em compor as sessões em uma sequência formativa coerente, e os agentes que sempre respondiam pontuaram pior nos critérios pedagógicos. Nos termos do artigo, os agentes executam bem o registro paradigmático, a seleção, e mal o registro sintagmático, a composição em direção a um fim."
+msgstr "<strong>Riscos.</strong> Onde as perdas encontram decisões de desenho e de governança. <em>O andaime que nunca é retirado</em>, reencenando as ironias da automação de Bainbridge (1983): quanto melhor o agente resolve o caso comum, menos preparado fica o humano para o caso incomum, justamente onde a sua decisão importa. <em>Confiança mal calibrada</em>, a dobradiça do artigo: o humano-decisor é o mecanismo de segurança do regime, e esse mecanismo pressupõe exatamente a competência de avaliação que o regime corrói. Um decisor que aprova o que não sabe julgar não está decidindo, está ratificando. <em>Homogeneização</em>: pressupostos compartilhados achatam a variedade paradigmática do que um laboratório produz; o acesso se democratiza e a produção converge, contra uma cultura maker nascida da variedade e, no Brasil, da <em>gambiarra</em>. <em>Concentração</em>: quem codifica as regras governa a prática, de modo que o conhecimento externalizado exige curadoria e um processo aberto de alteração. Um aviso empírico dá peso a tudo isso: em um benchmark de horizonte longo para agentes pedagógicos (Lee et al., 2026), os agentes se saíram razoavelmente dentro de cada turno, mas fracassaram quase uniformemente em compor as sessões em uma sequência formativa coerente, e os agentes que sempre respondiam pontuaram pior nos critérios pedagógicos. Nos termos do artigo, os agentes executam bem o registro paradigmático, a seleção, e mal o registro sintagmático, a composição em direção a um fim."
 
 msgid "<strong>Learning through the agent.</strong> Beyond socialization (master to apprentice) and internalization of explicit material (the manual nobody reads), agentic mediation opens a <em>third mode</em>: dialogic, at the moment of need, in the learner's language, about the piece on the screen. The promise is real and the danger is documented: obtaining answers is not building competence, and an agent that delivers the perfect cut file on every request can be an excellent executor and a terrible teacher, with the two indistinguishable from the artifact. Five design principles follow: <em>explain while doing</em>; <em>expose the reason behind every check</em>; <em>withhold strategically</em>, since the right answer is sometimes a question back or a suggested test on scrap; <em>remove the scaffold as competence forms</em>; and <em>let externalized rules be read, not only executed</em>. These converge on the article's sharpest formulation, the <em>reproduction problem</em>: the regime favors decision-oriented profiles, but deciders are formed by the peripheral practice the agent absorbs. If agentic mediation is not also a place where deciders are formed, it will consume the stock of deciders it inherited and not replace it. Learning through the agent is therefore the condition for democratization to survive its own success."
-msgstr "<strong>Aprender através do agente.</strong> Além da socialização (de mestre a aprendiz) e da internalização de material explícito (o manual que ninguém lê), a mediação agêntica abre um <em>terceiro modo</em>: dialógico, no momento da necessidade, na língua do aprendiz, sobre a peça que está na tela. A promessa é real e o perigo está documentado: obter respostas não é construir competência, e um agente que entrega o arquivo de corte perfeito a cada pedido pode ser um excelente executor e um péssimo formador, com as duas coisas indistinguíveis olhando para o artefato. Cinco princípios de desenho decorrem disso: <em>explicar enquanto faz</em>; <em>expor a razão de cada verificação</em>; <em>reter estrategicamente</em>, já que às vezes a resposta certa é uma pergunta de volta ou um teste sugerido em retalho; <em>retirar o andaime à medida que a competência se forma</em>; e <em>deixar que as regras externalizadas sejam lidas, e não apenas executadas</em>. Esses princípios convergem para a formulação mais aguda do artigo, o <em>problema da reprodução</em>: o regime favorece perfis decisórios, mas os decisores se formam pela prática periférica que o agente absorve. Se a mediação agêntica não for também um lugar onde decisores se formam, ela consumirá o estoque de decisores que herdou e não o reporá. Aprender através do agente é, portanto, a condição para que a democratização sobreviva ao seu próprio sucesso."
+msgstr "<strong>Aprender através do agente.</strong> Além da socialização (de mestre a aprendiz) e da internalização de material explícito (o manual que ninguém lê), a mediação agêntica abre um <em>terceiro modo</em>: dialógico, no momento da necessidade, na língua do aprendiz, sobre a peça que está na tela. A promessa é real e o perigo está documentado: obter respostas não é construir competência, e um agente que entrega o arquivo de corte perfeito a cada pedido pode ser um excelente executor e um péssimo formador, sem que se possa distinguir um do outro apenas pelo artefato. Cinco princípios de desenho decorrem disso: <em>explicar enquanto faz</em>; <em>expor a razão de cada verificação</em>; <em>reter estrategicamente</em>, já que às vezes a resposta certa é uma pergunta de volta ou um teste sugerido em retalho; <em>retirar o andaime à medida que a competência se forma</em>; e <em>deixar que as regras externalizadas sejam lidas, e não apenas executadas</em>. Esses princípios convergem para a formulação mais aguda do artigo, o <em>problema da reprodução</em>: o regime favorece perfis decisórios, mas os decisores se formam pela prática periférica que o agente absorve. Se a mediação agêntica não for também um lugar onde decisores se formam, ela consumirá o estoque de decisores que herdou e não o reporá. Aprender através do agente é, portanto, a condição para que a democratização sobreviva ao seu próprio sucesso."
 
 msgid "<strong>Analysis: the syntagm transition as key.</strong> A transition is <em>paradigmatic</em> when it replaces the elements occupying the positions of a stable chain; digitalization was the exemplary case, since synthesis, decision and production remained the activities of design work and only their medium changed. A transition is <em>syntagmatic</em> when it alters the chain itself: links are suppressed, merged or created, and the meaning of the remaining links is redefined. That is what agentic interfaces do to fabrication design. The key explains the distribution of gains and shadows: gains concentrate on the paradigmatic axis of selection, shadows on the syntagmatic axis of composition, and the regime compresses the axis on which it was good to be formed while overloading the axis on which no one is being formed any more. Each gain has its named tension: memory with <em>ossification</em>, access with <em>dependence</em>, error prevention with <em>loss of the formative error</em>, acceleration with <em>homogenization</em>. None is an argument against agentic mediation; together they are the map of what interface design and lab governance must manage, and each is an observable variable."
 msgstr "<strong>Análise: a transição de sintagma como chave.</strong> Uma transição é <em>paradigmática</em> quando substitui os elementos que ocupam as posições de uma cadeia estável; a digitalização foi o caso exemplar, pois síntese, decisão e produção continuaram sendo as atividades do trabalho de projeto e só o suporte mudou. Uma transição é <em>sintagmática</em> quando altera a própria cadeia: elos são suprimidos, fundidos ou criados, e o sentido dos elos restantes é redefinido. É isso que as interfaces agênticas fazem no projeto de fabricação. A chave explica a distribuição de ganhos e sombras: os ganhos se concentram no eixo paradigmático, o da seleção, e as sombras no eixo sintagmático, o da composição, e o regime comprime o eixo em que era bom formar-se enquanto sobrecarrega o eixo em que ninguém mais se forma. Cada ganho tem a sua tensão nomeada: memória com <em>ossificação</em>, acesso com <em>dependência</em>, prevenção de erros com <em>perda do erro formativo</em>, aceleração com <em>homogeneização</em>. Nenhuma delas é um argumento contra a mediação agêntica; juntas, são o mapa do que o desenho da interface e a governança do laboratório precisam administrar, e cada uma é uma variável observável."
 
 msgid "<strong>Research agenda.</strong> The master's project this essay opens will develop and validate an agentic interface for a university Fab Lab's laser cutter, organized on four fronts: <em>access</em> (does mediation raise beginners' success rate and shorten time to first valid cut against traditional training?), <em>artifact quality</em> (does increased use come without degrading blind expert evaluation or flattening variety?), <em>knowledge retention</em> (does codification reduce dependence on key users, and is what is codified still read and revised?), and <em>competence profiles</em>, the front that contains the others: with synthesis and production absorbed, do the competences that distinguish successful users become decisional in nature, and does the mediation form those competences or merely presuppose them?"
-msgstr "<strong>Agenda de pesquisa.</strong> O projeto de mestrado que este ensaio abre desenvolverá e validará uma interface agêntica para a cortadora a laser de um Fab Lab universitário, organizado em quatro frentes: <em>acesso</em> (a mediação eleva a taxa de sucesso dos iniciantes e reduz o tempo até o primeiro corte válido, em comparação com a capacitação tradicional?), <em>qualidade dos artefatos</em> (o aumento do uso se dá sem degradar a avaliação às cegas por especialistas e sem achatar a variedade?), <em>retenção de conhecimento</em> (a codificação reduz a dependência de usuários-chave, e o que é codificado continua sendo lido e revisado?) e <em>perfis de competência</em>, a frente que contém as outras: com síntese e produção absorvidas, as competências que distinguem os usuários bem-sucedidos se tornam de natureza decisória, e a mediação forma essas competências ou apenas as pressupõe?"
+msgstr "<strong>Agenda de pesquisa.</strong> O projeto de mestrado que este ensaio abre, organizado em quatro frentes, desenvolverá e validará uma interface agêntica para a cortadora a laser de um Fab Lab universitário: <em>acesso</em> (a mediação eleva a taxa de sucesso dos iniciantes e reduz o tempo até o primeiro corte válido, em comparação com a capacitação tradicional?), <em>qualidade dos artefatos</em> (o aumento do uso se dá sem degradar a avaliação às cegas por especialistas e sem achatar a variedade?), <em>retenção de conhecimento</em> (a codificação reduz a dependência de usuários-chave, e o que é codificado continua sendo lido e revisado?) e <em>perfis de competência</em>, a frente que contém as outras: com síntese e produção absorvidas, as competências que distinguem os usuários bem-sucedidos se tornam de natureza decisória, e a mediação forma essas competências ou apenas as pressupõe?"
 
 msgid "Selected references"
 msgstr "Referências selecionadas"
@@ -990,16 +990,16 @@ msgid "<strong>Juliana Santos Egea</strong> (lead author) · <strong>João Aried
 msgstr "<strong>Juliana Santos Egea</strong> (primeira autora) · <strong>João Ariedi</strong> (João Carlos Ariedi Filho, impresso como \"Joao Carlos Ariedi\") · <strong>Ricardo Amaral Silva</strong> · <strong>Ailton Donizetti Fabri</strong> — todos da Universidade Estadual Paulista (UNESP), Faculdade de Engenharia de Bauru (FEB), Brasil"
 
 msgid "XXXIII SIMPEP, Production Engineering Symposium, Bauru, 3–6 November 2026. Area 6, Organizational management; sub-area 6.1, Organizational behavior. Expanded abstract (six pages, in Portuguese) accepted 10 August 2026; presented at the symposium, 3 to 6 November 2026. Second author of four."
-msgstr "XXXIII SIMPEP, Simpósio de Engenharia de Produção, Bauru, 3 a 6 de novembro de 2026. Área 6, Gestão organizacional; subárea 6.1, Comportamento organizacional. Resumo expandido (seis páginas, em português) aceito em 10 de agosto de 2026; apresentado no simpósio, 3 a 6 de novembro de 2026. Segundo autor de quatro."
+msgstr "XXXIII SIMPEP, Simpósio de Engenharia de Produção, Bauru, 3 a 6 de novembro de 2026. Área 6, Gestão organizacional; subárea 6.1, Comportamento organizacional. Resumo expandido (seis páginas, em português) aceito em 10 de agosto de 2026; apresentado no simpósio, 3 a 6 de novembro de 2026. Segundo de quatro autores."
 
 msgid "The research belongs to the lead author, and the paper's citable form is the SIMPEP proceedings, expected after the event. Until the proceedings appear with ISBN and page range, this page carries an English abstract and extended summary written for it; the proceedings entry will be linked here when it is published."
-msgstr "A pesquisa pertence à primeira autora, e a forma citável do trabalho são os anais do SIMPEP, previstos para depois do evento. Até que os anais saiam com ISBN e intervalo de páginas, esta página traz um resumo e uma síntese estendida escritos para ela; a entrada dos anais será vinculada aqui quando for publicada."
+msgstr "A pesquisa pertence à primeira autora, e a forma citável do trabalho são os anais do SIMPEP, previstos para depois do evento. Até que os anais saiam com ISBN e intervalo de páginas, esta página traz um resumo e uma síntese estendida escritos para ela; a entrada dos anais será disponibilizada aqui quando for publicada."
 
 msgid "<em>Written in English for this page; the paper itself carries no abstract.</em>"
 msgstr "<em>Escrito para esta página; o trabalho em si não traz resumo.</em>"
 
 msgid "Artificial intelligence has become one of the main drivers of digital transformation, and organizations across sectors have set out to become AI-first: organizations that treat AI as a priority element in executing processes, supporting decisions and generating value. Reaching that state demands more than technology investment; it demands organizational change capable of sustaining AI in everyday work, and organizational culture sits at the center of that change. This study analyzes the trajectory of a corporate AI laboratory charged with spreading AI practice across companies of the same business ecosystem, asking how organizational culture shaped the consolidation of the laboratory's initiatives in the transformation of traditional organizations into AI-first ones. An applied, exploratory, qualitative single case study, it draws on document analysis of the laboratory's materials and on semi-structured interviews with employees involved in its initiatives, analyzed through Bardin's content analysis. Results show that the transformation did not depend on technology adoption alone but on values, behaviors and practices that favored experimentation, continuous learning and the systematic use of AI; leadership support, cross-area collaboration, shared experience and continuous learning were the decisive enablers, while resistance to change, uneven maturity across areas, weak standardization, insufficient team integration and difficulties in prioritization and governance were the main obstacles. The main contribution is an Organizational Maturity Framework for AI-First Organizations, grounded in the case evidence and articulating the cultural, organizational and managerial dimensions that sustained the transformation."
-msgstr "A inteligência artificial consolidou-se como um dos principais vetores da transformação digital, e organizações de diferentes setores iniciaram a jornada para se tornarem AI first: organizações que incorporam a IA como elemento prioritário na execução de processos, no apoio à decisão e na geração de valor. Chegar a esse estado exige mais do que investimento em tecnologia; exige mudanças organizacionais capazes de sustentar a IA no trabalho cotidiano, e a cultura organizacional está no centro dessa mudança. Este estudo analisa a trajetória de um laboratório corporativo de IA encarregado de disseminar práticas de IA em empresas do mesmo ecossistema empresarial, perguntando como a cultura organizacional influenciou a consolidação das iniciativas do laboratório na transformação de organizações tradicionais em organizações AI first. Pesquisa aplicada, exploratória e qualitativa, conduzida por meio de um estudo de caso único, apoia-se na análise documental dos materiais do laboratório e em entrevistas semiestruturadas com colaboradores envolvidos nas iniciativas, analisadas pela técnica de análise de conteúdo de Bardin. Os resultados mostram que a transformação não dependeu apenas da adoção de tecnologia, mas de valores, comportamentos e práticas que favoreceram a experimentação, a aprendizagem contínua e o uso sistemático da IA; o apoio da liderança, a colaboração entre áreas, o compartilhamento de experiências e a aprendizagem contínua foram os facilitadores decisivos, enquanto a resistência à mudança, a maturidade desigual entre áreas, a padronização insuficiente, a integração limitada entre equipes e as dificuldades de priorização e governança foram os principais obstáculos. A principal contribuição é um Framework de Maturidade Organizacional para Organizações AI First, fundamentado nas evidências do caso e articulado às dimensões culturais, organizacionais e gerenciais que sustentaram a transformação."
+msgstr "A inteligência artificial consolidou-se como um dos principais vetores da transformação digital, e organizações de diferentes setores iniciaram a jornada para se tornarem AI first: organizações que incorporam a IA como elemento prioritário na execução de processos, no apoio à decisão e na geração de valor. Chegar a esse estado exige mais do que investimento em tecnologia; exige mudanças organizacionais capazes de sustentar a IA no trabalho cotidiano, e a cultura organizacional está no centro dessa mudança. Este estudo analisa a trajetória de um laboratório corporativo de IA encarregado de disseminar práticas de IA em empresas do mesmo ecossistema empresarial, perguntando como a cultura organizacional influenciou a consolidação das iniciativas do laboratório na transformação de organizações tradicionais em organizações AI first. Pesquisa aplicada, exploratória e qualitativa, conduzida por meio de um estudo de caso único, apoia-se na análise documental dos materiais do laboratório e em entrevistas semiestruturadas com colaboradores envolvidos nas iniciativas, analisadas pela técnica de análise de conteúdo de Bardin. Os resultados mostram que a transformação não dependeu apenas da adoção de tecnologia, mas de valores, comportamentos e práticas que favoreceram a experimentação, a aprendizagem contínua e o uso sistemático da IA; o apoio da liderança, a colaboração entre áreas, o compartilhamento de experiências e a aprendizagem contínua foram os facilitadores decisivos, enquanto a resistência à mudança, a maturidade desigual entre áreas, a padronização insuficiente, a integração limitada entre equipes e as dificuldades de priorização e governança foram os principais obstáculos. A principal contribuição é um Framework de Maturidade Organizacional para Organizações AI First, fundamentado nas evidências do caso e que articula as dimensões culturais, organizacionais e gerenciais que sustentaram a transformação."
 
 msgid "<strong>Keywords:</strong> artificial intelligence; AI first; culture; organizational maturity; digital transformation"
 msgstr "<strong>Palavras-chave:</strong> inteligência artificial; AI first; cultura; maturidade organizacional; transformação digital"
@@ -1044,7 +1044,7 @@ msgid "<strong>Where it sits in this research line.</strong> The organizational 
 msgstr "<strong>Onde se encaixa nesta linha de pesquisa.</strong> O lado organizacional da mesma pergunta que o artigo do MEISTUDIES faz do lado da engenharia."
 
 msgid "Engineering advisory · Ventures"
-msgstr "Assessoria de engenharia · Ventures"
+msgstr "Assessoria de engenharia · Empreendimentos"
 
 msgid "Vision in · Revenue out"
 msgstr "Visão entra · receita sai"
@@ -1068,22 +1068,22 @@ msgid "João Ariedi - Engineering Leader | AI Agent Harnesses | Research on AI a
 msgstr "João Ariedi - Líder de Engenharia | Harnesses para Agentes de IA | Pesquisa sobre IA e Competência"
 
 msgid "João Ariedi - Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams. Leads engineering for a US cybersecurity company; author of Hefesto, an open-source development harness for Claude Code."
-msgstr "João Ariedi - Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, 9+ liderando equipes de engenharia. Lidera a engenharia de uma empresa norte-americana de cibersegurança; autor do Hefesto, um harness de desenvolvimento open source para o Claude Code."
+msgstr "João Ariedi - Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia. Lidera a engenharia de uma empresa norte-americana de cibersegurança; autor do Hefesto, um harness de desenvolvimento open source para o Claude Code."
 
 msgid "engineering leader, software engineering manager, AI agent harness, Claude Code, spec-driven development, fractional CTO, board advisory, cyber defense, EDR, Go, Python, Kubernetes, AWS, research, digital fabrication, Fab Lab, remote, Brazil"
-msgstr "líder de engenharia, gerente de engenharia de software, harness para agentes de IA, Claude Code, desenvolvimento orientado por especificação, CTO fracionado, conselho consultivo, defesa cibernética, EDR, Go, Python, Kubernetes, AWS, pesquisa, fabricação digital, Fab Lab, remoto, Brasil"
+msgstr "líder de engenharia, gerente de engenharia de software, harness para agentes de IA, Claude Code, desenvolvimento orientado a especificação, CTO fracionado, conselho consultivo, defesa cibernética, EDR, Go, Python, Kubernetes, AWS, pesquisa, fabricação digital, Fab Lab, remoto, Brasil"
 
 msgid "João Ariedi - Engineering Leader | AI Agent Harnesses | Research"
 msgstr "João Ariedi - Líder de Engenharia | Harnesses para Agentes de IA | Pesquisa"
 
 msgid "Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams."
-msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, 9+ liderando equipes de engenharia."
+msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
 
 msgid "João Ariedi: I build the machine that turns vision into revenue"
 msgstr "João Ariedi: construo a máquina que transforma visão em receita"
 
 msgid "Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense."
-msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, 9+ liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética."
+msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética."
 
 msgid "Production Engineering and Physics teaching degree, coursework; PPGMIT master, pre-admission"
 msgstr "Engenharia de Produção e Licenciatura em Física, disciplinas cursadas; mestrado no PPGMIT, em pré-admissão"
