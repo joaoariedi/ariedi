@@ -896,7 +896,7 @@ msgstr "Apresentar"
 msgid "How to prepare your company for agentic AI"
 msgstr "Como preparar sua empresa para a IA agêntica"
 
-msgid "Intelligence is a tool, predicted results is the goal. An organization has to know what it measures, why it measures it and who decides with that measure before it can automate processes and unlock AI: an eight-step loop, in a short and an extended version."
+msgid "Intelligence is a tool, predicted results are the goal. An organization has to know what it measures, why it measures it and who decides with that measure before it can automate processes and unlock AI: an eight-step loop, in a short and an extended version."
 msgstr "Inteligência é uma ferramenta, resultados previstos são a meta. A organização precisa saber o que mede, por que mede e quem decide com essa medida antes de automatizar processos e destravar o potencial da IA: um ciclo de oito passos, em versão curta e estendida."
 
 msgid "A cultural and operational transformation plan: how to reorganize a company around judgment, with structure, careers, compensation and hiring for the era in which AI agents absorb synthesis and production."
