@@ -48,7 +48,7 @@ PROFILES = {
         'need': _('Advise my company'),
         'about': (
             _('I lead engineering where scale, security and AI meet, turning business intent into systems that hold under load and building the teams behind them. 16 years in technology, 9+ leading engineering teams.'),
-            _('Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place.'),
+            _('Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place. In 2027 I begin a master\'s in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.'),
         ),
         'featured': 'whyproof',
     },
@@ -56,7 +56,7 @@ PROFILES = {
         'need': _('Put AI agents into production'),
         'about': (
             _('I embed with a team, find the real problem and ship the production system that solves it. 16 years across software engineering, security, data, business intelligence and management let me talk to the CFO, the security lead and the engineers in their own terms.'),
-            _('Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents.'),
+            _('Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master\'s in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.'),
         ),
         'featured': 'hefesto',
     },
