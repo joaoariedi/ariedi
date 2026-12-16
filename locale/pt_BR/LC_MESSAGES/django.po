@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ariedi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 15:15+0000\n"
+"POT-Creation-Date: 2026-12-16 15:36+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20-0300\n"
 "Last-Translator: João Ariedi <joaoariedi@gmail.com>\n"
 "Language-Team: pt_BR\n"
@@ -477,8 +477,8 @@ msgstr "Assessorar minha empresa"
 msgid "I lead engineering where scale, security and AI meet, turning business intent into systems that hold under load and building the teams behind them. 16 years in technology, 9+ leading engineering teams."
 msgstr "Lidero engenharia onde escala, segurança e IA se encontram, transformando intenção de negócio em sistemas que aguentam carga e construindo as equipes por trás deles. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
 
-msgid "Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place."
-msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas brasileiras de tecnologia como sócio e CTO fracionado, integro o conselho de uma empresa de trading quantitativo e leciono em programas de MBA. A IA desloca o gargalo da execução para o julgamento: construo o harness e a organização que mantêm esse julgamento no lugar certo."
+msgid "Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas brasileiras de tecnologia como sócio e CTO fracionado, integro o conselho de uma empresa de trading quantitativo e leciono em programas de MBA. A IA desloca o gargalo da execução para o julgamento: construo o harness e a organização que mantêm esse julgamento no lugar certo. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "Put AI agents into production"
 msgstr "Colocar agentes de IA em produção"
@@ -486,8 +486,8 @@ msgstr "Colocar agentes de IA em produção"
 msgid "I embed with a team, find the real problem and ship the production system that solves it. 16 years across software engineering, security, data, business intelligence and management let me talk to the CFO, the security lead and the engineers in their own terms."
 msgstr "Entro na equipe, encontro o problema real e entrego o sistema em produção que o resolve. 16 anos entre engenharia de software, segurança, dados, business intelligence e gestão me permitem conversar com o CFO, com o líder de segurança e com os engenheiros nos termos de cada um."
 
-msgid "Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents."
-msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança e trabalho dentro de empresas brasileiras na adoção de IA, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de IA que programam."
+msgid "Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança e trabalho dentro de empresas brasileiras na adoção de IA, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de IA que programam. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "Presentation controls"
 msgstr "Controles da apresentação"
@@ -633,8 +633,8 @@ msgstr "João Ariedi - Líder de engenharia, construtor de harnesses para agente
 msgid "I lead engineering where scale, security and AI meet: turning business intent into systems that hold under load, and building the teams behind them."
 msgstr "Lidero engenharia onde escala, segurança e IA se encontram: transformo a intenção do negócio em sistemas que aguentam carga e construo as equipes por trás deles."
 
-msgid "16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense. Today I lead engineering for a US cybersecurity company, advise technology companies as a partner and fractional CTO, and teach in MBA programs."
-msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética. Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas de tecnologia como sócio e CTO fracionado e dou aulas em programas de MBA."
+msgid "16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense. Today I lead engineering for a US cybersecurity company, advise technology companies as a partner and fractional CTO, and teach in MBA programs. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética. Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas de tecnologia como sócio e CTO fracionado e dou aulas em programas de MBA. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension."
 msgstr "Como vejo a mudança: a IA desloca o gargalo da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói: o harness e a orquestração que desenvolvem, melhoram e mantêm o produto 24/7. Como na morfogênese de Turing, a IA é o ativador e o engenheiro, o inibidor; o valor está na tensão."
@@ -692,6 +692,18 @@ msgstr "A IA desloca o gargalo da engenharia da execução para o julgamento. A 
 
 msgid "Research and publications"
 msgstr "Pesquisa e publicações"
+
+msgid "master's"
+msgstr "mestrado"
+
+msgid "Master's in Media and Technology"
+msgstr "Mestrado em Mídia e Tecnologia"
+
+msgid "PPGMIT, São Paulo State University (UNESP), Bauru · Media Technologies line"
+msgstr "PPGMIT, Universidade Estadual Paulista (UNESP), Bauru · linha Tecnologias Midiáticas"
+
+msgid "Admitted to the 2027 intake. Research on agentic AI interfaces and cognitive work; the master's project, an agentic interface for a university Fab Lab, is below."
+msgstr "Aprovado para o ingresso de 2027. Pesquisa sobre interfaces agênticas de IA e trabalho cognitivo; o projeto de mestrado, uma interface agêntica para um Fab Lab universitário, está logo abaixo."
 
 msgid "article"
 msgstr "artigo"
