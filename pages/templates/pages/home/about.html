@@ -11,23 +11,24 @@
 
                 <!-- portrait: cut out on the violet ground -->
                 <figure class="portrait">
-                    <img src={% static "images/brand/joao-ariedi-portrait-600.jpg" %} alt="{% trans 'João Ariedi - Engineering leader, builder of AI agent harnesses, researcher' %}" loading="lazy" width="600" height="600" />
+                    <img src={% static "images/brand/joao-ariedi-portrait-600.jpg" %} alt="{% trans 'João Ariedi - Technology and AI advisor' %}" loading="lazy" width="600" height="600" />
                 </figure>
 
                 <!-- desc -->
                 <div class="desc">
                     {% if profile %}{% for paragraph in profile.about %}<p>{{ paragraph }}</p>
                     {% endfor %}{% else %}
-                    <p>{% blocktrans trimmed %}I lead engineering where scale, security and AI meet: turning business intent into systems that hold under load, and building the teams behind them.{% endblocktrans %}</p>
-                    <p>{% blocktrans trimmed %}16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense. Today I lead engineering for a US cybersecurity company, advise technology companies as a partner and fractional CTO, and teach in MBA programs. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.{% endblocktrans %}</p>
-                    <p>{% blocktrans trimmed %}How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension.{% endblocktrans %}</p>
-                    <p>{% blocktrans trimmed %}Technologist in Cyber Defense (FIAP) with five professional qualifications. Security by design: mTLS, certificate-based device authentication, post-quantum readiness.{% endblocktrans %}</p>
+                    <p>{% blocktrans trimmed %}I help boards and executive teams turn AI adoption into measurable performance: the strategy, the engineering and the organization that let agents do real work safely.{% endblocktrans %}</p>
+                    <p>{% blocktrans trimmed %}AI moves the bottleneck from execution to judgment, and most companies are not ready for it: knowledge lives in people's heads, measures don't drive decisions, information waits at every handoff, ownership is diffuse, and teams were trained for the old way of working. I close those gaps first, then put agents and automation to work on top of them.{% endblocktrans %}</p>
+                    <p>{% blocktrans trimmed %}What I bring to that transition: 16 years in technology and 9+ leading engineering teams, most recently at a US cybersecurity company (an endpoint platform for 1M+ devices per customer); software architecture and the harnesses that make AI-assisted development reliable; security by design, as a Technologist in Cyber Defense; organizational intelligence and knowledge management, from building a data and performance function from zero; and strategy, as a former co-founder and COO and as a board member at a quantitative trading firm.{% endblocktrans %}</p>
+                    <p>{% blocktrans trimmed %}Today I advise technology companies as a consultant and fractional CTO, directly and through Forge Consulting, which I founded; I teach AI for strategic decisions in an MBA, and in 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.{% endblocktrans %}</p>
                     {% endif %}
                     <div class="info-list title-block">
                         <ul>
                             <li>{% blocktrans trimmed %}<strong>Experience:</strong> 16 years in technology, 9+ leading engineering teams{% endblocktrans %}</li>
                             <li><strong>{% trans "E-mail:" %}</strong> joaoariedi@gmail.com</li>
                             <li>{% blocktrans trimmed %}<strong>Location:</strong> Remote from Brazil · PT/EN{% endblocktrans %}</li>
+                            <li>{% blocktrans trimmed %}<strong>Availability:</strong> open to advisory and consulting engagements{% endblocktrans %}</li>
                         </ul>
                     </div>
                 </div>

@@ -12,18 +12,13 @@
                         <div class="resume-items">
 
                             <div class="resume-item content-box active">
-                                <div class="date">2021 - {% trans "Present" %}</div>
+                                <div class="date">2026 - {% trans "Present" %}</div>
                                 <div class="name">
-                                    Batuta<br>
-                                    <small>{% trans "San Francisco, cybersecurity (Remote)" %}</small>
+                                    Forge Consulting<br>
+                                    <small>{% trans "Founder" %}</small>
                                 </div>
-                                <div class="text">
-                                    <strong>{% trans "Software Engineering Manager" %}</strong> (2026 - {% trans "Present" %})<br>
-                                    {% blocktrans trimmed %}Leads the team behind Batuta's next-generation endpoint management platform, a distributed system that securely manages 1M+ devices per enterprise customer. Led the ground-up redesign of the endpoint agent platform, replacing a monolithic legacy system with an event-driven microservices architecture in Go on AWS; security-first design with certificate-based device authentication (mTLS), short-lived tokens and post-quantum readiness. Owns engineering operations end to end on an Extreme Programming, test-first discipline; 90%+ team retention by growing engineers into leaders.{% endblocktrans %}
-                                    <br><br>
-                                    <strong>{% trans "Principal Software Engineer" %}</strong> (2021 - 2025)<br>
-                                    {% blocktrans trimmed %}Technical architecture of the EDR solution (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS); high-throughput asynchronous backends; CI/CD with Terraform, GitHub Actions, Kubernetes, ArgoCD and Helm; diagnosis of critical production incidents; architecture standards; Vectra security appliances deployed across enterprise datacenters.{% endblocktrans %}
-                                </div>
+                                {% get_current_language as site_language %}
+                                <div class="text">{% if site_language == 'pt-br' %}{% blocktrans trimmed with url="https://forgeconsulting.tech/pt/" %}A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href="{{ url }}" target="_blank" rel="noopener">forgeconsulting.tech</a>{% endblocktrans %}{% else %}{% blocktrans trimmed with url="https://forgeconsulting.tech/" %}A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href="{{ url }}" target="_blank" rel="noopener">forgeconsulting.tech</a>{% endblocktrans %}{% endif %}</div>
                             </div>
 
                             <div class="resume-item content-box">
@@ -33,6 +28,21 @@
                                     <small>{% trans "Brazil" %}</small>
                                 </div>
                                 <div class="text">{% blocktrans trimmed %}Software Engineering Advisor at Lecom and Ikatec (since Feb 2026): engineering modernization, AI harnesses to refactor legacy codebases, an Agile adaptation to the AI moment, engineering productivity metrics, architectural validation and cloud cost efficiency. Fractional CTO at IEV (since Jun 2026): AI engineering harnesses, architecture governance, engineering org design and hiring. Consultant to AltynLabs, an AI-first lab; partner and advisor to Brazilian technology companies.{% endblocktrans %}</div>
+                            </div>
+
+                            <div class="resume-item content-box">
+                                <div class="date">2021 - 2026</div>
+                                <div class="name">
+                                    Batuta<br>
+                                    <small>{% trans "San Francisco, cybersecurity (Remote)" %}</small>
+                                </div>
+                                <div class="text">
+                                    <strong>{% trans "Software Engineering Manager" %}</strong> (2026)<br>
+                                    {% blocktrans trimmed %}Led the team behind Batuta's next-generation endpoint management platform, a distributed system that securely manages 1M+ devices per enterprise customer, and the ground-up redesign of the endpoint agent platform, replacing a monolithic legacy system with an event-driven microservices architecture in Go on AWS; security-first design with certificate-based device authentication (mTLS), short-lived tokens and post-quantum readiness. Owned engineering operations end to end on an Extreme Programming, test-first discipline; 90%+ team retention by growing engineers into leaders.{% endblocktrans %}
+                                    <br><br>
+                                    <strong>{% trans "Principal Software Engineer" %}</strong> (2021 - 2025)<br>
+                                    {% blocktrans trimmed %}Technical architecture of the EDR solution (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS); high-throughput asynchronous backends; CI/CD with Terraform, GitHub Actions, Kubernetes, ArgoCD and Helm; diagnosis of critical production incidents; architecture standards; Vectra security appliances deployed across enterprise datacenters.{% endblocktrans %}
+                                </div>
                             </div>
 
                             <div class="resume-item content-box">

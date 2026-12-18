@@ -1,5 +1,5 @@
 # robots.txt for ariedi.com
-# João Ariedi - engineering leader, AI agent harnesses, research
+# João Ariedi - technology and AI advisor: AI adoption, engineering, security, research
 
 User-agent: *
 Allow: /

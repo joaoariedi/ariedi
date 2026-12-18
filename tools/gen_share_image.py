@@ -79,7 +79,7 @@ h1 {{ position: absolute; left: 56px; top: 104px; width: 820px; margin: 0;
 
 def main():
     pt = catalogue()
-    practice = "Engineering advisory · Ventures"
+    practice = "Technology and AI advisory · Ventures"
     languages = {
         "en": {"headline": HEADLINE, "sub": f"{SUB_IN} · {SUB_OUT}", "practice": practice},
         "pt-br": {"headline": pt[HEADLINE], "sub": f"{pt[SUB_IN]} · {pt[SUB_OUT]}", "practice": pt[practice]},

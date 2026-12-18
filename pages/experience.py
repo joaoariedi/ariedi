@@ -29,10 +29,10 @@ def column(title, *entries):
 
 
 # ---- shared sentences ----
-LEADS_PLATFORM = _('Lead the engineering team behind the next-generation endpoint management platform, a distributed system designed to securely manage 1M+ devices per enterprise customer.')
+LEADS_PLATFORM = _('Led the engineering team behind the next-generation endpoint management platform, a distributed system designed to securely manage 1M+ devices per enterprise customer.')
 REDESIGN = _('Led the ground-up redesign of the endpoint agent platform, replacing a legacy monolith with event-driven microservices in Go on AWS.')
 SECURITY_FIRST = _('Designed a security-first architecture: certificate-based device authentication (mTLS), short-lived token issuance and post-quantum cryptography readiness.')
-OPERATIONS = _('Own engineering operations end to end: sprint planning, technical roadmaps, stakeholder alignment and incident response.')
+OPERATIONS = _('Owned engineering operations end to end: sprint planning, technical roadmaps, stakeholder alignment and incident response.')
 EDR = _('Led the technical architecture of the EDR solution: React, Python (FastAPI), Go, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS.')
 CICD = _('Built the end-to-end CI/CD pipeline with Terraform, GitHub Actions, Docker, Kubernetes, ArgoCD and Helm.')
 INCIDENTS = _('Diagnosed and resolved critical production incidents: Go async code analysis, networking bottlenecks, CPU and memory optimization, OS-level debugging.')
@@ -50,7 +50,7 @@ TEACHING = _('MBA professor (Data Analysis and AI for Strategic Decisions); desi
 
 # ---- shared entries ----
 BATUTA = ('Batuta', _('San Francisco, cybersecurity (Remote)'))
-MANAGER = {'title': _('Software Engineering Manager'), 'period': span('2026', PRESENT)}
+MANAGER = {'title': _('Software Engineering Manager'), 'period': '2026'}
 PRINCIPAL = {'title': _('Principal Software Engineer'), 'period': span('2021', '2025')}
 FLUGEL_ROLES = format_lazy('{} · {}', _('Principal Software Engineer'), _('Senior Software Engineer'))
 SCAFFOLD_ROLES = _('Intelligence Manager · Senior Market Intelligence Analyst · IT consultant')
@@ -64,11 +64,11 @@ ELETRIZE_SHORT = entry(span('2013', '2017'), 'Eletrize', _('Co-founder and COO')
 ENGINEERING = (
     column(
         _('Engineering leadership'),
-        entry(span('2021', PRESENT), *BATUTA,
+        entry(span('2021', '2026'), *BATUTA,
               role(LEADS_PLATFORM, REDESIGN, SECURITY_FIRST,
-                   _('Drive delivery with Extreme Programming and test-first discipline; every architectural decision is backed by documented tests.'),
+                   _('Drove delivery with Extreme Programming and test-first discipline; every architectural decision is backed by documented tests.'),
                    OPERATIONS,
-                   _('Recruit and mentor engineers who own features end to end, with 90%+ team retention.'),
+                   _('Recruited and mentored engineers who owned features end to end, with 90%+ team retention.'),
                    **MANAGER),
               role(EDR,
                    _('Architected high-throughput asynchronous Go and Python backends handling thousands of concurrent connections.'),
@@ -98,11 +98,11 @@ ENGINEERING = (
 SECURITY = (
     column(
         _('Security engineering'),
-        entry(span('2021', PRESENT), *BATUTA,
+        entry(span('2021', '2026'), *BATUTA,
               role(LEADS_PLATFORM, SECURITY_FIRST,
-                   _('Own engineering operations end to end, including incident response, compliance, and SOC automation and implementation.'),
+                   _('Owned engineering operations end to end, including incident response, compliance, and SOC automation and implementation.'),
                    REDESIGN,
-                   _('Maintain 90%+ team retention with a test-first culture where every architectural decision is backed by evidence.'),
+                   _('Maintained 90%+ team retention with a test-first culture where every architectural decision is backed by evidence.'),
                    **MANAGER),
               role(EDR, VECTRA, INCIDENTS, CICD, **PRINCIPAL)),
         entry(_('Security advisory'), 'Safesphere', 'safesphere.com.br',
@@ -125,6 +125,9 @@ SECURITY = (
 ADVISORY = (
     column(
         _('Advisory and board experience'),
+        entry(span('2026', PRESENT), 'Forge Consulting', _('Founder'),
+              role(_('A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them.'),
+                   _('Each engagement contracted in phases: mapping, assessment, design and budget, delivery with accredited partners, and measurement against the design.'))),
         entry(span('2026', PRESENT), 'Lecom', _('Software Engineering Advisor'),
               role(_('Lead engineering modernization: AI harnesses built to refactor legacy codebases and reduce technical debt.'),
                    _('Adapt legacy engineering workflows and Agile practice to AI-assisted delivery.'),
@@ -150,7 +153,7 @@ ADVISORY = (
     ),
     column(
         _('Executive and leadership experience'),
-        entry(span('2021', PRESENT), *BATUTA,
+        entry(span('2021', '2026'), *BATUTA,
               role(LEADS_PLATFORM, REDESIGN, OPERATIONS, RETENTION,
                    title=format_lazy('{} · {}', _('Software Engineering Manager'), _('Principal Software Engineer')))),
         entry(span('2021', '2024'), 'flugel.it', FLUGEL_ROLES, role(CLOUDWAYS)),
@@ -182,7 +185,7 @@ AI_AGENTS = (
               role(CLOUDWAYS,
                    _('Translated technical constraints into roadmap changes with product stakeholders.'),
                    CLOUDWAYS_BACKEND)),
-        entry(span('2021', PRESENT), _('Batuta enterprise accounts'), _('In customer environments'),
+        entry(span('2021', '2026'), _('Batuta enterprise accounts'), _('In customer environments'),
               role(VECTRA,
                    _('Diagnosed and resolved critical production incidents down to OS, network and runtime level.'))),
         entry(span('2023', PRESENT), 'xCube', BOARD,
@@ -191,7 +194,7 @@ AI_AGENTS = (
     ),
     column(
         _('Product engineering'),
-        entry(span('2021', PRESENT), *BATUTA,
+        entry(span('2021', '2026'), *BATUTA,
               role(LEADS_PLATFORM, REDESIGN,
                    _('Architected the EDR solution and built the CI/CD pipeline it ships through.'),
                    RETENTION,

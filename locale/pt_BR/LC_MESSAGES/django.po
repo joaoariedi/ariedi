@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ariedi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 15:36+0000\n"
+"POT-Creation-Date: 2026-12-18 12:31+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20-0300\n"
 "Last-Translator: João Ariedi <joaoariedi@gmail.com>\n"
 "Language-Team: pt_BR\n"
@@ -18,8 +18,8 @@ msgstr ""
 msgid "Present"
 msgstr "atual"
 
-msgid "Lead the engineering team behind the next-generation endpoint management platform, a distributed system designed to securely manage 1M+ devices per enterprise customer."
-msgstr "Lidero a equipe de engenharia por trás da plataforma de gestão de endpoints de nova geração, um sistema distribuído projetado para gerenciar com segurança 1M+ dispositivos por cliente corporativo."
+msgid "Led the engineering team behind the next-generation endpoint management platform, a distributed system designed to securely manage 1M+ devices per enterprise customer."
+msgstr "Liderei a equipe de engenharia por trás da plataforma de gestão de endpoints de nova geração, um sistema distribuído projetado para gerenciar com segurança 1M+ dispositivos por cliente corporativo."
 
 msgid "Led the ground-up redesign of the endpoint agent platform, replacing a legacy monolith with event-driven microservices in Go on AWS."
 msgstr "Liderei o redesenho completo da plataforma de agentes de endpoint, substituindo um monólito legado por microsserviços orientados a eventos em Go na AWS."
@@ -27,8 +27,8 @@ msgstr "Liderei o redesenho completo da plataforma de agentes de endpoint, subst
 msgid "Designed a security-first architecture: certificate-based device authentication (mTLS), short-lived token issuance and post-quantum cryptography readiness."
 msgstr "Desenhei uma arquitetura security-first: autenticação de dispositivos por certificado (mTLS), emissão de tokens de curta duração e prontidão para criptografia pós-quântica."
 
-msgid "Own engineering operations end to end: sprint planning, technical roadmaps, stakeholder alignment and incident response."
-msgstr "Respondo pelas operações de engenharia de ponta a ponta: planejamento de sprints, roadmaps técnicos, alinhamento com stakeholders e resposta a incidentes."
+msgid "Owned engineering operations end to end: sprint planning, technical roadmaps, stakeholder alignment and incident response."
+msgstr "Respondi pelas operações de engenharia de ponta a ponta: planejamento de sprints, roadmaps técnicos, alinhamento com stakeholders e resposta a incidentes."
 
 msgid "Led the technical architecture of the EDR solution: React, Python (FastAPI), Go, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS."
 msgstr "Liderei a arquitetura técnica da solução de EDR: React, Python (FastAPI), Go, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes na AWS."
@@ -105,11 +105,11 @@ msgstr "Cofundador e COO"
 msgid "Engineering leadership"
 msgstr "Liderança de engenharia"
 
-msgid "Drive delivery with Extreme Programming and test-first discipline; every architectural decision is backed by documented tests."
-msgstr "Conduzo a entrega com Extreme Programming e disciplina test-first; toda decisão de arquitetura é sustentada por testes documentados."
+msgid "Drove delivery with Extreme Programming and test-first discipline; every architectural decision is backed by documented tests."
+msgstr "Conduzi a entrega com Extreme Programming e disciplina test-first; toda decisão de arquitetura é sustentada por testes documentados."
 
-msgid "Recruit and mentor engineers who own features end to end, with 90%+ team retention."
-msgstr "Recruto e oriento engenheiros que assumem funcionalidades de ponta a ponta, com retenção da equipe acima de 90%."
+msgid "Recruited and mentored engineers who owned features end to end, with 90%+ team retention."
+msgstr "Recrutei e orientei engenheiros que assumiram funcionalidades de ponta a ponta, com retenção da equipe acima de 90%."
 
 msgid "Architected high-throughput asynchronous Go and Python backends handling thousands of concurrent connections."
 msgstr "Arquitetei backends assíncronos de alto throughput em Go e Python, que atendem milhares de conexões simultâneas."
@@ -150,11 +150,11 @@ msgstr "Treinei a equipe em mineração de dados, regressão e NLP; orientei o d
 msgid "Security engineering"
 msgstr "Engenharia de segurança"
 
-msgid "Own engineering operations end to end, including incident response, compliance, and SOC automation and implementation."
-msgstr "Respondo pelas operações de engenharia de ponta a ponta, incluindo resposta a incidentes, compliance e automação e implantação de SOC."
+msgid "Owned engineering operations end to end, including incident response, compliance, and SOC automation and implementation."
+msgstr "Respondi pelas operações de engenharia de ponta a ponta, incluindo resposta a incidentes, compliance e automação e implantação de SOC."
 
-msgid "Maintain 90%+ team retention with a test-first culture where every architectural decision is backed by evidence."
-msgstr "Mantenho a retenção da equipe acima de 90%, com uma cultura test-first em que toda decisão de arquitetura é sustentada por evidências."
+msgid "Maintained 90%+ team retention with a test-first culture where every architectural decision is backed by evidence."
+msgstr "Mantive a retenção da equipe acima de 90%, com uma cultura test-first em que toda decisão de arquitetura é sustentada por evidências."
 
 msgid "Security advisory"
 msgstr "Consultoria de segurança"
@@ -176,6 +176,15 @@ msgstr "Construí pipelines de monitoramento de dados e indicadores de risco (KR
 
 msgid "Advisory and board experience"
 msgstr "Experiência em assessoria e conselho"
+
+msgid "Founder"
+msgstr "Fundador"
+
+msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them."
+msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases."
+
+msgid "Each engagement contracted in phases: mapping, assessment, design and budget, delivery with accredited partners, and measurement against the design."
+msgstr "Cada projeto é contratado em fases: mapeamento, diagnóstico, desenho e orçamento, entrega com parceiros credenciados e medição em relação ao que foi desenhado."
 
 msgid "Software Engineering Advisor"
 msgstr "Consultor de Engenharia de Software"
@@ -453,11 +462,20 @@ msgstr "Domínios em que transito"
 msgid "Cybersecurity · Quantitative finance · Education · Enterprise software"
 msgstr "Cibersegurança · Finanças quantitativas · Educação · Software corporativo"
 
+msgid "Advise my company"
+msgstr "Assessorar minha empresa"
+
+msgid "Advisor to boards and executive teams on AI adoption: I find where AI pays off, close the gaps that block it (knowledge, measures, information flow, ownership, people) and put agents to work on a base that holds. 16 years in technology, 9+ leading engineering teams."
+msgstr "Advisor de conselhos e diretorias na adoção de IA: encontro onde a IA dá retorno, fecho as lacunas que a travam (conhecimento, indicadores, fluxo de informação, responsabilidade, pessoas) e aplico agentes sobre uma base que se sustenta. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
+
+msgid "Today I advise Brazilian technology companies as a consultant and fractional CTO, directly and through Forge Consulting, which I founded; I sit on the board of a quantitative trading firm and teach AI for strategic decisions in an MBA. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje assessoro empresas brasileiras de tecnologia como consultor e CTO fracionado, diretamente e pela Forge Consulting, que fundei; integro o conselho de uma firma de trading quantitativo e ensino IA para decisões estratégicas em um MBA. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+
 msgid "Scale an engineering team"
 msgstr "Escalar uma equipe de engenharia"
 
-msgid "Engineering leader with 16 years in technology and 9+ leading teams. I lead engineering for a US cybersecurity company, where my team builds an endpoint management platform designed for 1M+ devices per enterprise customer."
-msgstr "Líder de engenharia com 16 anos em tecnologia e mais de 9 liderando equipes. Lidero a engenharia de uma empresa norte-americana de cibersegurança, onde minha equipe constrói uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
+msgid "Engineering leader with 16 years in technology and 9+ leading teams. Until 2026 I led engineering at a US cybersecurity company, where my team built an endpoint management platform designed for 1M+ devices per enterprise customer."
+msgstr "Líder de engenharia com 16 anos em tecnologia e mais de 9 liderando equipes. Até 2026 liderei a engenharia de uma empresa norte-americana de cibersegurança, onde minha equipe construiu uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
 
 msgid "I led its redesign from a monolith to event-driven microservices in Go on AWS, architected the EDR backend, and earlier led the zero-downtime rebuild of Cloudways (2M+ WordPress installations). I run test-first teams with 90%+ retention and build the harnesses that make AI-assisted development reliable."
 msgstr "Liderei o redesenho da plataforma, de um monólito para microsserviços orientados a eventos em Go na AWS, arquitetei o backend de EDR e, antes, liderei a reconstrução da Cloudways sem indisponibilidade (2M+ instalações de WordPress). Conduzo equipes test-first com retenção acima de 90% e construo os harnesses que tornam confiável o desenvolvimento assistido por IA."
@@ -465,20 +483,11 @@ msgstr "Liderei o redesenho da plataforma, de um monólito para microsserviços 
 msgid "Secure a product"
 msgstr "Proteger um produto"
 
-msgid "Security engineering on the defensive side: compliance, incident response, blue team engineering operations, and SOC automation and implementation. At a US cybersecurity company I led the architecture of its EDR solution and now lead the team behind an endpoint management platform designed for 1M+ devices per enterprise customer."
-msgstr "Engenharia de segurança do lado defensivo: compliance, resposta a incidentes, operações de engenharia de blue team e automação e implantação de SOC. Em uma empresa norte-americana de cibersegurança, liderei a arquitetura da solução de EDR e hoje lidero a equipe por trás de uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
+msgid "Security engineering on the defensive side: compliance, incident response, blue team engineering operations, and SOC automation and implementation. At a US cybersecurity company I led the architecture of its EDR solution and then the team behind an endpoint management platform designed for 1M+ devices per enterprise customer."
+msgstr "Engenharia de segurança do lado defensivo: compliance, resposta a incidentes, operações de engenharia de blue team e automação e implantação de SOC. Em uma empresa norte-americana de cibersegurança, liderei a arquitetura da solução de EDR e depois a equipe por trás de uma plataforma de gestão de endpoints projetada para 1M+ dispositivos por cliente corporativo."
 
 msgid "16 years in technology, 9+ leading engineering teams, with a degree in Cyber Defense. I bring an engineer's toolset to security operations: automation, tested pipelines and security designed into the architecture."
 msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, com graduação em Defesa Cibernética. Levo o ferramental de engenheiro para as operações de segurança: automação, pipelines testados e segurança incorporada à arquitetura desde o projeto."
-
-msgid "Advise my company"
-msgstr "Assessorar minha empresa"
-
-msgid "I lead engineering where scale, security and AI meet, turning business intent into systems that hold under load and building the teams behind them. 16 years in technology, 9+ leading engineering teams."
-msgstr "Lidero engenharia onde escala, segurança e IA se encontram, transformando intenção de negócio em sistemas que aguentam carga e construindo as equipes por trás deles. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
-
-msgid "Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
-msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas brasileiras de tecnologia como sócio e CTO fracionado, integro o conselho de uma empresa de trading quantitativo e leciono em programas de MBA. A IA desloca o gargalo da execução para o julgamento: construo o harness e a organização que mantêm esse julgamento no lugar certo. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "Put AI agents into production"
 msgstr "Colocar agentes de IA em produção"
@@ -486,8 +495,11 @@ msgstr "Colocar agentes de IA em produção"
 msgid "I embed with a team, find the real problem and ship the production system that solves it. 16 years across software engineering, security, data, business intelligence and management let me talk to the CFO, the security lead and the engineers in their own terms."
 msgstr "Entro na equipe, encontro o problema real e entrego o sistema em produção que o resolve. 16 anos entre engenharia de software, segurança, dados, business intelligence e gestão me permitem conversar com o CFO, com o líder de segurança e com os engenheiros nos termos de cada um."
 
-msgid "Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
-msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança e trabalho dentro de empresas brasileiras na adoção de IA, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de IA que programam. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+msgid "Today I work inside Brazilian companies on AI adoption, directly and through Forge Consulting, which I founded, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje trabalho dentro de empresas brasileiras na adoção de IA, diretamente e pela Forge Consulting, que fundei, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de IA que programam. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+
+msgid "How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension."
+msgstr "Como vejo a mudança: a IA desloca o gargalo da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói: o harness e a orquestração que desenvolvem, melhoram e mantêm o produto 24/7. Como na morfogênese de Turing, a IA é o ativador e o engenheiro, o inibidor; o valor está na tensão."
 
 msgid "Presentation controls"
 msgstr "Controles da apresentação"
@@ -587,17 +599,21 @@ msgid "Leadership, advisory and teaching"
 msgstr "Liderança, assessoria e ensino"
 
 #, python-format
-msgid "Leads the team behind Batuta's next-generation endpoint management platform, a distributed system that securely manages 1M+ devices per enterprise customer. Led the ground-up redesign of the endpoint agent platform, replacing a monolithic legacy system with an event-driven microservices architecture in Go on AWS; security-first design with certificate-based device authentication (mTLS), short-lived tokens and post-quantum readiness. Owns engineering operations end to end on an Extreme Programming, test-first discipline; 90%%+ team retention by growing engineers into leaders."
-msgstr "Lidera a equipe por trás da plataforma de gestão de endpoints de nova geração da Batuta, um sistema distribuído que gerencia com segurança 1M+ dispositivos por cliente corporativo. Liderou o redesenho completo da plataforma de agentes de endpoint, substituindo um sistema legado monolítico por uma arquitetura de microsserviços orientada a eventos em Go na AWS; desenho security-first com autenticação de dispositivos por certificado (mTLS), tokens de curta duração e prontidão pós-quântica. Responsável pelas operações de engenharia de ponta a ponta, com disciplina de Extreme Programming e test-first; retenção da equipe acima de 90%%, transformando engenheiros em líderes."
-
-msgid "Technical architecture of the EDR solution (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS); high-throughput asynchronous backends; CI/CD with Terraform, GitHub Actions, Kubernetes, ArgoCD and Helm; diagnosis of critical production incidents; architecture standards; Vectra security appliances deployed across enterprise datacenters."
-msgstr "Arquitetura técnica da solução de EDR (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes na AWS); backends assíncronos de alto throughput; CI/CD com Terraform, GitHub Actions, Kubernetes, ArgoCD e Helm; diagnóstico de incidentes críticos em produção; padrões de arquitetura; appliances de segurança Vectra implantados em datacenters corporativos."
+msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
+msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
 
 msgid "Brazil"
 msgstr "Brasil"
 
 msgid "Software Engineering Advisor at Lecom and Ikatec (since Feb 2026): engineering modernization, AI harnesses to refactor legacy codebases, an Agile adaptation to the AI moment, engineering productivity metrics, architectural validation and cloud cost efficiency. Fractional CTO at IEV (since Jun 2026): AI engineering harnesses, architecture governance, engineering org design and hiring. Consultant to AltynLabs, an AI-first lab; partner and advisor to Brazilian technology companies."
 msgstr "Consultor de Engenharia de Software na Lecom e na Ikatec (desde fev. 2026): modernização de engenharia, harnesses de IA para refatorar bases de código legadas, uma adaptação do Agile ao momento da IA, métricas de produtividade de engenharia, validação arquitetural e eficiência de custos de nuvem. CTO fracionado na IEV (desde jun. 2026): harnesses de engenharia com IA, governança de arquitetura, desenho da organização de engenharia e contratação. Consultor da AltynLabs, um laboratório AI first; sócio e conselheiro de empresas brasileiras de tecnologia."
+
+#, python-format
+msgid "Led the team behind Batuta's next-generation endpoint management platform, a distributed system that securely manages 1M+ devices per enterprise customer, and the ground-up redesign of the endpoint agent platform, replacing a monolithic legacy system with an event-driven microservices architecture in Go on AWS; security-first design with certificate-based device authentication (mTLS), short-lived tokens and post-quantum readiness. Owned engineering operations end to end on an Extreme Programming, test-first discipline; 90%%+ team retention by growing engineers into leaders."
+msgstr "Liderou a equipe por trás da plataforma de gestão de endpoints de nova geração da Batuta, um sistema distribuído que gerencia com segurança 1M+ dispositivos por cliente corporativo, e o redesenho completo da plataforma de agentes de endpoint, substituindo um sistema legado monolítico por uma arquitetura de microsserviços orientada a eventos em Go na AWS; desenho security-first com autenticação de dispositivos por certificado (mTLS), tokens de curta duração e prontidão pós-quântica. Respondeu pelas operações de engenharia de ponta a ponta, com disciplina de Extreme Programming e test-first; retenção da equipe acima de 90%%, transformando engenheiros em líderes."
+
+msgid "Technical architecture of the EDR solution (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS); high-throughput asynchronous backends; CI/CD with Terraform, GitHub Actions, Kubernetes, ArgoCD and Helm; diagnosis of critical production incidents; architecture standards; Vectra security appliances deployed across enterprise datacenters."
+msgstr "Arquitetura técnica da solução de EDR (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes na AWS); backends assíncronos de alto throughput; CI/CD com Terraform, GitHub Actions, Kubernetes, ArgoCD e Helm; diagnóstico de incidentes críticos em produção; padrões de arquitetura; appliances de segurança Vectra implantados em datacenters corporativos."
 
 msgid "xCube is a proprietary quantitative research and execution firm that selects algorithmic trading strategies by real broker execution rather than backtests. On the board since May 2023: the technology roadmap from a proprietary desk to a go-to-market company, the capabilities that build investor trust (reproducible and auditable scoring, data protection, observability, access controls), architecture and stack review, and the first engineering hires."
 msgstr "A xCube é uma empresa de pesquisa e execução quantitativa que opera com capital próprio e seleciona estratégias algorítmicas de trading pela execução real na corretora, e não por backtests. No conselho desde maio de 2023: o roadmap de tecnologia para a passagem de mesa proprietária a empresa go-to-market, as capacidades que constroem a confiança do investidor (scoring reprodutível e auditável, proteção de dados, observabilidade, controles de acesso), revisão de arquitetura e stack e as primeiras contratações de engenharia."
@@ -627,20 +643,20 @@ msgstr "Cofundou uma edtech que atendeu mais de 5.000 alunos: uma plataforma de 
 msgid "About"
 msgstr "Sobre"
 
-msgid "João Ariedi - Engineering leader, builder of AI agent harnesses, researcher"
-msgstr "João Ariedi - Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador"
+msgid "João Ariedi - Technology and AI advisor"
+msgstr "João Ariedi - Advisor de tecnologia e IA"
 
-msgid "I lead engineering where scale, security and AI meet: turning business intent into systems that hold under load, and building the teams behind them."
-msgstr "Lidero engenharia onde escala, segurança e IA se encontram: transformo a intenção do negócio em sistemas que aguentam carga e construo as equipes por trás deles."
+msgid "I help boards and executive teams turn AI adoption into measurable performance: the strategy, the engineering and the organization that let agents do real work safely."
+msgstr "Ajudo conselhos e diretorias a transformar a adoção de IA em desempenho mensurável: a estratégia, a engenharia e a organização que permitem aos agentes fazer trabalho real com segurança."
 
-msgid "16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense. Today I lead engineering for a US cybersecurity company, advise technology companies as a partner and fractional CTO, and teach in MBA programs. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
-msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética. Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas de tecnologia como sócio e CTO fracionado e dou aulas em programas de MBA. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+msgid "AI moves the bottleneck from execution to judgment, and most companies are not ready for it: knowledge lives in people's heads, measures don't drive decisions, information waits at every handoff, ownership is diffuse, and teams were trained for the old way of working. I close those gaps first, then put agents and automation to work on top of them."
+msgstr "A IA desloca o gargalo da execução para o julgamento, e a maioria das empresas ainda não está pronta: o conhecimento vive na cabeça das pessoas, os indicadores não orientam decisões, a informação trava em cada repasse, a responsabilidade é difusa e as equipes foram formadas para o jeito antigo de trabalhar. Fecho essas lacunas primeiro e depois aplico agentes e automação sobre essa base."
 
-msgid "How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension."
-msgstr "Como vejo a mudança: a IA desloca o gargalo da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói: o harness e a orquestração que desenvolvem, melhoram e mantêm o produto 24/7. Como na morfogênese de Turing, a IA é o ativador e o engenheiro, o inibidor; o valor está na tensão."
+msgid "What I bring to that transition: 16 years in technology and 9+ leading engineering teams, most recently at a US cybersecurity company (an endpoint platform for 1M+ devices per customer); software architecture and the harnesses that make AI-assisted development reliable; security by design, as a Technologist in Cyber Defense; organizational intelligence and knowledge management, from building a data and performance function from zero; and strategy, as a former co-founder and COO and as a board member at a quantitative trading firm."
+msgstr "O que trago para essa transição: 16 anos em tecnologia e mais de 9 liderando equipes de engenharia, a mais recente em uma empresa norte-americana de cibersegurança (uma plataforma de endpoints para mais de 1 milhão de dispositivos por cliente); arquitetura de software e os harnesses que tornam confiável o desenvolvimento assistido por IA; segurança desde o projeto, como Tecnólogo em Defesa Cibernética; inteligência organizacional e gestão do conhecimento, a partir de uma área de dados e desempenho montada do zero; e estratégia, como cofundador e ex-COO e como conselheiro de uma firma de trading quantitativo."
 
-msgid "Technologist in Cyber Defense (FIAP) with five professional qualifications. Security by design: mTLS, certificate-based device authentication, post-quantum readiness."
-msgstr "Tecnólogo em Defesa Cibernética (FIAP) com cinco qualificações profissionais. Segurança por design: mTLS, autenticação de dispositivos por certificado, prontidão pós-quântica."
+msgid "Today I advise technology companies as a consultant and fractional CTO, directly and through Forge Consulting, which I founded; I teach AI for strategic decisions in an MBA, and in 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje assessoro empresas de tecnologia como consultor e CTO fracionado, diretamente e pela Forge Consulting, que fundei; ensino IA para decisões estratégicas em um MBA e, em 2027, começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "<strong>Experience:</strong> 16 years in technology, 9+ leading engineering teams"
 msgstr "<strong>Experiência:</strong> 16 anos em tecnologia, mais de 9 liderando equipes de engenharia"
@@ -650,6 +666,9 @@ msgstr "E-mail:"
 
 msgid "<strong>Location:</strong> Remote from Brazil · PT/EN"
 msgstr "<strong>Localização:</strong> Remoto, a partir do Brasil · PT/EN"
+
+msgid "<strong>Availability:</strong> open to advisory and consulting engagements"
+msgstr "<strong>Disponibilidade:</strong> aberto a projetos de assessoria e consultoria"
 
 msgid "Interests"
 msgstr "Interesses"
@@ -756,27 +775,42 @@ msgstr "Uma interface agêntica baseada em LLM para a cortadora a laser de um Fa
 msgid "Services"
 msgstr "Serviços"
 
+msgid "AI adoption advisory"
+msgstr "Assessoria em adoção de IA"
+
+msgid "For boards and executive teams: where AI pays off, which gaps to close first and how to measure the result. Diagnosis, roadmap, governance."
+msgstr "Para conselhos e diretorias: onde a IA dá retorno, quais lacunas fechar primeiro e como medir o resultado. Diagnóstico, roadmap, governança."
+
+msgid "Fractional CTO"
+msgstr "CTO fracionado"
+
+msgid "Architecture governance, engineering org design, AI harnesses for legacy modernization, productivity metrics, infrastructure cost."
+msgstr "Governança de arquitetura, desenho da organização de engenharia, harnesses de IA para modernizar sistemas legados, métricas de produtividade, custo de infraestrutura."
+
+msgid "Knowledge and decisions"
+msgstr "Conhecimento e decisões"
+
+msgid "Measures tied to decisions, an owner for each, and company knowledge written where people and agents can use it: BI, OKRs, KPIs, data pipelines."
+msgstr "Indicadores ligados a decisões, um dono para cada um e o conhecimento da empresa registrado onde pessoas e agentes podem usá-lo: BI, OKRs, KPIs, pipelines de dados."
+
+msgid "Security for AI"
+msgstr "Segurança para IA"
+
+msgid "Agents with least privilege, audit trails and human sign-off; data protection, incident readiness and due diligence."
+msgstr "Agentes com privilégio mínimo, trilhas de auditoria e aprovação humana; proteção de dados, prontidão para incidentes e due diligence."
+
+msgid "Leadership and teams"
+msgstr "Liderança e equipes"
+
 #, python-format
-msgid "Teams at scale, 90%%+ retention, engineers grown into leaders on a test-first culture. Security by design in every architectural decision."
-msgstr "Equipes em escala, retenção acima de 90%%, engenheiros que se tornaram líderes numa cultura test-first. Segurança por design em cada decisão de arquitetura."
-
-msgid "Advisory and board work"
-msgstr "Conselho e assessoria"
-
-msgid "Partner and advisor to Brazilian technology companies on strategy, architecture governance and AI adoption. Co-founder and former COO of an edtech."
-msgstr "Sócio e conselheiro de empresas brasileiras de tecnologia em estratégia, governança de arquitetura e adoção de IA. Cofundador e ex-COO de uma edtech."
-
-msgid "Consulting and fractional CTO"
-msgstr "Consultoria e CTO fracionado"
-
-msgid "Architecture governance, engineering org design, AI harnesses for legacy modernization, productivity metrics, infrastructure cost efficiency."
-msgstr "Governança de arquitetura, desenho de organizações de engenharia, harnesses de IA para modernização de legados, métricas de produtividade, eficiência de custos de infraestrutura."
+msgid "Org design, hiring sequence, leadership assessment and people trained for AI-assisted work; 90%%+ retention in my own teams."
+msgstr "Desenho organizacional, sequência de contratações, avaliação de lideranças e pessoas formadas para o trabalho assistido por IA; retenção acima de 90%% nas minhas próprias equipes."
 
 msgid "Teaching and research"
 msgstr "Ensino e pesquisa"
 
-msgid "MBA guest professor. Research on AI agents and engineering competence; paper accepted at MEISTUDIES 2026."
-msgstr "Professor convidado em MBA. Pesquisa sobre agentes de IA e competência em engenharia; artigo aceito no MEISTUDIES 2026."
+msgid "MBA professor in data analysis and AI for strategic decisions; research on AI agents and competence; master's at UNESP from 2027."
+msgstr "Professor de MBA em análise de dados e IA para decisões estratégicas; pesquisa sobre agentes de IA e competência; mestrado na UNESP a partir de 2027."
 
 msgid "Skills"
 msgstr "Competências"
@@ -1055,8 +1089,8 @@ msgstr "Um estudo de caso único, aplicado e qualitativo, de um laboratório cor
 msgid "<strong>Where it sits in this research line.</strong> The organizational side of the same question the MEISTUDIES article asks on the engineering side."
 msgstr "<strong>Onde se encaixa nesta linha de pesquisa.</strong> O lado organizacional da mesma pergunta que o artigo do MEISTUDIES faz do lado da engenharia."
 
-msgid "Engineering advisory · Ventures"
-msgstr "Assessoria de engenharia · Empreendimentos"
+msgid "Technology and AI advisory · Ventures"
+msgstr "Assessoria em tecnologia e IA · Empreendimentos"
 
 msgid "Vision in · Revenue out"
 msgstr "Visão entra · receita sai"
@@ -1076,35 +1110,32 @@ msgstr "Na rede"
 msgid "Back to top"
 msgstr "Voltar ao topo"
 
-msgid "João Ariedi - Engineering Leader | AI Agent Harnesses | Research on AI and Competence"
-msgstr "João Ariedi - Líder de Engenharia | Harnesses para Agentes de IA | Pesquisa sobre IA e Competência"
+msgid "João Ariedi - Technology and AI Advisor | AI adoption, engineering, security"
+msgstr "João Ariedi - Advisor de Tecnologia e IA | adoção de IA, engenharia, segurança"
 
-msgid "João Ariedi - Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams. Leads engineering for a US cybersecurity company; author of Hefesto, an open-source development harness for Claude Code."
-msgstr "João Ariedi - Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia. Lidera a engenharia de uma empresa norte-americana de cibersegurança; autor do Hefesto, um harness de desenvolvimento open source para o Claude Code."
+msgid "João Ariedi - Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams. Founder of Forge Consulting; author of Hefesto, an open-source harness for Claude Code."
+msgstr "João Ariedi - Advisor de tecnologia e IA. Ajudo conselhos e diretorias a transformar a adoção de IA em desempenho mensurável, com engenharia de software, IA, cibersegurança, gestão do conhecimento, estratégia e liderança de equipes. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia. Fundador da Forge Consulting; autor do Hefesto, um harness open source para o Claude Code."
 
-msgid "engineering leader, software engineering manager, AI agent harness, Claude Code, spec-driven development, fractional CTO, board advisory, cyber defense, EDR, Go, Python, Kubernetes, AWS, research, digital fabrication, Fab Lab, remote, Brazil"
-msgstr "líder de engenharia, gerente de engenharia de software, harness para agentes de IA, Claude Code, desenvolvimento orientado a especificação, CTO fracionado, conselho consultivo, defesa cibernética, EDR, Go, Python, Kubernetes, AWS, pesquisa, fabricação digital, Fab Lab, remoto, Brasil"
+msgid "technology advisor, AI advisor, AI adoption, AI strategy, knowledge management, organizational intelligence, engineering leader, AI agent harness, Claude Code, spec-driven development, fractional CTO, board advisory, cyber defense, EDR, Go, Python, Kubernetes, AWS, research, digital fabrication, Fab Lab, remote, Brazil"
+msgstr "advisor de tecnologia, advisor de IA, adoção de IA, estratégia de IA, gestão do conhecimento, inteligência organizacional, líder de engenharia, harness para agentes de IA, Claude Code, desenvolvimento orientado a especificação, CTO fracionado, conselho consultivo, defesa cibernética, EDR, Go, Python, Kubernetes, AWS, pesquisa, fabricação digital, Fab Lab, remoto, Brasil"
 
-msgid "João Ariedi - Engineering Leader | AI Agent Harnesses | Research"
-msgstr "João Ariedi - Líder de Engenharia | Harnesses para Agentes de IA | Pesquisa"
-
-msgid "Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams."
-msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
+msgid "Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams."
+msgstr "Advisor de tecnologia e IA. Ajudo conselhos e diretorias a transformar a adoção de IA em desempenho mensurável, com engenharia de software, IA, cibersegurança, gestão do conhecimento, estratégia e liderança de equipes. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
 
 msgid "João Ariedi: I build the machine that turns vision into revenue"
 msgstr "João Ariedi: construo a máquina que transforma visão em receita"
 
-msgid "Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense."
-msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética."
+msgid "Technology and AI Advisor"
+msgstr "Advisor de Tecnologia e IA"
 
 msgid "Production Engineering and Physics teaching degree, coursework; PPGMIT master, admitted"
 msgstr "Engenharia de Produção e Licenciatura em Física, disciplinas cursadas; mestrado no PPGMIT, aprovado no processo seletivo"
 
-msgid "João Ariedi - Engineering Leader"
-msgstr "João Ariedi - Líder de Engenharia"
+msgid "João Ariedi - Technology and AI Advisor"
+msgstr "João Ariedi - Advisor de Tecnologia e IA"
 
-msgid "Personal website and portfolio of João Ariedi: engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work"
-msgstr "Site pessoal e portfólio de João Ariedi: líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico"
+msgid "Personal website and portfolio of João Ariedi: technology and AI advisor helping companies turn AI adoption into measurable performance"
+msgstr "Site pessoal e portfólio de João Ariedi: advisor de tecnologia e IA que ajuda empresas a transformar a adoção de IA em desempenho mensurável"
 
 msgid "Known rules to the machine · unknown rules to the engineer"
 msgstr "Regras conhecidas para a máquina · regras desconhecidas para o engenheiro"
@@ -1129,3 +1160,49 @@ msgstr "Produtos e serviços"
 
 msgid "Contact"
 msgstr "Contato"
+
+#~ msgid "I lead engineering where scale, security and AI meet, turning business intent into systems that hold under load and building the teams behind them. 16 years in technology, 9+ leading engineering teams."
+#~ msgstr "Lidero engenharia onde escala, segurança e IA se encontram, transformando intenção de negócio em sistemas que aguentam carga e construindo as equipes por trás deles. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
+
+#~ msgid "Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+#~ msgstr "Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas brasileiras de tecnologia como sócio e CTO fracionado, integro o conselho de uma empresa de trading quantitativo e leciono em programas de MBA. A IA desloca o gargalo da execução para o julgamento: construo o harness e a organização que mantêm esse julgamento no lugar certo. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+
+#~ msgid "João Ariedi - Engineering leader, builder of AI agent harnesses, researcher"
+#~ msgstr "João Ariedi - Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador"
+
+#~ msgid "I lead engineering where scale, security and AI meet: turning business intent into systems that hold under load, and building the teams behind them."
+#~ msgstr "Lidero engenharia onde escala, segurança e IA se encontram: transformo a intenção do negócio em sistemas que aguentam carga e construo as equipes por trás deles."
+
+#~ msgid "16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense. Today I lead engineering for a US cybersecurity company, advise technology companies as a partner and fractional CTO, and teach in MBA programs. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+#~ msgstr "16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética. Hoje lidero a engenharia de uma empresa norte-americana de cibersegurança, assessoro empresas de tecnologia como sócio e CTO fracionado e dou aulas em programas de MBA. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+
+#~ msgid "Technologist in Cyber Defense (FIAP) with five professional qualifications. Security by design: mTLS, certificate-based device authentication, post-quantum readiness."
+#~ msgstr "Tecnólogo em Defesa Cibernética (FIAP) com cinco qualificações profissionais. Segurança por design: mTLS, autenticação de dispositivos por certificado, prontidão pós-quântica."
+
+#, python-format
+#~ msgid "Teams at scale, 90%%+ retention, engineers grown into leaders on a test-first culture. Security by design in every architectural decision."
+#~ msgstr "Equipes em escala, retenção acima de 90%%, engenheiros que se tornaram líderes numa cultura test-first. Segurança por design em cada decisão de arquitetura."
+
+#~ msgid "Advisory and board work"
+#~ msgstr "Conselho e assessoria"
+
+#~ msgid "Partner and advisor to Brazilian technology companies on strategy, architecture governance and AI adoption. Co-founder and former COO of an edtech."
+#~ msgstr "Sócio e conselheiro de empresas brasileiras de tecnologia em estratégia, governança de arquitetura e adoção de IA. Cofundador e ex-COO de uma edtech."
+
+#~ msgid "MBA guest professor. Research on AI agents and engineering competence; paper accepted at MEISTUDIES 2026."
+#~ msgstr "Professor convidado em MBA. Pesquisa sobre agentes de IA e competência em engenharia; artigo aceito no MEISTUDIES 2026."
+
+#~ msgid "João Ariedi - Engineering Leader | AI Agent Harnesses | Research on AI and Competence"
+#~ msgstr "João Ariedi - Líder de Engenharia | Harnesses para Agentes de IA | Pesquisa sobre IA e Competência"
+
+#~ msgid "João Ariedi - Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams. Leads engineering for a US cybersecurity company; author of Hefesto, an open-source development harness for Claude Code."
+#~ msgstr "João Ariedi - Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia. Lidera a engenharia de uma empresa norte-americana de cibersegurança; autor do Hefesto, um harness de desenvolvimento open source para o Claude Code."
+
+#~ msgid "João Ariedi - Engineering Leader | AI Agent Harnesses | Research"
+#~ msgstr "João Ariedi - Líder de Engenharia | Harnesses para Agentes de IA | Pesquisa"
+
+#~ msgid "Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams."
+#~ msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
+
+#~ msgid "Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense."
+#~ msgstr "Líder de engenharia, construtor de harnesses para agentes de IA, pesquisador sobre IA e as competências do trabalho técnico. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia, a última década entre inteligência organizacional e defesa cibernética."

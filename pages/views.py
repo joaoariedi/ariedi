@@ -50,7 +50,7 @@ class Home(TemplateView):
         context['categories'] = Category.objects.all()
         context['profiles'] = PROFILES.values()
         context['profile'] = profile
-        context['featured'] = profile['featured'] if profile else 'hefesto'
+        context['featured'] = profile['featured'] if profile else 'forge'
         context['section_templates'] = section_templates(VERSION_ORDER) if profile else section_templates()
         return context
 

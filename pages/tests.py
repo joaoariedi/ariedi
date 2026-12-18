@@ -63,9 +63,9 @@ class PublicPagesSmokeTest(TestCase):
     def test_forge_card_links_to_the_project_in_the_site_language(self):
         english = self.client.get("/").content.decode()
         portuguese = self.client.get("/pt-br/").content.decode()
-        self.assertIn('href="https://joaoariedi.github.io/forge-website/" target="_blank"', english)
+        self.assertIn('href="https://forgeconsulting.tech/" target="_blank"', english)
         self.assertIn("AI-native organizational intelligence. A senior group", english)
-        self.assertIn('href="https://joaoariedi.github.io/forge-website/pt/" target="_blank"', portuguese)
+        self.assertIn('href="https://forgeconsulting.tech/pt/" target="_blank"', portuguese)
         self.assertIn("Inteligência organizacional nativa em IA. Um grupo sênior", portuguese)
 
     def test_presentations_page_renders(self):
@@ -358,7 +358,8 @@ class PublicPagesSmokeTest(TestCase):
         featured = r'content-box featured">\s*<div class="name">([^<]+)<'
         self.assertEqual(re.search(featured, self.client.get("/security").content.decode()).group(1), "Safesphere")
         self.assertEqual(re.search(featured, self.client.get("/advisory").content.decode()).group(1), "WhyProof")
-        self.assertIn("Hefesto", re.search(featured, self.client.get("/").content.decode()).group(1))
+        self.assertEqual(re.search(featured, self.client.get("/").content.decode()).group(1), "Forge Consulting")
+        self.assertIn("Hefesto", re.search(featured, self.client.get("/ai-agents").content.decode()).group(1))
         for path in ("/", "/security", "/presentations", "/pt-br/"):
             self.assertNotRegex(self.client.get(path).content.decode(), r"FIG\. \d", path)
 

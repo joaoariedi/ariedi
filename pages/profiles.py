@@ -28,10 +28,18 @@ def section_templates(order=SECTIONS):
 
 
 PROFILES = {
+    'advisory': {
+        'need': _('Advise my company'),
+        'about': (
+            _('Advisor to boards and executive teams on AI adoption: I find where AI pays off, close the gaps that block it (knowledge, measures, information flow, ownership, people) and put agents to work on a base that holds. 16 years in technology, 9+ leading engineering teams.'),
+            _("Today I advise Brazilian technology companies as a consultant and fractional CTO, directly and through Forge Consulting, which I founded; I sit on the board of a quantitative trading firm and teach AI for strategic decisions in an MBA. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."),
+        ),
+        'featured': 'whyproof',
+    },
     'engineering': {
         'need': _('Scale an engineering team'),
         'about': (
-            _('Engineering leader with 16 years in technology and 9+ leading teams. I lead engineering for a US cybersecurity company, where my team builds an endpoint management platform designed for 1M+ devices per enterprise customer.'),
+            _('Engineering leader with 16 years in technology and 9+ leading teams. Until 2026 I led engineering at a US cybersecurity company, where my team built an endpoint management platform designed for 1M+ devices per enterprise customer.'),
             _('I led its redesign from a monolith to event-driven microservices in Go on AWS, architected the EDR backend, and earlier led the zero-downtime rebuild of Cloudways (2M+ WordPress installations). I run test-first teams with 90%+ retention and build the harnesses that make AI-assisted development reliable.'),
         ),
         'featured': 'hefesto',
@@ -39,24 +47,17 @@ PROFILES = {
     'security': {
         'need': _('Secure a product'),
         'about': (
-            _('Security engineering on the defensive side: compliance, incident response, blue team engineering operations, and SOC automation and implementation. At a US cybersecurity company I led the architecture of its EDR solution and now lead the team behind an endpoint management platform designed for 1M+ devices per enterprise customer.'),
+            _('Security engineering on the defensive side: compliance, incident response, blue team engineering operations, and SOC automation and implementation. At a US cybersecurity company I led the architecture of its EDR solution and then the team behind an endpoint management platform designed for 1M+ devices per enterprise customer.'),
             _("16 years in technology, 9+ leading engineering teams, with a degree in Cyber Defense. I bring an engineer's toolset to security operations: automation, tested pipelines and security designed into the architecture."),
         ),
         'featured': 'safesphere',
-    },
-    'advisory': {
-        'need': _('Advise my company'),
-        'about': (
-            _('I lead engineering where scale, security and AI meet, turning business intent into systems that hold under load and building the teams behind them. 16 years in technology, 9+ leading engineering teams.'),
-            _('Today I lead engineering for a US cybersecurity company, advise Brazilian technology companies as a partner and fractional CTO, sit on the board of a quantitative trading firm, and teach in MBA programs. AI moves the bottleneck from execution to judgment: I build the harness and the organization that keep that judgment in the right place. In 2027 I begin a master\'s in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.'),
-        ),
-        'featured': 'whyproof',
     },
     'ai-agents': {
         'need': _('Put AI agents into production'),
         'about': (
             _('I embed with a team, find the real problem and ship the production system that solves it. 16 years across software engineering, security, data, business intelligence and management let me talk to the CFO, the security lead and the engineers in their own terms.'),
-            _('Today I lead engineering at a US cybersecurity company and work inside Brazilian companies on AI adoption, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master\'s in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.'),
+            _('Today I work inside Brazilian companies on AI adoption, directly and through Forge Consulting, which I founded, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master\'s in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.'),
+            _("How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension."),
         ),
         'featured': 'hefesto',
     },

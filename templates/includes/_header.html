@@ -7,9 +7,9 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 
 	<!-- SEO Meta Tags -->
-	<title>{% trans "João Ariedi - Engineering Leader | AI Agent Harnesses | Research on AI and Competence" %}</title>
-	<meta name="description" content="{% trans 'João Ariedi - Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams. Leads engineering for a US cybersecurity company; author of Hefesto, an open-source development harness for Claude Code.' %}" />
-	<meta name="keywords" content="{% trans 'engineering leader, software engineering manager, AI agent harness, Claude Code, spec-driven development, fractional CTO, board advisory, cyber defense, EDR, Go, Python, Kubernetes, AWS, research, digital fabrication, Fab Lab, remote, Brazil' %}" />
+	<title>{% trans "João Ariedi - Technology and AI Advisor | AI adoption, engineering, security" %}</title>
+	<meta name="description" content="{% trans 'João Ariedi - Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams. Founder of Forge Consulting; author of Hefesto, an open-source harness for Claude Code.' %}" />
+	<meta name="keywords" content="{% trans 'technology advisor, AI advisor, AI adoption, AI strategy, knowledge management, organizational intelligence, engineering leader, AI agent harness, Claude Code, spec-driven development, fractional CTO, board advisory, cyber defense, EDR, Go, Python, Kubernetes, AWS, research, digital fabrication, Fab Lab, remote, Brazil' %}" />
 	<meta name="author" content="João Ariedi" />
 	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 	{% comment %}A version of the home page (pages/profiles.py) is the same page read for one need: canonical is the blend.{% endcomment %}
@@ -32,8 +32,8 @@
 	<!-- Open Graph / Facebook -->
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://ariedi.com{{ request.path }}" />
-	<meta property="og:title" content="{% trans 'João Ariedi - Engineering Leader | AI Agent Harnesses | Research' %}" />
-	<meta property="og:description" content="{% trans 'Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams.' %}" />
+	<meta property="og:title" content="{% trans 'João Ariedi - Technology and AI Advisor | AI adoption, engineering, security' %}" />
+	<meta property="og:description" content="{% trans 'Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams.' %}" />
 	{% comment %}The share card in the page's language (tools/gen_share_image.py renders both); absolute, as the crawlers need.{% endcomment %}
 	{% if LANGUAGE_CODE == 'pt-br' %}{% static 'images/brand/share-pt-br.png' as share_image %}{% else %}{% static 'images/brand/share-en.png' as share_image %}{% endif %}
 	<meta property="og:image" content="https://ariedi.com{{ share_image }}" />
@@ -46,8 +46,8 @@
 	<!-- Twitter Card -->
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:url" content="https://ariedi.com{{ request.path }}" />
-	<meta name="twitter:title" content="{% trans 'João Ariedi - Engineering Leader | AI Agent Harnesses | Research' %}" />
-	<meta name="twitter:description" content="{% trans 'Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams.' %}" />
+	<meta name="twitter:title" content="{% trans 'João Ariedi - Technology and AI Advisor | AI adoption, engineering, security' %}" />
+	<meta name="twitter:description" content="{% trans 'Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams.' %}" />
 	<meta name="twitter:image" content="https://ariedi.com{{ share_image }}" />
 
 	<!-- LinkedIn specific -->
@@ -64,14 +64,14 @@
 			"@type": "Person",
 			"@id": "https://ariedi.com/#person",
 			"name": "João Ariedi",
-			"description": "{% trans 'Engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work. 16 years in technology, 9+ leading engineering teams, the last decade spanning organizational intelligence and cyber defense.' %}",
+			"description": "{% trans 'Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams.' %}",
 			"image": "https://ariedi.com/static/images/profile.jpeg",
 			"url": "https://ariedi.com",
-			"jobTitle": "{% trans 'Software Engineering Manager' %}",
+			"jobTitle": "{% trans 'Technology and AI Advisor' %}",
 			"worksFor": {
 				"@type": "Organization",
-				"name": "Batuta",
-				"url": "https://batuta.com"
+				"name": "Forge Consulting",
+				"url": "https://forgeconsulting.tech/"
 			},
 			"alumniOf": [
 				{
@@ -86,6 +86,10 @@
 				}
 			],
 			"knowsAbout": [
+				"Technology Advisory",
+				"AI Adoption Strategy",
+				"Knowledge Management",
+				"Organizational Intelligence",
 				"Engineering Leadership",
 				"AI Agent Harnesses",
 				"Spec-Driven Development",
@@ -136,8 +140,8 @@
 		"@type": "WebSite",
 		"@id": "https://ariedi.com/#website",
 		"url": "https://ariedi.com",
-		"name": "{% trans 'João Ariedi - Engineering Leader' %}",
-		"description": "{% trans 'Personal website and portfolio of João Ariedi: engineering leader, builder of AI agent harnesses, researcher on AI and the competences of technical work' %}",
+		"name": "{% trans 'João Ariedi - Technology and AI Advisor' %}",
+		"description": "{% trans 'Personal website and portfolio of João Ariedi: technology and AI advisor helping companies turn AI adoption into measurable performance' %}",
 		"publisher": {
 			"@id": "https://ariedi.com/#person"
 		},
