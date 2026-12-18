@@ -599,8 +599,8 @@ msgid "Leadership, advisory and teaching"
 msgstr "Liderança, assessoria e ensino"
 
 #, python-format
-msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forge-website</a>"
-msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forge-website</a>"
+msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
+msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
 
 msgid "Brazil"
 msgstr "Brasil"

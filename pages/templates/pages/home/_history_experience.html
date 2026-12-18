@@ -17,7 +17,8 @@
                                     Forge Consulting<br>
                                     <small>{% trans "Founder" %}</small>
                                 </div>
-                                <div class="text">{% blocktrans trimmed with url="https://joaoariedi.github.io/forge-website/" %}A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href="{{ url }}" target="_blank" rel="noopener">forge-website</a>{% endblocktrans %}</div>
+                                {% get_current_language as site_language %}
+                                <div class="text">{% if site_language == 'pt-br' %}{% blocktrans trimmed with url="https://forgeconsulting.tech/pt/" %}A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href="{{ url }}" target="_blank" rel="noopener">forgeconsulting.tech</a>{% endblocktrans %}{% else %}{% blocktrans trimmed with url="https://forgeconsulting.tech/" %}A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href="{{ url }}" target="_blank" rel="noopener">forgeconsulting.tech</a>{% endblocktrans %}{% endif %}</div>
                             </div>
 
                             <div class="resume-item content-box">
