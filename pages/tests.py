@@ -55,9 +55,9 @@ class PublicPagesSmokeTest(TestCase):
     def test_whyproof_card_links_to_the_project_in_the_site_language(self):
         english = self.client.get("/").content.decode()
         portuguese = self.client.get("/pt-br/").content.decode()
-        self.assertIn('href="https://joaoariedi.github.io/whyproof/" target="_blank"', english)
+        self.assertIn('href="https://whyproof.com/" target="_blank"', english)
         self.assertIn("Verifiable decision records for companies.", english)
-        self.assertIn('href="https://joaoariedi.github.io/whyproof/pt-br/" target="_blank"', portuguese)
+        self.assertIn('href="https://whyproof.com/pt-br/" target="_blank"', portuguese)
         self.assertIn("Registros de decisão verificáveis para empresas.", portuguese)
 
     def test_forge_card_links_to_the_project_in_the_site_language(self):
