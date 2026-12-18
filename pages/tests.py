@@ -358,7 +358,8 @@ class PublicPagesSmokeTest(TestCase):
         featured = r'content-box featured">\s*<div class="name">([^<]+)<'
         self.assertEqual(re.search(featured, self.client.get("/security").content.decode()).group(1), "Safesphere")
         self.assertEqual(re.search(featured, self.client.get("/advisory").content.decode()).group(1), "WhyProof")
-        self.assertIn("Hefesto", re.search(featured, self.client.get("/").content.decode()).group(1))
+        self.assertEqual(re.search(featured, self.client.get("/").content.decode()).group(1), "Forge Consulting")
+        self.assertIn("Hefesto", re.search(featured, self.client.get("/ai-agents").content.decode()).group(1))
         for path in ("/", "/security", "/presentations", "/pt-br/"):
             self.assertNotRegex(self.client.get(path).content.decode(), r"FIG\. \d", path)
 
