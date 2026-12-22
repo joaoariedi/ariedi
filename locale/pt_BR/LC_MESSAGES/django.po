@@ -747,8 +747,8 @@ msgid "second author of four · XXXIII SIMPEP, Bauru, Nov 2026"
 msgstr "segundo de quatro autores · XXXIII SIMPEP, Bauru, nov. 2026"
 
 #, python-format
-msgid "A case study of a corporate artificial intelligence laboratory; presented at the symposium. <a href=\"%(url)s#simpep-2026\">Abstract and extended summary</a>."
-msgstr "Um estudo de caso em um laboratório corporativo de inteligência artificial; apresentado no simpósio. <a href=\"%(url)s#simpep-2026\">Resumo e síntese estendida</a>."
+msgid "A case study of a corporate artificial intelligence laboratory; published in the symposium's proceedings. <a href=\"%(url)s#simpep-2026\">Abstract and extended summary</a>."
+msgstr "Um estudo de caso em um laboratório corporativo de inteligência artificial; publicado nos anais do simpósio. <a href=\"%(url)s#simpep-2026\">Resumo e síntese estendida</a>."
 
 msgid "research project"
 msgstr "projeto de pesquisa"
@@ -880,12 +880,6 @@ msgstr "Apresentação oral"
 
 msgid "Oral presentation of the research project on organizational culture and the institutionalization of AI."
 msgstr "Apresentação oral do projeto de pesquisa sobre cultura organizacional e institucionalização da IA."
-
-msgid "Production Engineering Symposium"
-msgstr "Simpósio de Engenharia de Produção"
-
-msgid "Presentation of the co-authored paper on organizational culture in AI-first transformation."
-msgstr "Apresentação do artigo em coautoria sobre cultura organizacional na transformação AI first."
 
 msgid "Workshop"
 msgstr "Oficina"
@@ -1035,8 +1029,8 @@ msgstr "A cultura organizacional na transformação de organizações tradiciona
 msgid "<strong>Juliana Santos Egea</strong> (lead author) · <strong>João Ariedi</strong> (João Carlos Ariedi Filho, printed as \"Joao Carlos Ariedi\") · <strong>Ricardo Amaral Silva</strong> · <strong>Ailton Donizetti Fabri</strong> — all São Paulo State University (UNESP), Bauru School of Engineering (FEB), Brazil"
 msgstr "<strong>Juliana Santos Egea</strong> (primeira autora) · <strong>João Ariedi</strong> (João Carlos Ariedi Filho, impresso como \"Joao Carlos Ariedi\") · <strong>Ricardo Amaral Silva</strong> · <strong>Ailton Donizetti Fabri</strong> — todos da Universidade Estadual Paulista (UNESP), Faculdade de Engenharia de Bauru (FEB), Brasil"
 
-msgid "XXXIII SIMPEP, Production Engineering Symposium, Bauru, 3–6 November 2026. Area 6, Organizational management; sub-area 6.1, Organizational behavior. Expanded abstract (six pages, in Portuguese) accepted 10 August 2026; presented at the symposium, 3 to 6 November 2026. Second author of four."
-msgstr "XXXIII SIMPEP, Simpósio de Engenharia de Produção, Bauru, 3 a 6 de novembro de 2026. Área 6, Gestão organizacional; subárea 6.1, Comportamento organizacional. Resumo expandido (seis páginas, em português) aceito em 10 de agosto de 2026; apresentado no simpósio, 3 a 6 de novembro de 2026. Segundo de quatro autores."
+msgid "XXXIII SIMPEP, Production Engineering Symposium, Bauru, 3–6 November 2026. Area 6, Organizational management; sub-area 6.1, Organizational behavior. Expanded abstract (six pages, in Portuguese) accepted 10 August 2026; published in the symposium's proceedings. Second author of four."
+msgstr "XXXIII SIMPEP, Simpósio de Engenharia de Produção, Bauru, 3 a 6 de novembro de 2026. Área 6, Gestão organizacional; subárea 6.1, Comportamento organizacional. Resumo expandido (seis páginas, em português) aceito em 10 de agosto de 2026; publicado nos anais do simpósio. Segundo de quatro autores."
 
 msgid "The research belongs to the lead author, and the paper's citable form is the SIMPEP proceedings, expected after the event. Until the proceedings appear with ISBN and page range, this page carries an English abstract and extended summary written for it; the proceedings entry will be linked here when it is published."
 msgstr "A pesquisa pertence à primeira autora, e a forma citável do trabalho são os anais do SIMPEP, previstos para depois do evento. Até que os anais saiam com ISBN e intervalo de páginas, esta página traz um resumo e uma síntese estendida escritos para ela; a entrada dos anais será disponibilizada aqui quando for publicada."
