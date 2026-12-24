@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ariedi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 21:05+0000\n"
+"POT-Creation-Date: 2026-12-24 21:19+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20-0300\n"
 "Last-Translator: João Ariedi <joaoariedi@gmail.com>\n"
 "Language-Team: pt_BR\n"
@@ -703,8 +703,8 @@ msgstr "A IA é o ativador."
 msgid "The engineer is the inhibitor."
 msgstr "O engenheiro é o inibidor."
 
-msgid "AI moves the bottleneck of engineering from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds, improves and maintains it."
-msgstr "A IA desloca o gargalo da engenharia da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói, melhora e mantém."
+msgid "AI moves the bottleneck from execution to judgment, in engineering and across the whole company. Agents bring the speed; people decide what is worth doing and answer for it. I help companies build the machine, and the judgment to run it."
+msgstr "A IA desloca o gargalo da execução para o julgamento, na engenharia e na empresa inteira. Os agentes trazem a velocidade; as pessoas decidem o que vale a pena fazer e respondem por isso. Ajudo empresas a construir a máquina e o julgamento para operá-la."
 
 msgid "Research and publications"
 msgstr "Pesquisa e publicações"
@@ -812,6 +812,30 @@ msgstr "Professor de MBA em análise de dados e IA para decisões estratégicas;
 msgid "Skills"
 msgstr "Competências"
 
+msgid "AI adoption and strategy"
+msgstr "Adoção de IA e estratégia"
+
+msgid "Diagnosis of the gaps that block AI, adoption roadmaps, order of investments and phase gates, agent governance, measuring the result."
+msgstr "Diagnóstico das lacunas que travam a IA, roadmaps de adoção, ordem dos investimentos e critérios de passagem entre fases, governança de agentes, medição do resultado."
+
+msgid "Leadership and governance"
+msgstr "Liderança e governança"
+
+msgid "Engineering org design, hiring sequence, leadership assessment, architecture governance, productivity metrics, growing engineers into leaders."
+msgstr "Desenho da organização de engenharia, sequência de contratações, avaliação de lideranças, governança de arquitetura, métricas de produtividade, formação de novos líderes nas equipes."
+
+msgid "Intelligence"
+msgstr "Inteligência"
+
+msgid "Business and market intelligence, data pipelines, BI, knowledge management, OKRs."
+msgstr "Inteligência de negócios e de mercado, pipelines de dados, BI, gestão do conhecimento, OKRs."
+
+msgid "AI engineering"
+msgstr "Engenharia de IA"
+
+msgid "Claude Code harness design, spec-driven development, multi-agent orchestration, hook-enforced quality gates, agent evaluation."
+msgstr "Desenho de harnesses para o Claude Code, desenvolvimento orientado a especificação, orquestração multiagente, quality gates impostos por hooks, avaliação de agentes."
+
 msgid "Engineering"
 msgstr "Engenharia"
 
@@ -823,18 +847,6 @@ msgstr "Segurança"
 
 msgid "EDR architecture, mTLS and PKI, certificate-based device authentication, post-quantum readiness, penetration testing, forensics."
 msgstr "Arquitetura de EDR, mTLS e PKI, autenticação de dispositivos por certificado, prontidão pós-quântica, testes de intrusão, forense."
-
-msgid "AI engineering"
-msgstr "Engenharia de IA"
-
-msgid "Claude Code harness design, spec-driven development, multi-agent orchestration, hook-enforced quality gates, agent evaluation."
-msgstr "Desenho de harnesses para o Claude Code, desenvolvimento orientado a especificação, orquestração multiagente, quality gates impostos por hooks, avaliação de agentes."
-
-msgid "Intelligence"
-msgstr "Inteligência"
-
-msgid "Business and market intelligence, data pipelines, BI, knowledge management, OKRs."
-msgstr "Inteligência de negócios e de mercado, pipelines de dados, BI, gestão do conhecimento, OKRs."
 
 msgid "Fabrication"
 msgstr "Fabricação"
@@ -890,8 +902,8 @@ msgstr "Trabalhos"
 msgid "Hefesto, a development harness for Claude Code"
 msgstr "Hefesto, um harness de desenvolvimento para o Claude Code"
 
-msgid "Spec-driven workflow and quality gates enforced by hooks: the agent cannot skip tests, weaken assertions or commit secrets. /hef.ship takes an idea through RFC, plan and approval to a pull request; lanes run planner, builder and deployer sessions under an orchestrator. 27 commands, 7 agents, 16 hooks. MIT, v9.4.3."
-msgstr "Fluxo orientado a especificação e quality gates impostos por hooks: o agente não consegue pular testes, enfraquecer asserções nem commitar segredos. O /hef.ship leva uma ideia por RFC, plano e aprovação até um pull request; as lanes rodam sessões de planejamento, construção e deploy sob um orquestrador. 27 comandos, 7 agentes, 16 hooks. MIT, v9.4.3."
+msgid "Spec-driven workflow and quality gates enforced by hooks: the agent cannot skip tests, weaken assertions or commit secrets. /hef.ship takes an idea through RFC, plan and approval to a pull request; lanes run planner, builder and deployer sessions under an orchestrator. 27 commands, 7 agents, 16 hooks. MIT."
+msgstr "Fluxo orientado a especificação e quality gates impostos por hooks: o agente não consegue pular testes, enfraquecer asserções nem commitar segredos. O /hef.ship leva uma ideia por RFC, plano e aprovação até um pull request; as lanes rodam sessões de planejamento, construção e deploy sob um orquestrador. 27 comandos, 7 agentes, 16 hooks. MIT."
 
 msgid "Repository"
 msgstr "Repositório"
@@ -1080,6 +1092,12 @@ msgstr "Um estudo de caso único, aplicado e qualitativo, de um laboratório cor
 msgid "<strong>Where it sits in this research line.</strong> The organizational side of the same question the MEISTUDIES article asks on the engineering side."
 msgstr "<strong>Onde se encaixa nesta linha de pesquisa.</strong> O lado organizacional da mesma pergunta que o artigo do MEISTUDIES faz do lado da engenharia."
 
+msgid "AI adoption at my company"
+msgstr "Adoção de IA na minha empresa"
+
+msgid "Talk to me about your company"
+msgstr "Fale comigo sobre a sua empresa"
+
 msgid "Technology and AI advisory · Ventures"
 msgstr "Assessoria em tecnologia e IA · Empreendimentos"
 
@@ -1151,6 +1169,9 @@ msgstr "Produtos e serviços"
 
 msgid "Contact"
 msgstr "Contato"
+
+#~ msgid "AI moves the bottleneck of engineering from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds, improves and maintains it."
+#~ msgstr "A IA desloca o gargalo da engenharia da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói, melhora e mantém."
 
 #~ msgid "Board member and technology advisor"
 #~ msgstr "Membro do conselho e conselheiro de tecnologia"

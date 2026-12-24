@@ -68,6 +68,26 @@ class PublicPagesSmokeTest(TestCase):
         self.assertIn('href="https://forgeinnovationgroup.com/pt/" target="_blank"', portuguese)
         self.assertIn("Chief AI Officer virtual (vCAIO) para empresas que nasceram antes da IA", portuguese)
 
+    def test_bio_and_services_invite_the_visitor_to_write(self):
+        cases = (("", "Talk to me about your company", "AI%20adoption%20at%20my%20company"),
+                 ("/pt-br", "Fale comigo sobre a sua empresa", "Ado%C3%A7%C3%A3o%20de%20IA%20na%20minha%20empresa"))
+        for prefix, label, subject in cases:
+            for page in ("/", "/advisory"):
+                body = self.client.get(prefix + page).content.decode()
+                link = f'<a class="btn" href="mailto:joaoariedi@gmail.com?subject={subject}"><span class="lnk">{label}</span></a>'
+                self.assertEqual(body.count(link), 2, prefix + page)
+                for section in ("section-about", "section-services"):
+                    after = body[body.index(f'id="{section}"'):]
+                    end = after.find('<div class="section ')
+                    self.assertIn(link, after[:end] if end > 0 else after, f"{section} at {prefix + page}")
+
+    def test_skills_lead_with_advisory_before_the_technical_groups(self):
+        body = self.client.get("/").content.decode()
+        skills = body[body.index('id="section-skills"'):].split('<div class="section ')[0]   # Interests uses the same table
+        self.assertEqual(re.findall(r'<h4 class="spec-label">([^<]+)</h4>', skills),
+                         ["AI adoption and strategy", "Leadership and governance", "Intelligence",
+                          "AI engineering", "Engineering", "Security", "Fabrication"])
+
     def test_presentations_page_renders(self):
         response = self.client.get("/presentations")
         self.assertEqual(response.status_code, 200)
