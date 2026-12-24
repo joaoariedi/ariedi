@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ariedi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 12:31+0000\n"
+"POT-Creation-Date: 2026-12-24 21:05+0000\n"
 "PO-Revision-Date: 2026-11-03 20:20-0300\n"
 "Last-Translator: João Ariedi <joaoariedi@gmail.com>\n"
 "Language-Team: pt_BR\n"
@@ -87,8 +87,8 @@ msgstr "Engenheiro de Software Sênior"
 msgid "Intelligence Manager · Senior Market Intelligence Analyst · IT consultant"
 msgstr "Gerente de Inteligência · Analista Sênior de Inteligência de Mercado · Consultor de TI"
 
-msgid "Board member and technology advisor"
-msgstr "Membro do conselho e conselheiro de tecnologia"
+msgid "Co-Founder & Shareholder"
+msgstr "Cofundador e sócio"
 
 msgid "São Paulo Research Foundation (FAPESP)"
 msgstr "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)"
@@ -174,17 +174,14 @@ msgstr "Governança e validação de arquitetura, harnesses de IA para moderniza
 msgid "Built data monitoring pipelines and risk indicators (KRIs)."
 msgstr "Construí pipelines de monitoramento de dados e indicadores de risco (KRIs)."
 
-msgid "Advisory and board experience"
-msgstr "Experiência em assessoria e conselho"
+msgid "Advisory and founding experience"
+msgstr "Experiência em assessoria e como cofundador"
 
-msgid "Founder"
-msgstr "Fundador"
+msgid "A virtual Chief AI Officer (vCAIO) backed by a council of specialists: Forge acts as a company's innovation department from the outside, covering AI strategy and roadmap, data foundations, agents and process optimization, governance and risk, people and new roles, and board reporting."
+msgstr "Um Chief AI Officer virtual (vCAIO) com um conselho de especialistas: a Forge atua como o departamento de inovação da empresa, de fora dela, cuidando de estratégia e plano de IA, fundações de dados, agentes e otimização de processos, governança e risco, pessoas e novas funções e reporte ao conselho de administração."
 
-msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them."
-msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases."
-
-msgid "Each engagement contracted in phases: mapping, assessment, design and budget, delivery with accredited partners, and measurement against the design."
-msgstr "Cada projeto é contratado em fases: mapeamento, diagnóstico, desenho e orçamento, entrega com parceiros credenciados e medição em relação ao que foi desenhado."
+msgid "Each engagement led by the vCAIO and contracted in phases: mapping, assessment, design and budget, delivery with accredited partners, and measurement against the design."
+msgstr "Cada projeto é liderado pelo vCAIO e contratado em fases: mapeamento, diagnóstico, desenho e orçamento, entrega com parceiros credenciados e medição em relação ao que foi desenhado."
 
 msgid "Software Engineering Advisor"
 msgstr "Consultor de Engenharia de Software"
@@ -468,8 +465,8 @@ msgstr "Assessorar minha empresa"
 msgid "Advisor to boards and executive teams on AI adoption: I find where AI pays off, close the gaps that block it (knowledge, measures, information flow, ownership, people) and put agents to work on a base that holds. 16 years in technology, 9+ leading engineering teams."
 msgstr "Advisor de conselhos e diretorias na adoção de IA: encontro onde a IA dá retorno, fecho as lacunas que a travam (conhecimento, indicadores, fluxo de informação, responsabilidade, pessoas) e aplico agentes sobre uma base que se sustenta. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
 
-msgid "Today I advise Brazilian technology companies as a consultant and fractional CTO, directly and through Forge Consulting, which I founded; I sit on the board of a quantitative trading firm and teach AI for strategic decisions in an MBA. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
-msgstr "Hoje assessoro empresas brasileiras de tecnologia como consultor e CTO fracionado, diretamente e pela Forge Consulting, que fundei; integro o conselho de uma firma de trading quantitativo e ensino IA para decisões estratégicas em um MBA. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+msgid "Today I advise Brazilian technology companies as a consultant and fractional CTO, and as co-founder of Forge Innovation, a virtual Chief AI Officer (vCAIO) service; I am also co-founder and shareholder of a quantitative trading firm and teach AI for strategic decisions in an MBA. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje assessoro empresas brasileiras de tecnologia como consultor e CTO fracionado, e como cofundador da Forge Innovation, um serviço de Chief AI Officer virtual (vCAIO); também sou cofundador e sócio de uma firma de trading quantitativo e ensino IA para decisões estratégicas em um MBA. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "Scale an engineering team"
 msgstr "Escalar uma equipe de engenharia"
@@ -495,8 +492,8 @@ msgstr "Colocar agentes de IA em produção"
 msgid "I embed with a team, find the real problem and ship the production system that solves it. 16 years across software engineering, security, data, business intelligence and management let me talk to the CFO, the security lead and the engineers in their own terms."
 msgstr "Entro na equipe, encontro o problema real e entrego o sistema em produção que o resolve. 16 anos entre engenharia de software, segurança, dados, business intelligence e gestão me permitem conversar com o CFO, com o líder de segurança e com os engenheiros nos termos de cada um."
 
-msgid "Today I work inside Brazilian companies on AI adoption, directly and through Forge Consulting, which I founded, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
-msgstr "Hoje trabalho dentro de empresas brasileiras na adoção de IA, diretamente e pela Forge Consulting, que fundei, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de IA que programam. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+msgid "Today I work inside Brazilian companies on AI adoption, directly and as co-founder of Forge Innovation, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje trabalho dentro de empresas brasileiras na adoção de IA, diretamente e como cofundador da Forge Innovation, incluindo harnesses que refatoram uma base de código legada. Autor do Hefesto, um harness open source para agentes de IA que programam. Em 2027 começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension."
 msgstr "Como vejo a mudança: a IA desloca o gargalo da execução para o julgamento. A engenharia deixa de construir o produto diretamente e passa a construir a máquina que o constrói: o harness e a orquestração que desenvolvem, melhoram e mantêm o produto 24/7. Como na morfogênese de Turing, a IA é o ativador e o engenheiro, o inibidor; o valor está na tensão."
@@ -599,8 +596,8 @@ msgid "Leadership, advisory and teaching"
 msgstr "Liderança, assessoria e ensino"
 
 #, python-format
-msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
-msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
+msgid "A virtual Chief AI Officer (vCAIO) backed by a council of specialists: Forge acts as a company's innovation department from the outside, covering AI strategy and roadmap, data foundations, agents and process optimization, governance and risk, people and new roles, and board reporting. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeinnovationgroup.com</a>"
+msgstr "Um Chief AI Officer virtual (vCAIO) com um conselho de especialistas: a Forge atua como o departamento de inovação da empresa, de fora dela, cuidando de estratégia e plano de IA, fundações de dados, agentes e otimização de processos, governança e risco, pessoas e novas funções e reporte ao conselho de administração. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeinnovationgroup.com</a>"
 
 msgid "Brazil"
 msgstr "Brasil"
@@ -615,8 +612,8 @@ msgstr "Liderou a equipe por trás da plataforma de gestão de endpoints de nova
 msgid "Technical architecture of the EDR solution (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes on AWS); high-throughput asynchronous backends; CI/CD with Terraform, GitHub Actions, Kubernetes, ArgoCD and Helm; diagnosis of critical production incidents; architecture standards; Vectra security appliances deployed across enterprise datacenters."
 msgstr "Arquitetura técnica da solução de EDR (Go, Python/FastAPI, React, PostgreSQL, RabbitMQ, Kafka, Redis, Kubernetes na AWS); backends assíncronos de alto throughput; CI/CD com Terraform, GitHub Actions, Kubernetes, ArgoCD e Helm; diagnóstico de incidentes críticos em produção; padrões de arquitetura; appliances de segurança Vectra implantados em datacenters corporativos."
 
-msgid "xCube is a proprietary quantitative research and execution firm that selects algorithmic trading strategies by real broker execution rather than backtests. On the board since May 2023: the technology roadmap from a proprietary desk to a go-to-market company, the capabilities that build investor trust (reproducible and auditable scoring, data protection, observability, access controls), architecture and stack review, and the first engineering hires."
-msgstr "A xCube é uma empresa de pesquisa e execução quantitativa que opera com capital próprio e seleciona estratégias algorítmicas de trading pela execução real na corretora, e não por backtests. No conselho desde maio de 2023: o roadmap de tecnologia para a passagem de mesa proprietária a empresa go-to-market, as capacidades que constroem a confiança do investidor (scoring reprodutível e auditável, proteção de dados, observabilidade, controles de acesso), revisão de arquitetura e stack e as primeiras contratações de engenharia."
+msgid "xCube is a proprietary quantitative research and execution firm that selects algorithmic trading strategies by real broker execution rather than backtests. Co-founder and shareholder since May 2023: the technology roadmap from a proprietary desk to a go-to-market company, the capabilities that build investor trust (reproducible and auditable scoring, data protection, observability, access controls), architecture and stack review, and the first engineering hires."
+msgstr "A xCube é uma empresa de pesquisa e execução quantitativa que opera com capital próprio e seleciona estratégias algorítmicas de trading pela execução real na corretora, e não por backtests. Cofundador e sócio desde maio de 2023: o roadmap de tecnologia para a passagem de mesa proprietária a empresa go-to-market, as capacidades que constroem a confiança do investidor (scoring reprodutível e auditável, proteção de dados, observabilidade, controles de acesso), revisão de arquitetura e stack e as primeiras contratações de engenharia."
 
 msgid "MBA in Strategic Management, Operational Excellence and Agile Methods: Data Analysis and AI for Strategic Decisions, each student applying it to a case from their own job; 50+ students per class. Designated faculty for Frons's new Technology degree in Artificial Intelligence (Computer Architecture and Operating Systems; MLOps, Edge and Model Deployment), currently in its authorization process. Mentored data science and engineering teams at Kodus (2021 - 2023)."
 msgstr "MBA em Gestão Estratégica, Excelência Operacional e Métodos Ágeis: Análise de Dados e IA para Decisões Estratégicas, com cada aluno aplicando o conteúdo a um caso do próprio trabalho; turmas de mais de 50 alunos. Docente designado para o novo Curso Superior de Tecnologia em Inteligência Artificial da Frons (Arquiteturas Computacionais e Sistemas Operacionais; MLOps, Edge e Deploy de Modelos), em processo de autorização. Mentor de equipes de ciência de dados e engenharia na Kodus (2021 - 2023)."
@@ -652,11 +649,11 @@ msgstr "Ajudo conselhos e diretorias a transformar a adoção de IA em desempenh
 msgid "AI moves the bottleneck from execution to judgment, and most companies are not ready for it: knowledge lives in people's heads, measures don't drive decisions, information waits at every handoff, ownership is diffuse, and teams were trained for the old way of working. I close those gaps first, then put agents and automation to work on top of them."
 msgstr "A IA desloca o gargalo da execução para o julgamento, e a maioria das empresas ainda não está pronta: o conhecimento vive na cabeça das pessoas, os indicadores não orientam decisões, a informação trava em cada repasse, a responsabilidade é difusa e as equipes foram formadas para o jeito antigo de trabalhar. Fecho essas lacunas primeiro e depois aplico agentes e automação sobre essa base."
 
-msgid "What I bring to that transition: 16 years in technology and 9+ leading engineering teams, most recently at a US cybersecurity company (an endpoint platform for 1M+ devices per customer); software architecture and the harnesses that make AI-assisted development reliable; security by design, as a Technologist in Cyber Defense; organizational intelligence and knowledge management, from building a data and performance function from zero; and strategy, as a former co-founder and COO and as a board member at a quantitative trading firm."
-msgstr "O que trago para essa transição: 16 anos em tecnologia e mais de 9 liderando equipes de engenharia, a mais recente em uma empresa norte-americana de cibersegurança (uma plataforma de endpoints para mais de 1 milhão de dispositivos por cliente); arquitetura de software e os harnesses que tornam confiável o desenvolvimento assistido por IA; segurança desde o projeto, como Tecnólogo em Defesa Cibernética; inteligência organizacional e gestão do conhecimento, a partir de uma área de dados e desempenho montada do zero; e estratégia, como cofundador e ex-COO e como conselheiro de uma firma de trading quantitativo."
+msgid "What I bring to that transition: 16 years in technology and 9+ leading engineering teams, most recently at a US cybersecurity company (an endpoint platform for 1M+ devices per customer); software architecture and the harnesses that make AI-assisted development reliable; security by design, as a Technologist in Cyber Defense; organizational intelligence and knowledge management, from building a data and performance function from zero; and strategy, as a former co-founder and COO of an edtech and as co-founder and shareholder of a quantitative trading firm."
+msgstr "O que trago para essa transição: 16 anos em tecnologia e mais de 9 liderando equipes de engenharia, a mais recente em uma empresa norte-americana de cibersegurança (uma plataforma de endpoints para mais de 1 milhão de dispositivos por cliente); arquitetura de software e os harnesses que tornam confiável o desenvolvimento assistido por IA; segurança desde o projeto, como Tecnólogo em Defesa Cibernética; inteligência organizacional e gestão do conhecimento, a partir de uma área de dados e desempenho montada do zero; e estratégia, como cofundador e ex-COO de uma edtech e como cofundador e sócio de uma firma de trading quantitativo."
 
-msgid "Today I advise technology companies as a consultant and fractional CTO, directly and through Forge Consulting, which I founded; I teach AI for strategic decisions in an MBA, and in 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
-msgstr "Hoje assessoro empresas de tecnologia como consultor e CTO fracionado, diretamente e pela Forge Consulting, que fundei; ensino IA para decisões estratégicas em um MBA e, em 2027, começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
+msgid "Today I advise technology companies as a consultant and fractional CTO, and I co-founded Forge Innovation, which gives companies a virtual Chief AI Officer (vCAIO) backed by a council of specialists; I teach AI for strategic decisions in an MBA, and in 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."
+msgstr "Hoje assessoro empresas de tecnologia como consultor e CTO fracionado, e cofundei a Forge Innovation, que oferece às empresas um Chief AI Officer virtual (vCAIO) com um conselho de especialistas; ensino IA para decisões estratégicas em um MBA e, em 2027, começo o mestrado em Mídia e Tecnologia na UNESP (PPGMIT), sobre interfaces agênticas de IA e trabalho cognitivo."
 
 msgid "<strong>Experience:</strong> 16 years in technology, 9+ leading engineering teams"
 msgstr "<strong>Experiência:</strong> 16 anos em tecnologia, mais de 9 liderando equipes de engenharia"
@@ -905,14 +902,14 @@ msgstr "Harness Software Engineering, a apresentação"
 msgid "Verifiable decision records for companies. Each important decision is written in a Decision Paper, linked to the people, departments and processes it touched, and sealed by anchoring its hash on-chain, so boards, investors and auditors can check how the company decided, not just what it decided. A product in development, open to pilots."
 msgstr "Registros de decisão verificáveis para empresas. Cada decisão importante é escrita em um Documento de Decisão, conectada às pessoas, áreas e processos que afetou e selada com a ancoragem do seu hash em blockchain, para que conselhos, investidores e auditores verifiquem como a empresa decidiu, não apenas o que foi decidido. Produto em desenvolvimento, aberto a pilotos."
 
-msgid "AI-native organizational intelligence. A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. Each phase is contracted on its own."
-msgstr "Inteligência organizacional nativa em IA. Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. Cada fase é contratada separadamente."
+msgid "Virtual Chief AI Officer (vCAIO) for companies built before AI: senior AI and innovation leadership as a service, backed by a council of specialists in AI, data, security, governance and research, and an accredited network of partners. Co-founder and shareholder."
+msgstr "Chief AI Officer virtual (vCAIO) para empresas que nasceram antes da IA: liderança sênior em IA e inovação como serviço, com um conselho de especialistas em IA, dados, segurança, governança e pesquisa e uma rede credenciada de parceiros. Cofundador e sócio."
 
 msgid "Digital-security service for families, bringing the discipline of enterprise cyber defense to the household: devices, accounts and the people who use them. Advisor and builder."
 msgstr "Serviço de segurança digital para famílias, levando a disciplina da defesa cibernética corporativa para dentro de casa: dispositivos, contas e as pessoas que os usam. Consultor e construtor."
 
-msgid "Proprietary quantitative research and execution firm: algorithmic trading strategies selected by real broker execution rather than backtests. Board member and technology advisor since 2023."
-msgstr "Empresa de pesquisa e execução quantitativa com capital próprio: estratégias algorítmicas de trading selecionadas pela execução real na corretora, e não por backtests. Membro do conselho e conselheiro de tecnologia desde 2023."
+msgid "Proprietary quantitative research and execution firm: algorithmic trading strategies selected by real broker execution rather than backtests. Co-founder and shareholder since 2023."
+msgstr "Empresa de pesquisa e execução quantitativa com capital próprio: estratégias algorítmicas de trading selecionadas pela execução real na corretora, e não por backtests. Cofundador e sócio desde 2023."
 
 msgid "Presentations"
 msgstr "Apresentações"
@@ -1107,8 +1104,8 @@ msgstr "Voltar ao topo"
 msgid "João Ariedi - Technology and AI Advisor | AI adoption, engineering, security"
 msgstr "João Ariedi - Advisor de Tecnologia e IA | adoção de IA, engenharia, segurança"
 
-msgid "João Ariedi - Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams. Founder of Forge Consulting; author of Hefesto, an open-source harness for Claude Code."
-msgstr "João Ariedi - Advisor de tecnologia e IA. Ajudo conselhos e diretorias a transformar a adoção de IA em desempenho mensurável, com engenharia de software, IA, cibersegurança, gestão do conhecimento, estratégia e liderança de equipes. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia. Fundador da Forge Consulting; autor do Hefesto, um harness open source para o Claude Code."
+msgid "João Ariedi - Technology and AI advisor. I help boards and executive teams turn AI adoption into measurable performance, bringing software engineering, AI, cybersecurity, knowledge management, strategy and team leadership. 16 years in technology, 9+ leading engineering teams. Co-founder of Forge Innovation; author of Hefesto, an open-source harness for Claude Code."
+msgstr "João Ariedi - Advisor de tecnologia e IA. Ajudo conselhos e diretorias a transformar a adoção de IA em desempenho mensurável, com engenharia de software, IA, cibersegurança, gestão do conhecimento, estratégia e liderança de equipes. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia. Cofundador da Forge Innovation; autor do Hefesto, um harness open source para o Claude Code."
 
 msgid "technology advisor, AI advisor, AI adoption, AI strategy, knowledge management, organizational intelligence, engineering leader, AI agent harness, Claude Code, spec-driven development, fractional CTO, board advisory, cyber defense, EDR, Go, Python, Kubernetes, AWS, research, digital fabrication, Fab Lab, remote, Brazil"
 msgstr "advisor de tecnologia, advisor de IA, adoção de IA, estratégia de IA, gestão do conhecimento, inteligência organizacional, líder de engenharia, harness para agentes de IA, Claude Code, desenvolvimento orientado a especificação, CTO fracionado, conselho consultivo, defesa cibernética, EDR, Go, Python, Kubernetes, AWS, pesquisa, fabricação digital, Fab Lab, remoto, Brasil"
@@ -1154,6 +1151,22 @@ msgstr "Produtos e serviços"
 
 msgid "Contact"
 msgstr "Contato"
+
+#~ msgid "Board member and technology advisor"
+#~ msgstr "Membro do conselho e conselheiro de tecnologia"
+
+#~ msgid "Founder"
+#~ msgstr "Fundador"
+
+#~ msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them."
+#~ msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases."
+
+#, python-format
+#~ msgid "A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
+#~ msgstr "Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. <a href=\"%(url)s\" target=\"_blank\" rel=\"noopener\">forgeconsulting.tech</a>"
+
+#~ msgid "AI-native organizational intelligence. A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them. Each phase is contracted on its own."
+#~ msgstr "Inteligência organizacional nativa em IA. Um grupo sênior que implementa as bases de que a IA agêntica precisa (business intelligence, gestão do conhecimento e decisões orientadas por dados) com uma rede credenciada de parceiros e depois aplica IA agêntica e otimização de processos sobre essas bases. Cada fase é contratada separadamente."
 
 #~ msgid "I lead engineering where scale, security and AI meet, turning business intent into systems that hold under load and building the teams behind them. 16 years in technology, 9+ leading engineering teams."
 #~ msgstr "Lidero engenharia onde escala, segurança e IA se encontram, transformando intenção de negócio em sistemas que aguentam carga e construindo as equipes por trás deles. 16 anos em tecnologia, mais de 9 liderando equipes de engenharia."
