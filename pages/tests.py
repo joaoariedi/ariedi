@@ -63,10 +63,10 @@ class PublicPagesSmokeTest(TestCase):
     def test_forge_card_links_to_the_project_in_the_site_language(self):
         english = self.client.get("/").content.decode()
         portuguese = self.client.get("/pt-br/").content.decode()
-        self.assertIn('href="https://forgeconsulting.tech/" target="_blank"', english)
-        self.assertIn("AI-native organizational intelligence. A senior group", english)
-        self.assertIn('href="https://forgeconsulting.tech/pt/" target="_blank"', portuguese)
-        self.assertIn("Inteligência organizacional nativa em IA. Um grupo sênior", portuguese)
+        self.assertIn('href="https://forgeinnovationgroup.com/" target="_blank"', english)
+        self.assertIn("Virtual Chief AI Officer (vCAIO) for companies built before AI", english)
+        self.assertIn('href="https://forgeinnovationgroup.com/pt/" target="_blank"', portuguese)
+        self.assertIn("Chief AI Officer virtual (vCAIO) para empresas que nasceram antes da IA", portuguese)
 
     def test_presentations_page_renders(self):
         response = self.client.get("/presentations")
@@ -296,8 +296,8 @@ class PublicPagesSmokeTest(TestCase):
                         "Core skills", "Advisory, data and founding", "thousands of concurrent connections"),
         "security": ("Secure a product", "Proteger um produto", "Security engineering on the defensive side",
                      "Focus areas", "Security engineering", "SOC automation and implementation"),
-        "advisory": ("Advise my company", "Assessorar minha empresa", "sit on the board of a quantitative trading firm",
-                     "What I bring", "Advisory and board experience", "Bridge executive vision and engineering strategy"),
+        "advisory": ("Advise my company", "Assessorar minha empresa", "I am also co-founder and shareholder",
+                     "What I bring", "Advisory and founding experience", "Bridge executive vision and engineering strategy"),
         "ai-agents": ("Put AI agents into production", "Colocar agentes de IA em produção", "I embed with a team",
                       "What I deploy", "Customer deployments", "Translated technical constraints into roadmap changes"),
     }
@@ -358,7 +358,7 @@ class PublicPagesSmokeTest(TestCase):
         featured = r'content-box featured">\s*<div class="name">([^<]+)<'
         self.assertEqual(re.search(featured, self.client.get("/security").content.decode()).group(1), "Safesphere")
         self.assertEqual(re.search(featured, self.client.get("/advisory").content.decode()).group(1), "WhyProof")
-        self.assertEqual(re.search(featured, self.client.get("/").content.decode()).group(1), "Forge Consulting")
+        self.assertEqual(re.search(featured, self.client.get("/").content.decode()).group(1), "Forge Innovation")
         self.assertIn("Hefesto", re.search(featured, self.client.get("/ai-agents").content.decode()).group(1))
         for path in ("/", "/security", "/presentations", "/pt-br/"):
             self.assertNotRegex(self.client.get(path).content.decode(), r"FIG\. \d", path)

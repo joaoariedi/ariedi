@@ -32,7 +32,7 @@ PROFILES = {
         'need': _('Advise my company'),
         'about': (
             _('Advisor to boards and executive teams on AI adoption: I find where AI pays off, close the gaps that block it (knowledge, measures, information flow, ownership, people) and put agents to work on a base that holds. 16 years in technology, 9+ leading engineering teams.'),
-            _("Today I advise Brazilian technology companies as a consultant and fractional CTO, directly and through Forge Consulting, which I founded; I sit on the board of a quantitative trading firm and teach AI for strategic decisions in an MBA. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."),
+            _("Today I advise Brazilian technology companies as a consultant and fractional CTO, and as co-founder of Forge Innovation, a virtual Chief AI Officer (vCAIO) service; I am also co-founder and shareholder of a quantitative trading firm and teach AI for strategic decisions in an MBA. In 2027 I begin a master's in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work."),
         ),
         'featured': 'whyproof',
     },
@@ -56,7 +56,7 @@ PROFILES = {
         'need': _('Put AI agents into production'),
         'about': (
             _('I embed with a team, find the real problem and ship the production system that solves it. 16 years across software engineering, security, data, business intelligence and management let me talk to the CFO, the security lead and the engineers in their own terms.'),
-            _('Today I work inside Brazilian companies on AI adoption, directly and through Forge Consulting, which I founded, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master\'s in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.'),
+            _('Today I work inside Brazilian companies on AI adoption, directly and as co-founder of Forge Innovation, including harnesses that refactor a legacy codebase. Author of Hefesto, an open-source harness for AI coding agents. In 2027 I begin a master\'s in Media and Technology at UNESP (PPGMIT), on agentic AI interfaces and cognitive work.'),
             _("How I see the shift: AI moves the bottleneck from execution to judgment. Engineering is no longer building the product directly, but building the machine that builds it: the harness and orchestration that develop, improve and maintain the product 24/7. As in Turing's morphogenesis, AI is the activator and the engineer the inhibitor; the value lives in the tension."),
         ),
         'featured': 'hefesto',

@@ -54,7 +54,7 @@ MANAGER = {'title': _('Software Engineering Manager'), 'period': '2026'}
 PRINCIPAL = {'title': _('Principal Software Engineer'), 'period': span('2021', '2025')}
 FLUGEL_ROLES = format_lazy('{} · {}', _('Principal Software Engineer'), _('Senior Software Engineer'))
 SCAFFOLD_ROLES = _('Intelligence Manager · Senior Market Intelligence Analyst · IT consultant')
-BOARD = _('Board member and technology advisor')
+CO_FOUNDER = _('Co-Founder & Shareholder')
 CLIENTS = 'Lecom · Ikatec · IEV · AltynLabs'
 FAPESP_ENTRY = entry('2016', _('São Paulo Research Foundation (FAPESP)'), _('Technology and Innovation Researcher'), role(FAPESP))
 FRONS = entry(span('2024', PRESENT), 'Frons Educação', _('Professor, MBA'), role(TEACHING))
@@ -84,7 +84,7 @@ ENGINEERING = (
         entry(span('2026', PRESENT), _('Advisory and consulting'), CLIENTS,
               role(_('Software Engineering Advisor to Lecom, Ikatec and IEV (acting as fractional CTO at IEV); consultant to AltynLabs, an AI-first lab.'),
                    _('Define AI harnesses to refactor legacy codebases and reduce technical debt; review and validate system architectures; set engineering productivity metrics.'))),
-        entry(span('2023', PRESENT), 'xCube', BOARD,
+        entry(span('2023', PRESENT), 'xCube', CO_FOUNDER,
               role(_('Review architecture and stack decisions across the analytics backend, web platform, data layer and self-hosted infrastructure.'))),
         entry(span('2018', '2024'), 'Scaffold Education', SCAFFOLD_ROLES,
               role(DATA_TEAM,
@@ -112,7 +112,7 @@ SECURITY = (
     ),
     column(
         _('Advisory and earlier'),
-        entry(span('2023', PRESENT), 'xCube', BOARD,
+        entry(span('2023', PRESENT), 'xCube', CO_FOUNDER,
               role(_('Advise on security posture and the controls needed before outside users are onboarded: auditable scoring, data protection, observability and access controls.'))),
         entry(span('2026', PRESENT), _('Advisory and consulting'), CLIENTS,
               role(_('Architecture governance and validation, AI harnesses for legacy modernization, engineering metrics.'))),
@@ -124,10 +124,10 @@ SECURITY = (
 
 ADVISORY = (
     column(
-        _('Advisory and board experience'),
-        entry(span('2026', PRESENT), 'Forge Consulting', _('Founder'),
-              role(_('A senior group that implements the foundations agentic AI needs (business intelligence, knowledge management and decisions driven by data) with an accredited network of partners, then puts agentic AI and process optimization to work on them.'),
-                   _('Each engagement contracted in phases: mapping, assessment, design and budget, delivery with accredited partners, and measurement against the design.'))),
+        _('Advisory and founding experience'),
+        entry(span('2026', PRESENT), 'Forge Innovation', CO_FOUNDER,
+              role(_("A virtual Chief AI Officer (vCAIO) backed by a council of specialists: Forge acts as a company's innovation department from the outside, covering AI strategy and roadmap, data foundations, agents and process optimization, governance and risk, people and new roles, and board reporting."),
+                   _('Each engagement led by the vCAIO and contracted in phases: mapping, assessment, design and budget, delivery with accredited partners, and measurement against the design.'))),
         entry(span('2026', PRESENT), 'Lecom', _('Software Engineering Advisor'),
               role(_('Lead engineering modernization: AI harnesses built to refactor legacy codebases and reduce technical debt.'),
                    _('Adapt legacy engineering workflows and Agile practice to AI-assisted delivery.'),
@@ -141,7 +141,7 @@ ADVISORY = (
                    _('Guide teams in automating their processes and in the secure use of AI.'),
                    _('Define the new skills and competences the current working paradigm requires.'),
                    _("Hire managers, engineers and interns for the company's teams."))),
-        entry(span('2023', PRESENT), 'xCube', BOARD,
+        entry(span('2023', PRESENT), 'xCube', CO_FOUNDER,
               role(_('Advise on the technology roadmap for moving from a proprietary desk to a go-to-market company: order of investments, phase gates, readiness for institutional due diligence.'),
                    _('Prioritize the capabilities that build investor trust: reproducible, auditable scoring, data protection, observability and access controls.'),
                    _('Define the first engineering roles, the profiles to look for and the hiring sequence.'))),
@@ -188,7 +188,7 @@ AI_AGENTS = (
         entry(span('2021', '2026'), _('Batuta enterprise accounts'), _('In customer environments'),
               role(VECTRA,
                    _('Diagnosed and resolved critical production incidents down to OS, network and runtime level.'))),
-        entry(span('2023', PRESENT), 'xCube', BOARD,
+        entry(span('2023', PRESENT), 'xCube', CO_FOUNDER,
               role(_('Shape the technology roadmap for moving from a proprietary desk to a go-to-market company, including readiness for institutional due diligence.'))),
         entry(_('Security advisory'), _('Safesphere clients'), 'safesphere.com.br', role(EXTORTION, PENTEST)),
     ),
